@@ -406,6 +406,9 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 ### Animation
 
+
+- [ViralForge](https://github.com/fendouai/ViralForge) - Open-source CLI and MCP tools for local short-video structure analysis, editable VFML projects, and costed variant scripts.
+
 ## Audio
 
 ### AI Voice Cloning
