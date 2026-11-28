@@ -191,6 +191,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
 
+- [88SI](https://88si.si) - Shared AI workspace for business teams with centralized model access, department budgets, and auditable usage controls.
 
 ### Meeting assistants
 
