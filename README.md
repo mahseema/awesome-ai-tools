@@ -491,6 +491,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Mubert](https://mubert.com/) - A royalty-free music ecosystem for content creators, brands and developers.
 - [MusicLM](https://google-research.github.io/seanet/musiclm/examples/) - A model by Google Research for generating high-fidelity music from text descriptions.
 - [Remusic](https://remusic.ai/en) - AI Music Generator and Music Learning Platform Online Free.
+- [Opusivo](https://opusivo.com/) - Free browser stem splitter and mastering toolkit: separate a track into vocals, drums, bass and other stems, master with an EQ and level-matched A/B, and check integrated loudness and true peak. Audio is processed on the device, no account needed.
 
 ## Other
 
