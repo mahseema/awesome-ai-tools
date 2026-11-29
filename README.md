@@ -406,6 +406,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 ### Animation
 
+- [Loomance](https://loomance.app) - Free Windows app that turns images and hand-drawn art into short animated videos locally on your own NVIDIA GPU (Wan 2.2 engine). No cloud, no credits, your files never leave your PC. Free with ads; optional ad-free subscription.
+
 ## Audio
 
 ### AI Voice Cloning
