@@ -190,6 +190,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [ReBillion.ai](https://tc.rebillion.ai/) - AI-powered transaction coordination and workflow automation for real estate professionals
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
+- [Destiny](https://nandai.org) - Notarized native Swift 6 & Metal 3 macOS AI workspace uniting 78.62 tok/s local Apple Silicon LLMs, 1-click OpenRouter Keychain OAuth, SEO/AEO autopilot, and zero-upload browser tools.
 
 
 ### Meeting assistants
