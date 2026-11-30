@@ -574,6 +574,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [NVIDIA Omniverse AI Animal Explorer Extension](https://docs.omniverse.nvidia.com/extensions/latest/ext_animal-explorer.html#installation) - AI Animal Explorer is an Omniverse extension that enables creators to quickly prototype unique 3D animal meshes.
 
 
+- [Stewerd](https://stewerd.com) - One OpenAI-compatible API key for DeepSeek, Qwen, Kimi, GLM and MiniMax. Per-agent budgets, approval gates, PII masking and a free AI agent workspace. Pay-as-you-go.
+
 ## Related Awesome Lists
 
 - [Altern](https://altern.ai) - Find Best AI Tools
