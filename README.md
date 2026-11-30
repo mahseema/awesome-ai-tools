@@ -402,6 +402,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [Plot Party](https://plotparty.ai/tools/ai-microdrama-generator) - AI video production studio for turning scripts into multi-shot storyboards and short dramas with consistent characters and 40-language dubbing.
 
 
 ### Animation
