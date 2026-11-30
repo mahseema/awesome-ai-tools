@@ -402,6 +402,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [LumiClip](https://www.lumiclip.ai/free-ai-video-clipper) - AI video clipper that turns long-form videos into short-form vertical clips (Shorts, TikTok, Reels) with automated captions and a free tier.
 
 
 ### Animation
