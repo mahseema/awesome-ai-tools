@@ -355,8 +355,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [AI Photo Forge](https://aiphotoforge.com/) - A Telegram bot to generate AI pictures of you.
 - [AI Boost](https://boost.pictures/) - All-in-one service for creating and editing images with AI: upscale images, swap faces, generate new visuals and avatars, try on outfits, reshape body contours, change backgrounds, retouch faces, and even test out tattoos.
 - [PlantTattoosAI](https://www.planttattoosai.com/) - Plant and flower tattoos designs generator trained on real botanicals.
-- [PicGenix](https://razorlinestudios.co.uk/app.php?slug=picgenix) - Local Windows AI image generator running SDXL-Lightning and FLUX.2 Klein on your own NVIDIA GPU with Visual Memory reference images and no credits.
-- [AI ColourBack](https://razorlinestudios.co.uk/app.php?slug=colourback) - Offline Windows black-and-white photo colourisation app powered by the DDColor model with batch folder processing.
+- [PicGenix](https://razorlinestudios.co.uk/app.php?slug=picgenix) - Local Windows AI image generator with Fast and High-Detail local AI modes running on your own NVIDIA GPU with Visual Memory reference images and no credits.
+- [AI ColourBack](https://razorlinestudios.co.uk/app.php?slug=colourback) - Offline Windows black-and-white photo colourisation app powered by a built-in local AI colourisation engine with batch folder processing.
 
 ### Graphic design
 
