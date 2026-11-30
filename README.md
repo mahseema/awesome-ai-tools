@@ -367,6 +367,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Text2Infographic](https://text2infographic.com/) - AI infographic generator and editor.
 - [Seede.ai](https://seede.ai/) - Create a stunning poster in just 1 minute with Seede.
 - [Magic Patterns](https://www.magicpatterns.com/) - AI-based UI builder with Figma export and React code generation.
+- [Kite](https://kite.new) - Agent-first design tool where Claude, ChatGPT, Cursor or Codex draw real, editable layers on the same canvas your team edits, via a hosted MCP server.
 
 
 ### Image libraries
