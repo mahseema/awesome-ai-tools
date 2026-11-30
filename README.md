@@ -132,6 +132,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [ChatGPT Prompt Genius](https://chrome.google.com/webstore/detail/chatgpt-prompt-genius/jjdnakkfjnnbbckhifcfchagnpofjffo) - Discover, share, import, and use the best prompts for ChatGPT & save your chat history locally.
 - [ChatGPT for Search Engines](https://chrome.google.com/webstore/detail/chatgpt-for-search-engine/feeonheemodpkdckaljcjogdncpiiban) - Display ChatGPT response alongside Google, Bing, and DuckDuckGo search results.
 - [ShareGPT](https://sharegpt.com/) - Share your ChatGPT conversations and explore conversations shared by others.
+- [ClipForAI](https://clipforai.app/) - Privacy-first, open-source Chrome extension (`activeTab`-only) to clip webpages to Markdown and locally organize or export Claude, ChatGPT, and Gemini chats.
 - [Merlin](https://merlin.foyer.work/) - ChatGPT Plus extension on all websites.
 - [ChatGPT Writer](https://chatgptwriter.ai/) - Generate entire emails and messages using ChatGPT AI.
 - [ChatGPT for Jupyter](https://github.com/TiesdeKok/chat-gpt-jupyter-extension) - Add various helper functions in Jupyter Notebooks and Jupyter Lab, powered by ChatGPT.
