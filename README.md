@@ -545,6 +545,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+- [Tool Dock](https://tooldockbox.com/) - Anti-wrapper directory of 72 specialist AI tools across 9 niches, plus 75+ zero-upload local browser utilities (PDF, image, audio) and 680 verified free/open-source resources.
 
 
 ## Learning resources
