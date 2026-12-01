@@ -547,6 +547,9 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Melies](https://melies.co) - AI Filmmaking software
 
 
+- **[IncoDesk by ChinaBrandPath](https://incodesk.com/)** - AI importer workbench and Streamable HTTP MCP server (`https://incodesk.com/api/mcp`) for WCO HS6 tariff lookup, China USCC factory verification, DDP/CIF/FOB landed-cost auditing, and AQL inspection planning.
+- **[ChinaBrandPath Importer Workbench](https://tools.chinabrandpath.com/)** - Browser-local international sourcing & customs toolkit covering 18-digit GB 32100-2015 supplier verification and 1,190-brand Chinese export OEM benchmarks.
+
 ## Learning resources
 
 - [Learn Prompting](https://learnprompting.org/) - A free, open-source course on communicating with artificial intelligence.
