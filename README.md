@@ -368,6 +368,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Seede.ai](https://seede.ai/) - Create a stunning poster in just 1 minute with Seede.
 - [Magic Patterns](https://www.magicpatterns.com/) - AI-based UI builder with Figma export and React code generation.
 
+- [HumanizePhoto](https://humanizephoto.com/) - Refines waxy skin, harsh halos and glossy textures in existing AI-generated images, with a side-by-side comparison and PNG download.
 
 ### Image libraries
 
