@@ -402,6 +402,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [Fablun](https://fablun.com/) - Unified AI video & image generation API and web studio featuring H3 Pro object/character video swap ($0.025/s), MAGI-2, Seedance 2.5, Kling 4.0, Veo 3.1, and FLUX 3 with pay-as-you-go pricing.
 
 
 ### Animation
