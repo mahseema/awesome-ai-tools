@@ -1792,6 +1792,8 @@ Join 2700+ creators to reach billions of people globally
 
 97. [OpenMontage Drama Studio](https://github.com/charliewwdev/OpenMontage) 👉 Self-hosted, open-source (AGPL-3.0) studio for AI vertical short dramas: script, characters, scenes, props, storyboard, voice and edit, with versioned reference-image assets reused across shots. Video/image via paid Seedance/Seedream APIs or your own ComfyUI.
 
+98. [Vidsly](https://vidsly.ai/) 👉 Turns a script or idea into a finished AI video (script, AI voiceover, scene images, AI motion clips and a music bed) in 9:16 or 16:9, and also makes AI images, one-photo templates and voiceovers. A free account starts with 150 credits and no card, enough for one image or one photo template but not an AI video; paid plans run $4 to $99 a month.
+
 ## 6. <a name='Design'></a>🎨 Design
 
 1. [Adobe Sensei](https://www.adobe.com/sensei.html) 👉 Power incredible experiences with AI.
