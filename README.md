@@ -1378,7 +1378,7 @@ Automatically generate code from scratch, ask questions, get explanations, refac
 
 128.  [MartinLoop](https://martinloop.com/) 👉 Control plane for autonomous AI coding agents with budget caps, policy checks, verifier gates, rollback evidence, and inspectable run records.
 
-129.  [Sandscale](https://sandscale.dev/) 👉 Firecracker microVM sandboxes for AI coding agents, one per run, with a remote MCP server, policy controls, approvals and an audit log. Free plan.
+129.  [Sandscale](https://sandscale.dev/) 👉 Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
 
 ## 4. <a name='Business'></a>👔 Business
 
