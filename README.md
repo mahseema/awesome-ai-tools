@@ -302,6 +302,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Manifest](https://github.com/mnfst/manifest) - An alternative to Supabase for AI Code editors and Vibe Coding tools
 - [DataPup](https://github.com/DataPupOrg/DataPup) - Database client with AI-powered query assistance to generate context based queries.
 - [Gito](https://github.com/Nayjest/Gito) - AI code reviewer for GitHub Actions or local use, compatible with any LLM and integrated with Jira/Linear.
+- [OneBrain Rooms](https://github.com/0xTaoZ/onebrain-rooms) - Native macOS workspace where Claude Code, Codex, and Gemini CLI collaborate in one group chat with shared git-backed Markdown memory and per-agent read cursors.
 
 
 ## Image
