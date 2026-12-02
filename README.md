@@ -464,6 +464,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - **[PersonaForce](https://personaforce.ai/)** - Create and chat with AI buyer personas for smarter marketing
 - **[Publish7](https://publish7.com/)** -AI Agents to revolutionize digital marketing for Retail and E-commerce success.
 - **[Keyla.AI](https://keyla.ai/)** - Create video ads in minutes
+- **[RemoveBackgroundMusic.app](https://removebackgroundmusic.app/)** - Browser-based AI tool to remove background music from video and audio files (MP4, MOV, MP3, WAV, M4A) while preserving clean speech.
 
 
 ### Phone Calls
