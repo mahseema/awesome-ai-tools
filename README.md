@@ -402,6 +402,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [MakeTrend](https://maketrend.video) - Pay-per-clip viral AI video trend generator (90+ templates like No Scrubs AI, Cow Shaking Head AI, Charlie Brown Christmas AI) from $0.99, 480p–1080p MP4 with original audio, no subscription or watermark.
 
 
 ### Animation
