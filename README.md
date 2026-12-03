@@ -545,7 +545,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
-
+- [BlueGeko Compensation Index](https://bluegeko.com/) - AI & Principal Engineering Search + P50–P90 Pay Index
 
 ## Learning resources
 
