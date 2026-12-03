@@ -86,7 +86,6 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 - [privateGPT](https://github.com/imartinez/privateGPT) - Ask questions to your documents without an internet connection, using the power of LLMs.
 - [quivr](https://github.com/StanGirard/quivr) - Dump all your files and chat with it using your generative AI second brain using LLMs & embeddings.
-- [Knovum](https://github.com/madebyzan/knovum) - Open-source local-first desktop AI workspace with an infinite 2D canvas, embedded LanceDB vector search, and mutation-aware citation integrity.
 
 ### Writing assistants
 
@@ -191,6 +190,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [ReBillion.ai](https://tc.rebillion.ai/) - AI-powered transaction coordination and workflow automation for real estate professionals
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
+- [Knovum](https://github.com/madebyzan/knovum) - Open-source desktop workspace that keeps your notes, PDFs, webpages and recordings on your own machine and answers questions with citations to the exact page, paragraph or timestamp.
 
 
 ### Meeting assistants
