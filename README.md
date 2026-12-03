@@ -484,6 +484,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Bark](https://github.com/suno-ai/bark) - A transformer-based text-to-audio model. #opensource
 - [CustomPod.io](https://custompod.io) - Generate daily news podcasts only on the topics you care about.
 - [EKHOS AI](https://ekhos.ai) - An AI speech-to-text software with powerful proofreading features. Transcribe most audio or video files with real-time recording and transcription.
+- [ASR Transcriber](https://github.com/Yang-YTY123/asr-transcriber) - Offline Windows desktop app that turns audio and video into text and SRT with Qwen3-ASR or faster-whisper. #opensource
   
 ### Music
 
