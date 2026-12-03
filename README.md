@@ -403,6 +403,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
 
+- [Clipping AI](https://clippingai.org/) - Turn long videos into captioned short clips with AI excerpt selection and transcript-based editing.
+
 
 ### Animation
 
