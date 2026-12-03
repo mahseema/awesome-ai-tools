@@ -183,6 +183,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Spell](https://spellapp.com) - Spell is the AI alternative to Google Docs
 - [Kosmik](https://www.kosmik.app) - AI moodboarding platform
 - [Magic Potion](https://www.magicpotion.app) - Visual AI Prompt Editor
+- [Sena Prompt Pet](https://github.com/tomato-hug/sena-prompt-pet) - Open-source desktop companion that optimizes AI prompts in place with one hotkey across apps (Claude Code, Cursor, ChatGPT), with expert/custom styles, fidelity checks, keyboard melodies and zero keystroke logging. [#opensource](https://github.com/tomato-hug/sena-prompt-pet)
 - [MinusX](https://minusx.ai/) - Have an AI Analyst answer all your data questions reliably on Metabase
 - [Excelmatic](https://excelmatic.ai) - AI-Powered Excel Data Analysis and Visualization, Skip the functions—just upload, chat, and watch your data turn into insights and visuals.
 - [Langfa.st](https://langfa.st/) - A fast, no-signup playground to test and share AI prompt templates
