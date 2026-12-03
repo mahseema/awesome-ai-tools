@@ -1,4 +1,3 @@
-
 # Best AI Image Tools
 
 A curated list of AI tools for image processing, generation, editing, and enhancement. These tools leverage advanced AI techniques to optimize workflows, enhance creativity, and automate image-related tasks.
@@ -17,6 +16,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[DALL·E](https://openai.com/dall-e/)** - Generates realistic images from text descriptions using deep learning models.
 - **[Artbreeder](https://www.artbreeder.com/)** - AI tool for creating and blending artworks, portraits, and landscapes through generative adversarial networks.
 - **[Runway ML](https://runwayml.com/)** - A creative toolkit that enables artists to generate images, videos, and models using AI.
+- **[BareFilm](https://barefilm.com/)** - Turns a single unedited selfie into authentic iPhone 26mm lifestyle and 35mm film portraits without glossy AI skin smoothing.
 
 ## Image Editing
 
