@@ -545,6 +545,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+- [Stlify AI](https://stlify.ai) - Convert any single photo into a solid, watertight 3D-printable STL, OBJ, Colour OBJ (Bambu AMS), or GLB model, plus free online STL Viewer, Lithophane Maker, and STL Slicer tools.
 
 
 ## Learning resources
