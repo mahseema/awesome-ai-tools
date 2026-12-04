@@ -545,6 +545,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+- [dreaminte](https://dreaminte.com/) - Dream journal with an AI dream interpreter that asks reflective questions instead of making predictions. Web, iOS and Android.
 
 
 ## Learning resources
