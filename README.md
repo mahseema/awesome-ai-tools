@@ -270,7 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
-
+- [FastJudge0](https://github.com/arbazkhan971/fastjudge0) - Drop-in Rust Judge0 code execution sandbox engine over Linux `isolate --cg` (11 native languages, 19,729 cases/min) with built-in MCP, OpenAPI 3.1, and zero-dep Python/TS SDKs. [#opensource](https://github.com/arbazkhan971/fastjudge0)
 
 ## Code
 
