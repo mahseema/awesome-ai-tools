@@ -271,6 +271,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
 
+- [AI CLI Error Lookup](https://ai-error-code-lookup.pages.dev/) - Free open-source web diagnostic tool for OpenAI Codex CLI, Google Antigravity IDE, and ChatGPT errors with copyable terminal fixes and 2026 daily plan cost comparisons. [#opensource](https://github.com/yunrongy424-oss/ai-error-code-lookup)
 
 ## Code
 
