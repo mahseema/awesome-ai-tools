@@ -3120,6 +3120,8 @@ Altered AI is ideal for anyone who needs high-quality voice content for their br
 
 44. [Yoodli](https://app.yoodli.ai/) 👉 Improve your confidence with personalized communication coaching from Yoodli.
 
+45. [Cantarte](https://finzi.me/en) 👉 Turn someone's name and story into a personalized gift song in English or Spanish. Read full lyrics free and preview two 45s clips in ~2 minutes; $9.99 one-time unlocks full MP3, karaoke gift page, and printable QR code.
+
 ## 16. <a name='SEOSearching'></a>🔎 SEO & Searching
 
 1. [Ai Note - Ai Writing Tool](https://ainote.com.au/) 👉 AiNote is a remarkable AI writing platform that stands out as the finest worldwide. It excels at crafting content that is not only pleasing to the eye but also optimised for search engines like Google.
