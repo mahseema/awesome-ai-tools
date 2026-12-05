@@ -355,7 +355,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [AI Photo Forge](https://aiphotoforge.com/) - A Telegram bot to generate AI pictures of you.
 - [AI Boost](https://boost.pictures/) - All-in-one service for creating and editing images with AI: upscale images, swap faces, generate new visuals and avatars, try on outfits, reshape body contours, change backgrounds, retouch faces, and even test out tattoos.
 - [PlantTattoosAI](https://www.planttattoosai.com/) - Plant and flower tattoos designs generator trained on real botanicals.
-- [500Toolbox Remove Background](https://www.500toolbox.com/tools/image/remove-background) - Free AI background remover with no signup. The cutout runs on your device after a one-time model download of about 84 MB; when the AI server is online, a reduced copy is also sent for a second comparison version.
+- [500Toolbox Remove Background](https://www.500toolbox.com/tools/image/remove-background) - Free AI background remover with no signup; the cutout runs on your device after a one-time model download of about 84 MB; when the AI server is online, a reduced copy is also sent for a second comparison version.
 
 
 
