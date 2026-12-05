@@ -406,6 +406,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 ### Animation
 
+- [LineVID](https://linevid.com/en) - Windows tool for creating narrated stick-figure videos from scripts, with scene editing and portrait or landscape MP4 export.
+
 ## Audio
 
 ### AI Voice Cloning
