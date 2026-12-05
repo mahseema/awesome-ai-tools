@@ -220,6 +220,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Inline Help](https://inlinehelp.com) - Answer customer questions before they ask
 - [Aidbase](https://www.aidbase.ai) - AI-Powered Support for your SaaS startup.
 - [Twig](https://www.twig.so/) - Twig is an AI assistant that resolves customer issues instantly, supporting both users and support agents 24/7.
+- [BaoChat](https://baochat.ai/en) - AI overseas customer reception workspace with source-grounded multilingual reply drafts and human handoff for cross-border ecommerce and B2B teams.
 
 
 ### Other text generators
@@ -355,6 +356,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [AI Photo Forge](https://aiphotoforge.com/) - A Telegram bot to generate AI pictures of you.
 - [AI Boost](https://boost.pictures/) - All-in-one service for creating and editing images with AI: upscale images, swap faces, generate new visuals and avatars, try on outfits, reshape body contours, change backgrounds, retouch faces, and even test out tattoos.
 - [PlantTattoosAI](https://www.planttattoosai.com/) - Plant and flower tattoos designs generator trained on real botanicals.
+- [XinVise](https://www.xinvise.com/en/solutions/ai-furniture-fabric-visualizer) - Web-based AI upholstery fabric visualizer and interior room-scene generator for furniture brands and catalogs.
 
 
 
