@@ -231,6 +231,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 ### Developer tools
 
+- [AetherComputee](https://aethercomputee.com) - Free OpenAI & Anthropic-compatible LLM API gateway (5M tokens/day, no credit card, DeepSeek V4.1, GLM 5.3, GPT-6 Luna, Claude Fable 5.2).
 - [Ollama](https://ollama.com/) -  Load and run large LLMs locally to use in your terminal or build your apps.
 - [co:here](https://cohere.ai/) - Cohere provides access to advanced Large Language Models and NLP tools.
 - [Haystack](https://haystack.deepset.ai/) - A framework for building NLP applications (e.g. agents, semantic search, question-answering) with language models.
