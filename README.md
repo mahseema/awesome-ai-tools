@@ -192,6 +192,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
 
 
+- [Sverk](https://sverk.ai/) - Privacy-first Chromium browser for Windows, Android, and iOS featuring a built-in ad & tracker blocker, page translator, and AI page chat assistant.
+- [TG AI](https://tgapp.ai/) - Telegram-compatible desktop and mobile messenger with a built-in AI assistant for chat summaries, translations, and one-tap photo enhancement.
 ### Meeting assistants
 
 - [Otter.ai](https://otter.ai/) - A meeting assistant that records audio, writes notes, automatically captures slides, and generates summaries.
