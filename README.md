@@ -394,9 +394,9 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [RunwayML](https://runwayml.com/) - Magical AI tools, realtime collaboration, precision editing, and more. Your next-generation content creation suite.
 - [Synthesia](https://www.synthesia.io/) - Create videos from plain text in minutes.
 - [Rephrase AI](https://www.rephrase.ai/) - Rephrase's technology enables hyper-personalized video creation at scale that drive engagement and business efficiencies.
-- [Hour One](https://hourone.ai/) - Turn text into video, featuring virtual presenters, automatically.
+- [VibeAha](https://vibeaha.com/) - AI photo-to-video animation studio with a free interactive [Christmas Wish Tree](https://vibeaha.com/tree) and pay-as-you-go templates.
 - [D-ID](https://www.d-id.com/) - Create and interact with talking avatars at the touch of a button.
-- [ShortVideoGen](https://shortgen.video/) - Create short videos with audio using text prompts.
+- [ImageToVideo](https://image-to-video.im/) - Browser-based AI image-to-video with native sound, [free daily preview](https://image-to-video.im/free-image-to-video), and [AI video cost calculator](https://image-to-video.im/ai-video-cost-calculator).
 - [Clipwing](https://clipwing.pro/) - A tool for cutting long videos into dozens of short clips.
 - [Recast Studio](https://recast.studio) - AI powered podcast marketing assistant.
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
