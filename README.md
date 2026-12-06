@@ -463,6 +463,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - **[Rupert AI](https://www.getrupert.com/)** - AI tools for designers and marketers
 - **[PersonaForce](https://personaforce.ai/)** - Create and chat with AI buyer personas for smarter marketing
 - **[Publish7](https://publish7.com/)** -AI Agents to revolutionize digital marketing for Retail and E-commerce success.
+- **[BrandGene](https://brandgene.io/)** - AI product ad, Brand DNA, and campaign creative platform for ecommerce and DTC marketing.
 - **[Keyla.AI](https://keyla.ai/)** - Create video ads in minutes
 
 
@@ -553,6 +554,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) - Guide and resources for prompt engineering.
 - [ChatGPT prompt engineering for developers](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/) - A short course by Isa Fulford (OpenAI) and Andrew Ng (DeepLearning.AI).
 - [OpenAI Cookbook](https://github.com/openai/openai-cookbook) - Examples and guides for using the OpenAI API.
+- [Awesome Product Ad Prompts](https://github.com/ameryzhu/awesome-product-ad-prompts) - Curated, copy-ready AI image prompts for product ads, ecommerce banners, and paid social creatives.
 - [Robert Miles AI Safety](https://www.youtube.com/@RobertMilesAI) - Youtube channel about AI safety
 
 ## Learn AI free
