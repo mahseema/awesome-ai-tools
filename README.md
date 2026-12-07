@@ -952,6 +952,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Photospells](https://photospells.com/) — Professional Photo Edition with AI.
 - [PixAI](https://apps.apple.com/cn/app/pixai/id6443815029) — AI Image Super-resolution for iOS
 - [Pixian](https://pixian.ai/) — Remove Image Backgrounds, Free HD, No Signup - Pixian.AI
+- [Pixmint](https://pixmint.ai/) — Multi-model AI photo editor (GPT Image 2.6, Nano Banana 2, Seedream 5.5) with face-locked edits, 4:5/4:3 flat-lay fashion studio, and 18-language in-image text translation.
 - [Reface](https://hey.reface.ai/) — Create realistic face swap videos, GIFs and memes with just one selfie
 - [ReImage AI](https://apps.apple.com/app/apple-store/id1641365018) — ReImage AI edits and generates images using state of the art artificial intelligence (AI). Cloud based AI servers provide access to the latest AI models, but from the ease of a phone. Edit your own photos using natural language.
 - [Removal.ai](https://removal.ai/) — Remove background online from image using background remover. Create transparent background | Download high-resolution instantly & free.
