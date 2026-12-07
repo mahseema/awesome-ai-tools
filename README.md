@@ -545,6 +545,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+- [RAOSCAFF](https://raoscaff.com/?src=bl-gh-aat) - Decision intelligence: stress test a business decision, research trade routes, public forecasting Record.
 
 
 ## Learning resources
