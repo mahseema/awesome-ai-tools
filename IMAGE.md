@@ -24,6 +24,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[Let's Enhance](https://letsenhance.io/)** - AI-based tool to upscale images without losing quality, using neural networks for image enhancement.
 - **[Remove.bg](https://www.remove.bg/)** - AI tool for automatic background removal from images.
 - **[Flux.1 Kontext](https://flux1kontext.io/)** - The latest Flux AI tool for editing images through prompts
+- **[Pixmint](https://pixmint.ai/)** - Multi-model AI photo editor and image studio (GPT Image 2.6, Nano Banana 2, Seedream 5.5) with face-locked edits, flat-lay fashion lookbooks, and 18-language in-image text translation.
 
 ## Image Recognition
 
