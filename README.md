@@ -1808,13 +1808,17 @@ Join 2700+ creators to reach billions of people globally
 
 97. [OpenMontage Drama Studio](https://github.com/charliewwdev/OpenMontage) 👉 Self-hosted, open-source (AGPL-3.0) studio for AI vertical short dramas: script, characters, scenes, props, storyboard, voice and edit, with versioned reference-image assets reused across shots. Video/image via paid Seedance/Seedream APIs or your own ComfyUI.
 
-98. [MakeTrend](https://maketrend.video) 👉 Pay-per-clip viral AI video trend generator (90+ templates like No Scrubs AI, Cow Shaking Head AI, Charlie Brown Christmas AI) from $0.99 per clip, 480p–1080p MP4 with original audio, no subscription or watermark.
-98. [Dawnwood](https://dawnwood.ai/) 👉 Hosted studio for AI vertical short drama series: turn a novel, a script or an idea into finished episodes with a cast locked once, storyboarded shot groups, voices and music. Episodes can be dubbed into 16 languages. Free tier with 250 credits.
-98. [Recut](https://tryrecut.com) 👉 AI video agent: resize for TikTok/Reels/Shorts, captions, music and long-to-short, from one prompt.
+98. [Vidsly](https://vidsly.ai/) 👉 Turns a script or idea into a finished AI video (script, AI voiceover, scene images, AI motion clips and a music bed) in 9:16 or 16:9, and also makes AI images, one-photo templates and voiceovers. A free account starts with 150 credits and no card, enough for one image or one photo template but not an AI video; paid plans run $4 to $99 a month.
 
-99. [Angry Dance](https://angrydance.com/) 👉 Turn a single portrait, duo photo, or pet photo into watermark-free AI dance, dog dance, and hug videos powered by Kling 2.5 Turbo, Muse Video, and Hailuo 2.3 Fast.
+99. [MakeTrend](https://maketrend.video) 👉 Pay-per-clip viral AI video trend generator (90+ templates like No Scrubs AI, Cow Shaking Head AI, Charlie Brown Christmas AI) from $0.99 per clip, 480p–1080p MP4 with original audio, no subscription or watermark.
 
-100. [CutVoke](https://github.com/frankShan001/CutVoke) 👉 Open-source (MIT), local-first AI video editor with a built-in MCP server: Claude Code, Codex, Cursor or any MCP client can cut, caption and add effects, then you finish the edit by hand on the same multi-track timeline. Desktop app for Windows, macOS and Linux (preview).
+100. [Dawnwood](https://dawnwood.ai/) 👉 Hosted studio for AI vertical short drama series: turn a novel, a script or an idea into finished episodes with a cast locked once, storyboarded shot groups, voices and music. Episodes can be dubbed into 16 languages. Free tier with 250 credits.
+
+101. [Recut](https://tryrecut.com) 👉 AI video agent: resize for TikTok/Reels/Shorts, captions, music and long-to-short, from one prompt.
+
+102. [Angry Dance](https://angrydance.com/) 👉 Turn a single portrait, duo photo, or pet photo into watermark-free AI dance, dog dance, and hug videos powered by Kling 2.5 Turbo, Muse Video, and Hailuo 2.3 Fast.
+
+103. [CutVoke](https://github.com/frankShan001/CutVoke) 👉 Open-source (MIT), local-first AI video editor with a built-in MCP server: Claude Code, Codex, Cursor or any MCP client can cut, caption and add effects, then you finish the edit by hand on the same multi-track timeline. Desktop app for Windows, macOS and Linux (preview).
 
 ## 6. <a name='Design'></a>🎨 Design
 
