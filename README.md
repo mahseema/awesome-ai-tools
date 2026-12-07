@@ -4100,7 +4100,9 @@ Altered AI is ideal for anyone who needs high-quality voice content for their br
 
 15. [KeepRule](https://keeprule.com/) 👉 AI-powered investment discipline tracking with principles from 26 legendary investors including Buffett, Munger, and Dalio. Features scenario analysis and psychological tests.
 
-16. [AlphaSift](https://github.com/ZhuLinsen/alphasift) 👉 Open-source (Apache-2.0) multi-market AI quantitative stock screening CLI, zero-dependency Web UI workbench, STDIO MCP server (14 tools & 4 resources), and public T+1/T+5/T+10 purged walk-forward empirical radar across 7 equity markets.
+16. [AutoCat](https://autocatsol.com/) 👉 Free Solana AI analytics desk with a whale cluster bubble map, bundle and wallet X-Ray, sniper and dev-exit tracking, and a strategy backtester. No wallet connect or sign-up.
+
+17. [AlphaSift](https://github.com/ZhuLinsen/alphasift) 👉 Open-source (Apache-2.0) multi-market AI quantitative stock screening CLI, zero-dependency Web UI workbench, STDIO MCP server (14 tools & 4 resources), and public T+1/T+5/T+10 purged walk-forward empirical radar across 7 equity markets.
 
 ## 29. <a name='FashionStyle'></a>👜 Fashion & Style
 
