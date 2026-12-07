@@ -1378,6 +1378,8 @@ Automatically generate code from scratch, ask questions, get explanations, refac
 
 128.  [MartinLoop](https://martinloop.com/) 👉 Control plane for autonomous AI coding agents with budget caps, policy checks, verifier gates, rollback evidence, and inspectable run records.
 
+129.  [HiAPI](https://hiapi.ai) 👉 Pay-as-you-go API for image, video, audio and text models (GPT Image, Seedance, Kling, Veo, DeepSeek, Claude, Grok, Qwen) behind one key: OpenAI-compatible Responses and Chat Completions for text, async task APIs for media, published per-model pricing, and automatic refunds on failed tasks.
+
 ## 4. <a name='Business'></a>👔 Business
 
 1. [AI Review Reply Assistant](https://www.mara-solutions.com/) 👉 AI review response generator: Reply easier and faster than ever to every customer review with individual answers written by your personal AI assistant. No templates needed.
@@ -1622,6 +1624,8 @@ Describe the problem your product/service solves. Help the bot with top level in
 
 14. [Creatus.AI](https://creatus.ai/) 👉 Creatus.AI is an AI-driven text-to-video app that leverages natural language processing, lip sync, and machine learning to efficiently produce versatile, high-quality content.
 
+15. [Cutora AI](https://usecutora.com/) 👉 AI video editor for talking-head videos: it makes a first cut by removing long pauses, false starts and repeated takes, adds captions, and you review the edit on a timeline.
+
 15. [D-ID Creative Reality Studio](https://studio.d-id.com/) 👉 Create professional videos using just a still image with text or audio powered by AI.
 
 16. [D-ID's Creative Reality Studio](https://studio.d-id.com/) 👉 Create professional videos using just a still image with text or audio powered by AI.
@@ -1791,6 +1795,10 @@ Join 2700+ creators to reach billions of people globally
 96. [HeyVid](https://heyvid.ai) 👉 All-in-one AI video and image generator with text-to-image and text-to-video in a single workspace.
 
 97. [OpenMontage Drama Studio](https://github.com/charliewwdev/OpenMontage) 👉 Self-hosted, open-source (AGPL-3.0) studio for AI vertical short dramas: script, characters, scenes, props, storyboard, voice and edit, with versioned reference-image assets reused across shots. Video/image via paid Seedance/Seedream APIs or your own ComfyUI.
+
+98. [Recut](https://tryrecut.com) 👉 AI video agent: resize for TikTok/Reels/Shorts, captions, music and long-to-short, from one prompt.
+
+99. [Angry Dance](https://angrydance.com/) 👉 Turn a single portrait, duo photo, or pet photo into watermark-free AI dance, dog dance, and hug videos powered by Kling 2.5 Turbo, Muse Video, and Hailuo 2.3 Fast.
 
 ## 6. <a name='Design'></a>🎨 Design
 
@@ -2018,6 +2026,8 @@ Join 2700+ creators to reach billions of people globally
 
 127. [Spaceora](https://spaceora.app) 👉 AI-powered interior, exterior, virtual staging, and garden design platform plus a free Before & After Photo Maker. Upload a photo of any room or backyard to generate realistic redesigns in seconds.
 
+128. [Kite](https://kite.new/) 👉 A design tool your AI agents and your team share. Claude, ChatGPT, Cursor or Codex connect through a hosted MCP server and draw real, editable layers (frames, text, components, auto layout) in the same file your team edits live. Copy to Figma or export any frame as HTML, React or Tailwind. Free plan available.
+
 ## 7. <a name='ImageEditing'></a>📷 Image Editing
 
 1. [Igly](https://igly.ai/) 👉 Free AI image editor for e-commerce and content teams with background removal, image generation, upscale, restore, inpaint, and canvas editing
@@ -2137,6 +2147,8 @@ Join 2700+ creators to reach billions of people globally
 1. [SceneryAI](https://sceneryai.com/) 👉 Generate or update existing images with our AI image editing tool.
 
 1. [Slazzer 3.0](https://www.slazzer.com/) 👉 Remove background from image automatically in 5 seconds. Don't waste time manually selecting pixels. Just upload photo & get instant cutout.
+
+1. [SparkPix](https://sparkpix.ai/) 👉 Prompt-based AI photo editor that makes AI-generated photos look more real by fixing plastic skin and uncanny faces.
 
 1. [Stillgram](https://stillgram.io/) 👉 Stillgram is an A.I. point & shoot camera app that magically removes background crowds from your urban/travel photos. FREE & PRO versions. GET IT NOW!!
 
@@ -2463,6 +2475,8 @@ Join 2700+ creators to reach billions of people globally
 
 78. [RemoteOpenClaw](https://remoteopenclaw.com) 👉 Open marketplace for AI skills and personas built on OpenClaw. Discover, share, and sell AI agent skills and personas.
 
+79. [Quock](https://github.com/matteocelani/quock) 👉 Native iOS client for Ollama Cloud. Sign in with an ollama.com account to chat with cloud-hosted models; chat history stays on the device.
+
 ## 10. <a name='ResearchEducation'></a>📚 Research & Education
 
 1. [AI Alfred](https://www.theaialfred.com/) 👉 Summarize what you want in 1 single click, using AI
@@ -2590,6 +2604,8 @@ Join 2700+ creators to reach billions of people globally
 62. [Slashspace](https://www.slashspace.ai/) 👉 Local-first desktop AI canvas for research: branch chats, add PDFs and web pages as context, and compare models side by side.
 
 63. [PaperFlow](https://paperflow.one/) 👉 Turn research PDFs with selectable text into a translated reading view, method and limitation summaries, and Markdown notes for source checking.
+
+64. [Frank AI Researcher](https://www.hifrank.ai) 👉 AI-moderated voice interviews with your own customers in 50+ languages: create studies, run them, and read the transcripts.
 
 ## 11. <a name='AvatarsProfilePics'></a>🧑 Avatars & Profile Pics
 
@@ -3031,6 +3047,8 @@ Altered AI is ideal for anyone who needs high-quality voice content for their br
 45. [Viral Post Generator](https://viralpostgenerator.taplio.com/) 👉 Go mega-viral on Linkedin | Generate a successful post with the power of AI
 
 46. [WidgetsAI](https://widgetsai.com/) 👉 WidgetsAI is a no-Code white-label platform that offers monetizable and embeddable AI Widgets. With WidgetsAI, you get access to a diverse range of AI widgets, including blog posts and Twitter tweet generators, as well as customizable chatbots. Our platform offers configurable API, giving you the flexibility to tailor the AI widgets to your specific needs. You can easily integrate these widgets with your own API keys or use shared keys for added convenience. Additionally, our direct payment system via Stripe allows you to monetize your AI widgets and earn money from sharing them with your audience.
+
+47. [Postnod](https://usepostnod.com) 👉 AI agent that plans and schedules posts across Instagram, TikTok, YouTube, X, LinkedIn, Facebook and Threads.
 
 ## 15. <a name='FunGiftsCards'></a>🤹‍♀️ Fun, Gifts & Cards
 
@@ -3511,6 +3529,8 @@ Altered AI is ideal for anyone who needs high-quality voice content for their br
 
 44. [VisaCanvas](https://visacanvas.com/) 👉 AI-powered EB1A and NIW visa eligibility assessment tool that evaluates your profile against all 10 USCIS extraordinary ability criteria with detailed scoring and guidance.
 
+45. [CareerBldr](https://careerbldr.com/) 👉 AI resume builder that tailors your resume to each job post, checks ATS fit and writes cover letters.
+
 ## 18. <a name='NotesStudying'></a>🎓 Notes & Studying
 
 1. [AI Alfred](https://www.theaialfred.com/) 👉 Summarize what you want in 1 single click, using AI
@@ -3649,6 +3669,8 @@ Altered AI is ideal for anyone who needs high-quality voice content for their br
 33. [Tunes For Tales](https://tunesfortales.fun/) 👉 Recommends songs that vibe with your story and emotions.
 
 34. [AceTagGen](https://acetaggen.com) 👉 Structured prompt builder for Suno AI. 12-step tag picker with a few thousand tested tags and an open-source scorer on npm. Free core, no signup.
+
+35. [GrooveSheet](https://www.groovesheet.net/) 👉 Turns any song into sheet music for drums, piano, guitar and bass, a chord chart, isolated stems and MIDI. Export PDF, MusicXML or Guitar Pro. Free 30-second preview of any song.
 
 ## 20. <a name='Emails'></a>📥 Emails
 
@@ -3834,6 +3856,8 @@ Altered AI is ideal for anyone who needs high-quality voice content for their br
 
 26. [What on earth?](https://www.whatonearth.xyz/) 👉 Search the internet on WhatOnEarth!
 
+27. [AISP](https://tryaisp.com) 👉 Turns a story idea into episodes with consistent characters.
+
 ## 23. <a name='IdeaGeneration'></a>💡 Idea Generation
 
 1. [Aiappideas](https://www.aiappideas.com/) 👉 AI App Ideas
@@ -3992,6 +4016,8 @@ Altered AI is ideal for anyone who needs high-quality voice content for their br
 
 17. [REimagine Home](https://www.reimaginehome.ai/) 👉 Generative AI to redesign any space in seconds.
 
+18. [Room Meadow](https://roommeadow.com/ai-room-redesign) 👉 AI room redesign previews from a photo, plus a separate floor planner for placing furniture to scale.
+
 ## 27. <a name='DrawingCartoons'></a>✏️ Drawing & Cartoons
 
 1. [Ai Pencil](https://apps.apple.com/us/app/ai-pencil/id6444737491) 👉 Create stunning art with the help of state-of-the-art AI Features - Sketch your drawings with powerful tools - Import and export your favorite drawings - Transform your art into any medium or style.
@@ -4058,6 +4084,8 @@ Altered AI is ideal for anyone who needs high-quality voice content for their br
 
 15. [KeepRule](https://keeprule.com/) 👉 AI-powered investment discipline tracking with principles from 26 legendary investors including Buffett, Munger, and Dalio. Features scenario analysis and psychological tests.
 
+16. [AlphaSift](https://github.com/ZhuLinsen/alphasift) 👉 Open-source (Apache-2.0) multi-market AI quantitative stock screening CLI, zero-dependency Web UI workbench, STDIO MCP server (14 tools & 4 resources), and public T+1/T+5/T+10 purged walk-forward empirical radar across 7 equity markets.
+
 ## 29. <a name='FashionStyle'></a>👜 Fashion & Style
 
 1. [AweMyFace](https://apps.apple.com/app/apple-store/id1621101995) 👉 AweMyFace — is a skincare app and your only guide on the way to the perfect skin.
@@ -4087,6 +4115,8 @@ Altered AI is ideal for anyone who needs high-quality voice content for their br
 13. [Wardrobe](https://wardrobe-ai.com/) 👉 Personalised fashion advice with the power of AI
 
 14. [AI Creator Circle](https://aicreatorcircle.com/) 👉 A community for AI & ChatGPT creatives with 95,000+ members
+
+15. [Face Rate](https://facerate.co/face-symmetry-test/) 👉 Browser-based facial symmetry test: compares left and right landmark positions, reports the underlying proportion ratios (interocular, thirds), runs on-device and deletes photos within two hours.
 
 ## 30. <a name='DatingRelationships'></a>💌 Dating & Relationships
 
