@@ -2620,9 +2620,11 @@ Join 2700+ creators to reach billions of people globally
 
 62. [Slashspace](https://www.slashspace.ai/) 👉 Local-first desktop AI canvas for research: branch chats, add PDFs and web pages as context, and compare models side by side.
 
-63. [PaperFlow](https://paperflow.one/) 👉 Turn research PDFs with selectable text into a translated reading view, method and limitation summaries, and Markdown notes for source checking.
+63. [Acadwrite](https://acadwrite.cn/en) 👉 Evidence-grounded AI research workspace combining verifiable DOI literature search, citation-backed reviews, SCI English manuscript polishing, academic slides, and NSFC grant proposal scoping.
 
-64. [Frank AI Researcher](https://www.hifrank.ai) 👉 AI-moderated voice interviews with your own customers in 50+ languages: create studies, run them, and read the transcripts.
+64. [PaperFlow](https://paperflow.one/) 👉 Turn research PDFs with selectable text into a translated reading view, method and limitation summaries, and Markdown notes for source checking.
+
+65. [Frank AI Researcher](https://www.hifrank.ai) 👉 AI-moderated voice interviews with your own customers in 50+ languages: create studies, run them, and read the transcripts.
 
 ## 11. <a name='AvatarsProfilePics'></a>🧑 Avatars & Profile Pics
 
