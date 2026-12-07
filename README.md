@@ -1808,6 +1808,7 @@ Join 2700+ creators to reach billions of people globally
 
 97. [OpenMontage Drama Studio](https://github.com/charliewwdev/OpenMontage) 👉 Self-hosted, open-source (AGPL-3.0) studio for AI vertical short dramas: script, characters, scenes, props, storyboard, voice and edit, with versioned reference-image assets reused across shots. Video/image via paid Seedance/Seedream APIs or your own ComfyUI.
 
+98. [Dawnwood](https://dawnwood.ai/) 👉 Hosted studio for AI vertical short drama series: turn a novel, a script or an idea into finished episodes with a cast locked once, storyboarded shot groups, voices and music. Episodes can be dubbed into 16 languages. Free tier with 250 credits.
 98. [Recut](https://tryrecut.com) 👉 AI video agent: resize for TikTok/Reels/Shorts, captions, music and long-to-short, from one prompt.
 
 99. [Angry Dance](https://angrydance.com/) 👉 Turn a single portrait, duo photo, or pet photo into watermark-free AI dance, dog dance, and hug videos powered by Kling 2.5 Turbo, Muse Video, and Hailuo 2.3 Fast.
