@@ -378,6 +378,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Phygital](https://app.phygital.plus/) - Built-in templates for generating or editing any pictures. Moreover, you can create your own design.
 - [Canva](https://www.canva.com/ai-image-generator/) - Generating AI Images.
 
+- [Nano Banana 3](https://banana3.pro/) - Browser-based AI image generator and photo editor with prompt-based edits, readable in-image text and 4K export.
+
 ### Model libraries
 
 - [Civitai](https://civitai.com/) - Community-driven AI model sharing tool.
