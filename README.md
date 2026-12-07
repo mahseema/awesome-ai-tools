@@ -178,6 +178,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Smmry](https://smmry.com/) - Summarize Long Content Into Clear Insights
 - [Nudge AI](https://getnudgeai.com/) - Ambient AI Scribe for Healthcare
 - [Summara](https://summara.io/) - YouTube AI Summary and Transcript widget
+- [CleanTranscript](https://cleantranscript.com/) - Free, zero-login YouTube transcript generator and subtitle exporter (TXT, Obsidian Markdown with YAML, SRT, VTT, CSV, JSON) with a hosted Remote MCP server for AI agents.
 - [Mocha](https://getmocha.com) - AI app builder
 - [Marblism](https://marblism.com) - AI Employees for your business
 - [Spell](https://spellapp.com) - Spell is the AI alternative to Google Docs
