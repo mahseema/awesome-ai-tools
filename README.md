@@ -2024,6 +2024,8 @@ Join 2700+ creators to reach billions of people globally
 
 127. [Spaceora](https://spaceora.app) 👉 AI-powered interior, exterior, virtual staging, and garden design platform plus a free Before & After Photo Maker. Upload a photo of any room or backyard to generate realistic redesigns in seconds.
 
+128. [Kite](https://kite.new/) 👉 A design tool your AI agents and your team share. Claude, ChatGPT, Cursor or Codex connect through a hosted MCP server and draw real, editable layers (frames, text, components, auto layout) in the same file your team edits live. Copy to Figma or export any frame as HTML, React or Tailwind. Free plan available.
+
 ## 7. <a name='ImageEditing'></a>📷 Image Editing
 
 1. [Igly](https://igly.ai/) 👉 Free AI image editor for e-commerce and content teams with background removal, image generation, upscale, restore, inpaint, and canvas editing
