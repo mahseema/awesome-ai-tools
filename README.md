@@ -397,6 +397,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Hour One](https://hourone.ai/) - Turn text into video, featuring virtual presenters, automatically.
 - [D-ID](https://www.d-id.com/) - Create and interact with talking avatars at the touch of a button.
 - [ShortVideoGen](https://shortgen.video/) - Create short videos with audio using text prompts.
+- [ClipReap](https://freeaiclipper.com/) - Free AI video clipping tool that turns long YouTube videos, Twitch VODs, and podcasts into 9:16 vertical Shorts, TikToks, and Reels with captions and full-frame layouts (no sign-up needed).
 - [Clipwing](https://clipwing.pro/) - A tool for cutting long videos into dozens of short clips.
 - [Recast Studio](https://recast.studio) - AI powered podcast marketing assistant.
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
