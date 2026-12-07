@@ -1800,6 +1800,8 @@ Join 2700+ creators to reach billions of people globally
 
 99. [Angry Dance](https://angrydance.com/) 👉 Turn a single portrait, duo photo, or pet photo into watermark-free AI dance, dog dance, and hug videos powered by Kling 2.5 Turbo, Muse Video, and Hailuo 2.3 Fast.
 
+100. [CutVoke](https://github.com/frankShan001/CutVoke) 👉 Open-source (MIT), local-first AI video editor with a built-in MCP server: Claude Code, Codex, Cursor or any MCP client can cut, caption and add effects, then you finish the edit by hand on the same multi-track timeline. Desktop app for Windows, macOS and Linux (preview).
+
 ## 6. <a name='Design'></a>🎨 Design
 
 1. [Adobe Sensei](https://www.adobe.com/sensei.html) 👉 Power incredible experiences with AI.
