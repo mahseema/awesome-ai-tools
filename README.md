@@ -576,7 +576,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 ## Related Awesome Lists
 
-- [AITrustList](https://aitrustlist.com/) - AI software directory ranked by verified traffic, engagement and monthly growth across 330+ task categories.
+- [AITrustList](https://aitrustlist.com/) - AI software directory ranked by verified traffic, engagement and monthly growth. Each listing has named-editor pros and cons with a last-verified date, and lifetime deals are tracked. Free to browse, no account required.
 - [Altern](https://altern.ai) - Find Best AI Tools
 - [AI For Developers](https://aifordevelopers.org) - List of AI DevTools
 - [Best of AI](https://github.com/best-of-ai/best-of-ai) - Like Michelin Guide for AI
