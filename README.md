@@ -727,6 +727,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [bigmp4](https://bigmp4.com/) — Using 2022 cutting edged AI model to lossless enlarge video, enhance video, AI interpolation make video vivid while supporting b&w video colorization and smooth slow motion
 - [Chapterme](https://chapterme.co/) — The easiest and fastest way to generate chapters for your videos ????
 - [ClipMaker](https://www.clipmaker.ai/) — We use AI to generate short clips from your YouTube video and then schedule them on your TikTok and Instagram channels.
+- [ClipReap (Free AI Clipper)](https://freeaiclipper.com/) — Free AI video clipping tool that turns long YouTube videos, Twitch VODs, and podcasts into 9:16 vertical Shorts, TikToks, and Reels with captions and full-frame layouts (no sign-up required).
 - [Clips AI](https://www.clipsai.com/) — Clips AI helps you grow your platform by repurposing your content at scale
 - [CognitiveMill](https://cognitivemill.com/) — Cognitive Mill is the first Cognitive Computing Cloud for the Media and Entertainment industry. The power of augmented intelligence to understand any video content.
 - [Colossyan](https://www.colossyan.com/) — AI video creator with real actors. Create videos in less than 5 minutes. Start for free here.
