@@ -589,6 +589,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Awesome Workflow Automation](https://github.com/dariubs/awesome-workflow-automation) - Curated List of Workflow Automation Apps And Tools
 - [Awesome Marketing](https://github.com/marketingtoolslist/awesome-marketing)
 - [Top AI Directories](https://github.com/best-of-ai/ai-directories) - An awesome list of best top AI directories to submit your ai tools
+- [TechWorld AI Tools](https://techworldaitools.com/) - Free directory of 1,989 AI tools in 18 categories, free plans listed first.
 
 
 created by [Mahsima Dastan](https://github.com/mahseema)
