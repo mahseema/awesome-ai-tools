@@ -463,6 +463,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - **[Rupert AI](https://www.getrupert.com/)** - AI tools for designers and marketers
 - **[PersonaForce](https://personaforce.ai/)** - Create and chat with AI buyer personas for smarter marketing
 - **[Publish7](https://publish7.com/)** -AI Agents to revolutionize digital marketing for Retail and E-commerce success.
+- **[NicheRadar](https://nicheradar.lumorb.com/?utm_source=github&utm_medium=directory&utm_campaign=nr22_growth_seo&utm_content=mahseema_awesome_ai_tools)** - AI B2B/SaaS blue-ocean demand discovery, incumbent competitor gap mining, and structured ICP brief intelligence with zero-auth OpenAPI & remote MCP server.
 - **[Keyla.AI](https://keyla.ai/)** - Create video ads in minutes
 
 
