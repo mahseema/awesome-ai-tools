@@ -343,6 +343,7 @@ Add table-of-contents, search, bookmarks, and export to long AI chats. Browse an
 - [Creator AI](https://www.creaitor.ai/) — The AI writing tool that will help you take your writing to the next level!
 - [Daydrm](https://www.daydrm.ai/) — AI tool for creative advertising ideas. Concepts-on-demand for creatives and agencies. A large language model trained on human-written creative advertising campaigns
 - [DeepL](https://deepl.com/) — DeepL is the world's most accurate and nuanced machine translation.
+- [DeepTranslate](https://deeptranslate.ai/) — AI bilingual webpage, layout-preserving LaTeX PDF, EPUB, batch manga OCR, and YouTube dual-subtitle translator for Chrome, Edge, and Firefox with free BYOK and local offline Ollama.
 - [DREAM.page](https://dream.page/) — Write and publish with the magic of AI!
 - [Dubverse](https://dubverse.ai/) — Make your content multilingual at a click of a button and reach more people.
 - [Easy-Peasy.AI](https://easy-peasy.ai/) — Easy-Peasy.AI will save you time and help you produce polished content quickly and easily.
