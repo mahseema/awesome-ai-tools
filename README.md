@@ -402,6 +402,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [Kleo AI](https://kleooai.com/) - Chat-based AI studio for video, pictures, voice and music with Seedance 2.5, Kling 4.0, Wan 3.0 and Nano Banana Pro; shows the exact price before each generation.
 
 
 ### Animation
