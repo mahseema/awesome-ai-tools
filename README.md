@@ -545,7 +545,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
-
+- [Ouba AI Interview Coach](https://interview.redboook.cn/en/) - Free bilingual (English & Chinese) AI mock interview coach with 5-dimension quote-verified transcript feedback and up to 8 free sessions/day (MIT open source).
 
 ## Learning resources
 
