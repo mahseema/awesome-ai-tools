@@ -549,6 +549,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 ## Learning resources
 
+- [InkDraft for iPad](https://inkdraft.org/) - Native iPad Apple Pencil notebook with a read-only MCP connector so students can check handwritten math, diagrams, and annotated PDFs in ChatGPT and Claude without repeated screenshots.
 - [Learn Prompting](https://learnprompting.org/) - A free, open-source course on communicating with artificial intelligence.
 - [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) - Guide and resources for prompt engineering.
 - [ChatGPT prompt engineering for developers](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/) - A short course by Isa Fulford (OpenAI) and Andrew Ng (DeepLearning.AI).
