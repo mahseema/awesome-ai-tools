@@ -270,6 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [Mint Modeler](https://mint.gg) - AI 3D model generator, ~5,470 free CC0 1.0 GLB 3D models, remote MCP server (`https://mcp.mint.gg/mcp`) for coding agents, and MIT-licensed Three.js agent skills.
 
 
 ## Code
