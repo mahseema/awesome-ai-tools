@@ -190,7 +190,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [ReBillion.ai](https://tc.rebillion.ai/) - AI-powered transaction coordination and workflow automation for real estate professionals
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
-
+- [KovaTools Studio](https://kovatoolsstudio.com) - 11 zero-retention, no-login AI and browser-local tools for PDF invoice-to-Excel VAT auditing, formula-locked Office/SRT/EPUB translation, contract review, and developer utilities.
 
 ### Meeting assistants
 
