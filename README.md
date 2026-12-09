@@ -402,6 +402,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [Generator AI Free](https://generatoraifree.com/) - Browser-based AI video and image studio supporting Text-to-Video, Image-to-Video, First & Last Frame, and 20-asset MAGI-2 Omni-Reference across 37 models with free starter credits.
+
 
 
 ### Animation
