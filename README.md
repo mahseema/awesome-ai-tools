@@ -190,6 +190,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [ReBillion.ai](https://tc.rebillion.ai/) - AI-powered transaction coordination and workflow automation for real estate professionals
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
+- [CChello](https://cchello.com/?utm_source=github&utm_medium=awesome&utm_campaign=awesome_ai_tools) - Run the official unmodified Claude Desktop app (Cowork, Desktop Code, Artifacts, and MCP) on Windows & macOS with free trial credits and pay-as-you-go billing
 
 
 ### Meeting assistants
