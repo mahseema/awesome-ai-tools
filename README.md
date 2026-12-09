@@ -545,6 +545,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+- [Unive AI](https://unive.ai/?utm_source=awesome-ai-tools&utm_medium=directory&utm_campaign=listing) - AI admissions tutor for US college applicants. Reviews the whole application, grades essays, flags AI-sounding text, estimates admission chances and finds scholarships.
 
 
 ## Learning resources
