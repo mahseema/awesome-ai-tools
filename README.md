@@ -193,7 +193,6 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [BlueBlox AI Sidebar](https://blueblox.global) - Free Chrome and Edge AI sidebar combining Gemini 4 Hydrogen and DeepSeek V4.1 Flash side by side with no login, YouTube timestamp summaries, 5MB PDF/Word/Excel chat, 58-language in-place translation, and optional local secret redaction.
 
 
-
 ### Meeting assistants
 
 - [Otter.ai](https://otter.ai/) - A meeting assistant that records audio, writes notes, automatically captures slides, and generates summaries.
