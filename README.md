@@ -1,2222 +1,1948 @@
-[![Awesome](https://img.shields.io/badge/Awesome-AI-000000.svg?logo=github&labelColor=24292e)](#)
-![GitHub Stars](https://img.shields.io/github/stars/eudk/awesome-ai-tools?style=social)
-![GitHub Forks](https://img.shields.io/github/forks/eudk/awesome-ai-tools?style=social)
-![GitHub Contributors](https://img.shields.io/github/contributors/eudk/awesome-ai-tools)
-![Last Commit](https://img.shields.io/github/last-commit/eudk/awesome-ai-tools)
-![GitHub License](https://img.shields.io/github/license/eudk/awesome-ai-tools)
-
-# Comprehensive List of AI Tools
-
-<p align="center">
-  <img src="https://images.unsplash.com/photo-1677442135703-1787eea5ce01?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="AI Image" width="400"/>
-</p>
-
-
-<p align="center">
-  <a href="https://chat.openai.com/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/ChatGPT-Logo.svg/250px-ChatGPT-Logo.svg.png" alt="ChatGPT Logo" width="70"/>
-  </a>
-  <a href="https://claude.ai/" target="_blank">
-    <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/claude-ai-icon.png" alt="Claude AI Icon" width="70"/>
-  </a>
-  <a href="https://www.midjourney.com/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Midjourney_Emblem.png" alt="MidJourney Emblem" width="70"/>
-  </a>
-  <a href="https://platform.deepseek.com/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/DeepSeek_logo.svg/1920px-DeepSeek_logo.svg.png" alt="DeepSeek Logo" width="200"/>
-  </a>
-</p>
-
-Welcome to a curated collection of tools, models, and platforms across the rapidly evolving landscape of artificial intelligence (AI) and machine learning (ML). This repository has been actively maintained since 2023 and aims to provide a reliable, up-to-date reference for the AI ecosystem.
-
-This repository focuses on the most relevant systems across:
-- large language models (LLMs)
-- multimodal generation (image, video, audio)
-- AI agents and automation
-- developer platforms and APIs
-- infrastructure and supporting tools
-
-It is designed as a practical resource for developers, professionals, and enthusiasts looking to explore tools, understand the ecosystem, and build real-world AI applications.
-
-### A Living, Community-Driven Guide
-
-This is a dynamic resource, continuously updated to reflect the fast-moving AI landscape. It is curated through community contributions, ongoing research, and iterative cleanup to maintain a high-signal and relevant collection.
-
-**Please Note:**
-
-- **Independence:** This is an independent, community-driven project. We are not affiliated with, sponsored by, or endorsing any of the tools listed.
-- **Accuracy:** The AI space evolves rapidly. Links, pricing, and features may change — always verify details on official sources.
-- **Due diligence:** Tools vary in quality, safety, and maturity. Please conduct your own research before using them.
-- **No guarantees:** Some tools may be outdated, low quality, or unreliable — always double-check.
-   
-> **Ready to contribute?**
-> Before contributing, please review the [Contribution Guidelines](./CONTRIBUTING.md).  
-> This helps keep the list consistent and high quality.
-
-> **Note:** The repository is currently undergoing a quality review and cleanup phase.  
-> Submissions are still welcome, but low-effort or duplicate pull requests may be declined.
-
-Found a broken link or something missing? Feel free to [open an issue](https://github.com/eudk/awesome-ai-tools/issues) or [submit a pull request](https://github.com/eudk/awesome-ai-tools/pulls).
-
-<a name="top"></a>
-
-### 🙌 Contributors
-
-<a href="https://github.com/eudk/awesome-ai-tools/contributors">
-  <img src="https://contrib.rocks/image?repo=eudk/awesome-ai-tools" width="500"/>
-</a>
-<br><br>
-
-## 🔗 Navigation Table
-
-| Category                                                                          | Description                                                                   |
-| --------------------------------------------------------------------------------- | ----------------------------------------------------------------------------- |
-| [🧠 Major AI Platforms & Model Ecosystems](#-major-ai-platforms--model-ecosystems) | Overview of leading AI platforms and model ecosystems including OpenAI, Google, Anthropic, Meta, Mistral, and xAI. |
-| [🤖 OpenAI](#openai) | GPT models, ChatGPT, Codex, and OpenAI’s API ecosystem. |
-| [🔍 Google](#google) | Gemini models, Veo, Imagen, and Google’s AI ecosystem. |
-| [🤖 xAI / Grok](#xai-grok) | Grok models, real-time data integration, and multi-agent systems. |
-| [🧠 Anthropic](#anthropic) | Claude models focused on long-context reasoning and reliability. |
-| [💻 Claude Code](#claude-code) | Agentic coding system built for full software engineering workflows. |
-| [🧑‍💻 OpenAI Codex](#openai-codex) | Autonomous coding agent for development, debugging, and workflows. |
-| [🧑‍💻 Perplexity](#perplexity) | Web-grounded AI system for search, multi-step reasoning, and source-based answers. |
-| [🇨🇳 Leading Chinese AI Models](#-leading-chinese-ai-models)                       | Powerful and popular large language models from China.                        |
-| [🪦 AI Graveyard](./AI_GRAVEYARD.md) | Discontinued, retired, or replaced AI tools and models |
-| [🦞 OpenClaw Ecosystem](#-openclaw-ecosystem) | OpenClaw, ZeroClaw and related autonomous AI agent frameworks. |
-| [🤖 Other AI Agents](#other-ai-agents) | Collection of notable AI agent frameworks and autonomous systems beyond the major ecosystems. |
-| [🛠️ AI Agent Tools](#ai-agent-tools) | Supporting tools, libraries, and research resources for building and running AI agents. |
-| [🎓 Free Stuff for Students & Educators](#-free-stuff-for-students--educators)    | Free access to professional-grade tools, software, and cloud credits.         |
-| [🤖 AI-Driven Robots and Robotic Dogs](#-ai-driven-robots-and-robotic-dogs)       | Cutting-edge robotics powered by AI.                                          |
-| [🤖 AI-Related Tools](#-ai-related-tools)                                         | Miscellaneous tools leveraging AI technology.                                 |
-| [🆕 Additional AI and Productivity Tools](#-additional-ai-and-productivity-tools) | New AI tools and services for productivity and innovation.                    |
-| [💾 GPU Rental Services](#-gpu-rental-services-for-large-language-models)         | Services for renting GPUs to train and deploy AI models.                      |
-| [🌐 Chrome Extensions](#-list-of-google-chrome-extensions)                        | Useful AI-powered Chrome extensions.                                          |
-| [🖋️ Learning AI/ML](#learning-ai-and-ml)                                          | Resources for learning AI and machine learning.                               |
-| [Image Generation Tools](#image-generation-tools)                                 | Tools for generating high-quality AI-driven images.                           |
-| [Custom GPT Sites](#custom-gpt-sites)                                             | Custom GPT-powered websites and platforms.                                    |
-| [Video Generation Tools](#video-generation-tools)                                 | AI tools for generating and editing videos.                                   |
-| [Sound Generation Tools](#sound-generation-tools)                                 | AI tools for creating and modifying sound.                                    |
-| [♫ Music Generation Tools](#-music-generation-tools)                              | Tools for composing music using AI.                                           |
-| [Voice-Related AI Tools](#voice-related-ai-tools)                                 | Applications for voice synthesis and enhancement.                             |
-| [Media Enhancement Tools](#media-enhancement-ai-tools)                            | AI tools for enhancing media quality.                                         |
-| [AI for Photo Editing](#ai-tools-for-photo-editing)                               | AI tools designed for professional photo editing.                             |
-| [🖼️ Image Prompting Tools](#tools-for-better-image-prompting)                     | Tools to create better prompts for image generation models.                   |
-| [API Integration Sites](#sites-with-api-integration)                              | Websites offering API integrations for AI models.                             |
-| [🛠️ AI Compilers/Code Assistants](#ai-powered-compilers-and-code-assistants)      | Tools for coding and compiling with AI assistance.                            |
-| [🛠️ LLM Ops](#llm-ops)                                                            | Operations and infrastructure for large language models.                      |
-| [🛠️ Consumer AI Hardware](#consumer-ai-hardware)                                  | Hardware designed for running AI applications at home.                        |
-| [💻 Software for Large Language Models](#-software-for-large-language-models)     | Software for training and using large AI language models.                     |
-
-### **Your contributions and suggestions are welcome to keep this list comprehensive and up-to-date!**
-
-<a href="https://www.buymeacoffee.com/eudk" target="_blank"><img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" style="height: 41px !important;width: 174px !important;box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;-webkit-box-shadow: 0px 3px 2px 0px rgba(190, 190, 190, 0.5) !important;" ></a>
-
----
-
-<p align="center">
-  <a href="https://chat.openai.com/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/ChatGPT-Logo.svg/250px-ChatGPT-Logo.svg.png" alt="ChatGPT Logo" width="70"/>
-  </a>
-  <a href="https://claude.ai/" target="_blank">
-    <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/claude-ai-icon.png" alt="Claude AI Icon" width="70"/>
-  </a>
-  <a href="https://www.midjourney.com/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Midjourney_Emblem.png" alt="MidJourney Emblem" width="70"/>
-  </a>
-  <a href="https://platform.deepseek.com/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/DeepSeek_logo.svg/1920px-DeepSeek_logo.svg.png" alt="DeepSeek Logo" width="200"/>
-  </a>
-</p>
-
----
-
-## 🧠 Major AI Platforms & Model Ecosystems
-
-[🔝 Back to Top](#top)
-
-This section covers the leading AI platforms and model ecosystems used globally, including both proprietary and open-weight systems. These platforms provide state-of-the-art capabilities across reasoning, coding, multimodal generation, and agent-based workflows.
-
----
-### OpenAI
-
-<p>
-  <a href="https://openai.com" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/OpenAI_Logo.svg" alt="OpenAI Logo" width="150"/>
-  </a>
-</p>
-
-
-A leading AI company focused on advanced multimodal and agent-based systems. OpenAI develops ChatGPT and a widely used API platform for text, image, audio, and computer-use models.
-
-- **[ChatGPT](https://chat.openai.com/)** - The primary interface for interacting with OpenAI models, supporting chat, coding, data analysis, research, and agent workflows.
-
-- **Flagship Models (Current)**:
-  - **GPT-5.5** – Latest flagship model for advanced reasoning, coding, research, data analysis, and agentic workflows.
-  - **GPT-5.5 Thinking** – Reasoning-focused version available in ChatGPT for harder multi-step tasks.
-  - **GPT-5.5 Pro** – Higher-accuracy variant for demanding professional and research workloads.
-  - **GPT-5.4** – Previous flagship model, still relevant as part of the GPT-5.x model family.
-  - **GPT-5.4 Pro** – Previous high-performance variant for complex reasoning and professional work.
-  - **GPT-5.4 Mini / Nano** – Smaller variants optimized for speed, cost-efficiency, and scale.
-
-- **Model Direction**:
-  - GPT-5.5 builds on GPT-5.4 with stronger coding, reasoning, tool use, and agentic task performance.
-  - OpenAI continues consolidating reasoning, coding, multimodal, and agent capabilities into the GPT-5.x family.
-  - Earlier variants are gradually being replaced, absorbed, or positioned as smaller/faster options.
-
-- **Multimodal & Specialized Models**:
-  - **gpt-image-1** – Current image generation model with strong editing and prompt adherence.
-  - **gpt-realtime / gpt-audio** – Models for speech, transcription, and real-time interaction.
-  - **Computer use models** – Models designed for operating software interfaces and completing agentic computer tasks.
-
-- **API Platform**:
-  - Supports **Responses API** and **Chat Completions API**
-  - Key capabilities:
-    - Tool / function calling
-    - Structured outputs
-    - Agent workflows
-    - Computer use and automation
-    - Long-context support, including very large context windows depending on model
-
-- **Pricing Tiers**:
-  - **Free** – Limited ChatGPT usage
-  - **Plus ($20/month)** – Higher limits and access to more capable models
-  - **Pro ($100/200 month)** – Higher usage limits, access to the most capable models, and more advanced tools such as Deep Research and Codex
-  - **Business / Enterprise / Edu** – Team and organization plans with higher limits and admin controls
-  - **API** – Pay-as-you-go access across available model families
-
-### OpenAI Codex
-
-<p>
-  <a href="https://openai.com/codex" target="_blank">
-    <img src="https://images.ctfassets.net/kftzwdyauwt9/2Z64goaCYuEmGe825kLJFB/9bc3f606fcceff406082118e9d9a8fb4/codex_share-image_v1.png?w=1600&h=900&fit=fill" alt="OpenAI Codex Logo" width="150"/>
-  </a>
-</p>
-
-OpenAI Codex is an agent-based coding system built on top of the latest GPT-5 model family. It has evolved from a code-generation model into a full software engineering platform capable of writing, editing, running, and reviewing code autonomously.
-
-- **[Codex](https://openai.com/codex)** - OpenAI’s platform for agentic coding workflows and automated software development tasks.
-
-- **Core Models**:
-  - **GPT-5.3-Codex** – Advanced Codex-native agentic coding model for software engineering, terminal use, and broader computer-based workflows
-  - **GPT-5.2-Codex** – Coding-focused GPT-5.2 variant optimized for long-horizon development, refactoring, migrations, Windows workflows, and cybersecurity-related tasks
-  - **GPT-5-Codex** – Earlier GPT-5-based Codex model optimized for agentic coding tasks in Codex and similar environments
-  - **Codex variants (fast / low-latency)** – Optimized versions for interactive coding and rapid iteration
-
-- **Capabilities**:
-  - **Full codebase understanding** – Reads, edits, and navigates large repositories
-  - **Autonomous development tasks** – Can implement features, refactor code, and manage workflows
-  - **Testing & debugging** – Runs tests, identifies issues, and proposes fixes
-  - **Tool & environment interaction** – Works with terminals, files, and developer tools
-  - **Parallel execution** – Handles multiple coding tasks simultaneously
-  - **Code review** – Reviews changes and can identify bugs before deployment
-
-- **Agent Platform**:
-  - Runs tasks in **sandboxed environments** with access to project files
-  - Supports long-running and multi-step workflows
-  - Available via:
-    - ChatGPT
-    - Codex CLI
-    - IDE integrations
-    - Codex web
-    - GitHub integrations
-    - Developer APIs / SDKs where supported
-
-- **Positioning**:
-  - A shift from “code assistant” → **autonomous software engineering agent**
-  - Competes with tools like Claude Code and GitHub Copilot Agents
-  - Increasingly integrated into the broader OpenAI ecosystem through ChatGPT, Codex, and the API platform
----
-
-### Google
-
-<p>
-  <a href="https://ai.google" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/1920px-Google_2015_logo.svg.png" alt="Google AI Logo" width="150"/>
-  </a>
-</p>
-
-Google is a powerhouse in AI research and infrastructure, building the Gemini family and integrating AI deeply across Search, Workspace, Android, Cloud, and creative tools.
-
-- **[Google Gemini](https://gemini.google.com/)** - Google’s main conversational interface for interacting with its latest AI models.
-
-- **Flagship Models**:
-  - **Gemini 3.5 Flash** – Google’s current stable Gemini 3.5 model for agentic tasks, coding, reasoning, and fast multimodal workflows.
-  - **Gemini 3.1 Pro** – Higher-end Pro model for complex workflows, stronger reasoning, and demanding real-world tasks.
-  - **Gemini 3 Flash** – Fast frontier model optimized for speed, cost-efficiency, and everyday use.
-  - **Gemini 3.1 Flash-Lite** – Lightweight model optimized for high-volume and cost-sensitive use.
-  - **Gemini 3.1 Flash Live** – Built for more natural real-time audio and live multimodal interaction.
-
-- **Creative Models**:
-  - **Veo 3.1** – Google’s current video generation model family, with stronger control, better consistency, and native audio support.
-  - **Imagen 4 / Nano Banana Pro / Nano Banana 2** – Google’s current image generation and editing models, focused on quality, speed, prompt adherence, and higher-end visual creation.
-  - **Lyria 3 / Lyria 3 Pro / Lyria 3 Clip** – Google’s latest generative music models for creating custom tracks, loops, previews, and soundtracks.
-
-- **Open / Local Models**:
-  - **Gemma 4** – Google’s newest open model family, built for advanced reasoning and agentic workflows, and designed to run well on consumer GPUs.
-  - **Gemma 4 12B** – Mid-sized multimodal Gemma model designed for local and laptop-friendly agentic workflows.
-  - **Gemma 3 / 3n** – Earlier lightweight open models still relevant for efficient and local-first deployments.
-  - **FunctionGemma / ShieldGemma / EmbeddingGemma** – Specialized open models for tool use, safety classification, and embeddings.
-
-- **Key Features**:
-  - **Native multimodality** – Strong support across text, image, audio, and video.
-  - **Massive context** – Built for long-context reasoning and large-scale document / code analysis.
-  - **Deep ecosystem integration** – Embedded across Google Search, Workspace, Android, Cloud, and creative products.
-  - **Creative tooling** – Google now has serious first-party image, video, and music generation instead of only chat-focused models.
-
-- **Developer Platform**:
-  - **[Vertex AI](https://cloud.google.com/vertex-ai)** - Google Cloud’s enterprise AI platform for accessing Gemini, Imagen, Veo, Gemma, embeddings, and broader MLOps tooling.
-  - **Google AI Studio** - Lightweight environment for quickly testing Gemini and other Google models.
----
-## xAI Grok 
-[🔝 Back to Top](#top)
-
-xAI develops the Grok family of models and multimodal systems, with a focus on real-time information, reasoning, and large-scale deployment. The ecosystem is tightly integrated with the X platform and accessible via API.
-
-<p align="center">
-  <img src="https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/01/Grok_logo.png" width="420"/>
-</p>
-
-- **[xAI](https://x.ai/)** — Company → [News](https://x.ai/news) · [API docs](https://docs.x.ai/) · [API console](https://console.x.ai/) · [GitHub](https://github.com/xai-org)  
-- **[grok.com](https://grok.com/)** — Main chat interface (web, iOS, Android), also integrated into X  
-
----
-
-### Models
-
-- **Grok 4.3** — Current flagship API model  
-  - Model name:
-    - `grok-4.3`
-  - Supports **text + image input**, configurable reasoning, function calling, structured outputs, and agentic tool use  
-  - Up to **1M token context**  
-  - Recommended default model for most API workloads  
-
-- **Grok 4.20 API variants** — Current specialized API model variants  
-  - Includes:
-    - `grok-4.20-0309-reasoning`  
-    - `grok-4.20-0309-non-reasoning`  
-    - `grok-4.20-multi-agent-0309`  
-  - Supports **reasoning, non-reasoning, and multi-agent modes**  
-  - Up to **1M token context**  
-  - Designed for coding, math, agents, and complex workflows  
-
-- **Grok Build 0.1** — Coding model / agent system  
-  - Model name:
-    - `grok-build-0.1`
-  - Built for agentic coding workflows  
-  - Powers Grok Build CLI and developer workflows  
-  - Up to **256k token context**  
-
-- **Grok 4 Heavy** — Advanced consumer variant  
-  - Uses **multi-agent parallel reasoning** for harder problems  
-  - Highest capability tier in Grok subscription plans  
-
-- **Grok 4.1 Fast variants** — Previous fast API generation  
-  - `grok-4-1-fast-reasoning`  
-  - `grok-4-1-fast-non-reasoning`  
-  - Previously optimized for **low latency and cost-sensitive workloads**  
-  - Retired API slugs now redirect to Grok 4.3  
-
-- **Grok 3** — Previous generation  
-  - Introduced DeepSearch, Think mode, and large-scale training  
-  - Retired API slug now redirects to Grok 4.3  
-
-- **Grok 1** — Open-weight release  
-  - ~314B MoE base model  
-  - Apache 2.0 → [Hugging Face](https://huggingface.co/xai-org/grok-1)  
-
----
-
-### Multimodal
-
-- **Grok Imagine** — Image + video generation system  
-  - Models:
-    - `grok-imagine-image`  
-    - `grok-imagine-image-quality`  
-    - `grok-imagine-video`  
-    - `grok-imagine-video-1.5-preview`  
-  - Supports generation + editing workflows  
-  - Available via API and Grok interface  
-
-- **Aurora** — Earlier image-generation model  
-  - Autoregressive image model previously used for Grok image generation  
-  - Focused on photorealism and multimodal input  
-  - Superseded by Grok Imagine for current image / video API workflows  
-
----
-
-### Agent & Platform Capabilities
-
-- **Real-time data integration** — Native access to live web + X data through search tools  
-- **Agent workflows** — Tool use, browsing, code execution, and multi-step execution  
-- **Multi-agent systems** — Exposed through Grok Heavy and `multi-agent` model variants  
-- **Grok Build CLI** — Terminal-based coding agent for software engineering workflows  
-- **Tooling**:
-  - Web search  
-  - X search  
-  - Code execution  
-  - Retrieval / document processing  
-  - Remote MCP tools  
-
----
-
-### API Pricing (USD, official)
-
-- **Grok 4.3 / Grok 4.20 variants**:
-  - **$1.25 / 1M input tokens**  
-  - **$0.20 / 1M cached input tokens**  
-  - **$2.50 / 1M output tokens**  
-
-- **Grok Build 0.1**:
-  - **$1.00 / 1M input tokens**  
-  - **$0.20 / 1M cached input tokens**  
-  - **$2.00 / 1M output tokens**  
-
-- **Grok Imagine**:
-  - Image generation from **$0.02 / image**  
-  - Higher-quality image generation up to **$0.07 / image**  
-  - Video generation from **$0.05 / second** depending on model and resolution  
-
-- **Voice / Audio**:
-  - Voice Agent API — **$0.05 / min** (~$3/hour)  
-  - Text-to-Speech — **$15.00 / 1M characters**  
-  - Speech-to-Text — from **$0.10 / hour**  
-
----
-
-### Subscriptions & Plans
-
-- **Free tier**
-  - Limited queries and features  
-
-- **SuperGrok Lite**
-  - Lower-cost standalone Grok plan  
-
-- **SuperGrok (~$30/month)**
-  - Full Grok access  
-  - Higher limits and priority usage  
-
-- **SuperGrok Heavy**
-  - Access to **Grok Heavy (multi-agent)**  
-  - Maximum limits and advanced features  
-
-- **X Premium (~$8/month)**
-  - Enhanced Grok access bundled with X features  
-
-- **X Premium+ (~$40/month)**
-  - Higher Grok access bundled with X features  
-
-- **Grok Business**
-  - Team-based access and admin controls  
-
-- **Enterprise**
-  - Custom pricing / deployment  
-
-
----
-### Anthropic
-[🔝 Back to Top](#top)
-
-<p>
-  <a href="https://www.anthropic.com" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Claude_AI_logo.svg/1920px-Claude_AI_logo.svg.png" alt="Anthropic Logo" width="150"/>
-  </a>
-</p>
-
-Anthropic focuses on building reliable, interpretable, and safety-aligned AI systems. It develops the Claude family of models, widely used for long-context reasoning, coding, and enterprise workflows.
-
-- **[Claude.ai](https://claude.ai/)** - The main interface for interacting with Claude models, supporting chat, documents, coding, and agent-style workflows.
-
-- **Current Models (Primary)**:
-  - **Claude Opus 4.8** – Anthropic’s most capable public model, designed for complex reasoning, advanced coding, agent workflows, and long-running task execution.
-  - **Claude Sonnet 4.6** – Default model balancing performance, speed, intelligence, and cost.
-  - **Claude Haiku 4.5** – Fastest model optimized for quick responses and high-throughput tasks.
-
-- **Still Available / Selectable Models**:
-  - **Claude Opus 4.7** – Previous flagship, still available for compatibility and specific workloads.
-  - **Claude Opus 4.6** – Earlier Opus model for deep reasoning, coding, and long-running agent workflows.
-  - **Claude Opus 4.5** – Previous flagship, still available for compatibility and specific workloads.
-  - **Claude Sonnet 4.5** – Earlier balanced model, widely used in production systems.
-
-- **Capabilities**:
-  - **Up to ~1M token context window** – Enables processing of very large documents, codebases, and multi-step workflows.
-  - **Extended / adaptive thinking** – Optional deeper reasoning and effort control for complex tasks.
-  - **Agent workflows** – Designed for multi-step execution, tool use, and long-running processes.
-
-- **Model Structure**:
-  - **Opus** – Maximum capability and reasoning depth.
-  - **Sonnet** – Balanced performance and efficiency.
-  - **Haiku** – Speed and low latency.
-
-- **Next-Generation / Restricted**:
-  - **Claude Mythos Preview** – Invitation-only research preview model for defensive cybersecurity workflows.
-  - Part of Anthropic’s Project Glasswing.
-  - No public self-serve access.
-
-- **Key Differentiators**:
-  - **Constitutional AI** – Safety-first training approach.
-  - **Industry-leading long context** – Strong performance on large inputs.
-  - **Enterprise reliability** – Consistent, structured outputs for real-world workflows.
-
-### Claude Code
-
-<p>
-  <a href="https://claude.com/product/claude-code" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Claude_AI_logo.svg/1920px-Claude_AI_logo.svg.png" alt="Claude Code Logo" width="150"/>
-  </a>
-</p>
-
-Claude Code is Anthropic’s agentic coding system designed to handle full software engineering workflows. Unlike traditional code assistants, it operates directly inside your development environment and can execute multi-step tasks autonomously.
-
-- **[Claude Code](https://claude.com/product/claude-code)** – AI coding agent that works in your terminal, IDE, desktop app, or browser.
-
-- **Core Models**:
-  - Uses Claude model-family aliases such as **Opus**, **Sonnet**, and **Haiku**, resolving to the latest available models depending on configuration and task needs.
-
-- **Capabilities**:
-  - **Full codebase understanding** – Reads and maps entire repositories automatically.
-  - **Multi-file editing** – Makes coordinated changes across large codebases.
-  - **Autonomous workflows** – Can implement features, fix bugs, and handle tasks end-to-end.
-  - **Command execution** – Runs terminal commands, scripts, and developer tools.
-  - **Tool integration** – Works with Git, CI/CD, databases, and external services.
-  - **Parallel agents** – Supports multi-agent workflows and background agents.
-
-- **Interfaces & Usage**:
-  - Terminal (primary interface)
-  - VS Code / JetBrains integrations
-  - Desktop app
-  - Web interface
-  - Slack / team workflows
-
-- **Agent System**:
-  - Uses **tool-based execution** (files, shell, APIs, web).
-  - Supports **long-running tasks and multi-step reasoning**.
-  - Can operate with **memory/context across workflows**.
-
-- **Platform Features**:
-  - **Code Review / CI workflows** – Automates pull request review and issue triage through GitHub Actions or GitLab CI/CD.
-  - **GitHub / GitLab integration** – Reads issues, writes code, and opens PRs.
-  - **Configurable agent behavior** – Supports custom instructions, skills, hooks, and workflows.
-
-- **Positioning**:
-  - A shift from “code assistant” → **autonomous software engineering agent**.
-  - Competes directly with:
-    - OpenAI Codex
-    - Cursor (agent mode)
-    - GitHub Copilot Agents
-  - Particularly strong in **long-context coding and large codebase understanding**.
----
-### Meta AI
-[🔝 Back to Top](#top)
-
-<p>
-  <a href="https://ai.meta.com" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Meta_Platforms_Inc._logo.svg/1920px-Meta_Platforms_Inc._logo.svg.png" alt="Meta AI Logo" width="150"/>
-  </a>
-</p>
-
-Meta is a leading force in open-weight AI, focused on making powerful foundation models widely accessible. Its Llama family is one of the most adopted model ecosystems for local, research, and commercial use.
-
-- **[Meta Llama](https://ai.meta.com/llama/)** - Official hub for Llama models, research, and releases.
-
-- **Flagship Models (Current)**:
-  - **Llama 4 Scout** – Current open-weight multimodal model optimized for efficiency, long context, and broad deployment  
-  - **Llama 4 Maverick** – Current higher-capability open-weight multimodal model for reasoning, coding, and assistant-style use  
-  - **Llama 4 Behemoth** – Previewed large teacher model used to improve the Llama 4 family  
-  - **Llama 3.3 70B** – Strong previous-generation text model offering performance close to larger Llama 3.1 models at lower serving cost  
-
-- **Multimodal Models**:
-  - **Llama 4 Scout / Maverick** – Native multimodal models supporting text and image understanding  
-  - **Llama 3.2 Vision** – Earlier vision-capable Llama model family, still relevant for image understanding workflows  
-
-- **Specialized Models**:
-  - **Code Llama (legacy)** – Earlier coding-focused models, still used but largely superseded by newer Llama 3.x / 4.x models  
-  - **Instruct / Chat variants** – Fine-tuned versions for conversational and task-oriented use  
-
-- **Open-Weight Strategy**:
-  - Models are released with weights (not fully open-source, but widely usable)  
-  - Can be fine-tuned, self-hosted, and deployed without API dependency  
-  - Strong ecosystem across Hugging Face and local inference tools  
-
-- **Local & Deployment Ecosystem**:
-  - Runs locally on consumer and enterprise hardware depending on size  
-  - Common tooling:
-    - **[Ollama](https://ollama.com/)**  
-    - **[LM Studio](https://lmstudio.ai/)**  
-    - **vLLM / Text Generation Inference (TGI)**  
-  - Supported across major cloud providers (AWS, Azure, GCP)  
-
-- **Meta AI Assistant**:
-  - **[Meta AI](https://www.meta.ai/)** – Integrated assistant across WhatsApp, Instagram, Messenger, and web  
-  - Powered by latest Llama models and Meta’s internal systems  
----
-
-### Mistral AI
-[🔝 Back to Top](#top)
-
-<p>
-  <a href="https://mistral.ai" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Mistral_AI_logo_%282025%E2%80%93%29.svg/1280px-Mistral_AI_logo_%282025%E2%80%93%29.svg.png" alt="Mistral AI Logo" width="150"/>
-  </a>
-</p>
-
-Based in Paris 🇪🇺, Mistral AI is a leading European AI company focused on efficient, high-performance models across open-weight and commercial offerings. It has rapidly expanded into a full-stack AI platform including multimodal, reasoning, coding, and audio systems.
-
-- **[Le Chat](https://chat.mistral.ai/)** - Mistral’s official conversational interface.
-
-- **Flagship Models (Current)**:
-  - **Mistral Medium 3.5** – Current flagship model for instruction-following, reasoning, coding, long-horizon agents, and enterprise workflows  
-  - **Mistral Large 3** – Open-weight flagship model with multimodal capabilities, mixture-of-experts architecture, and strong multilingual performance  
-  - **Mistral Small 4** – Efficient hybrid model combining instruction-following, reasoning, coding, and multimodal capabilities  
-
-- **Open / Edge Models (Ministral)**:
-  - **Ministral 3 (3B / 8B / 14B)** – Lightweight multimodal models designed for local deployment and edge devices  
-  - Strong focus on running efficiently on consumer hardware, embedded systems, and self-hosted deployments  
-
-- **Reasoning Models (Magistral)**:
-  - **Magistral Medium / Small** – Dedicated reasoning models designed for structured problem solving and deeper reasoning workflows  
-
-- **Coding Models**:
-  - **Codestral** – Core code generation and completion model  
-  - **Codestral 25.08** – Updated coding model for enterprise code completion and developer workflows  
-  - **Devstral 2** – Frontier agentic coding model designed for multi-step software engineering tasks  
-
-- **Audio & Multimodal**:
-  - **Voxtral** – Speech understanding and transcription models  
-  - **Voxtral TTS** – Text-to-speech model with multilingual support and voice generation capabilities  
-  - **OCR 3** – Document understanding, OCR, and structured extraction model  
-
-- **Older / Still Used Models**:
-  - **Mixtral (8x7B / 8x22B)** – Earlier MoE models, still widely used but no longer flagship  
-  - **Mistral 7B** – Legacy lightweight model, now mostly replaced by newer small models  
-
-- **Platform & Ecosystem**:
-  - **Mistral AI Studio / API** – Developer platform for building agents, applications, and model-based workflows  
-  - **Mistral Vibe** – Agentic workspace for long-horizon productivity and coding workflows  
-  - Strong support for:
-    - Hugging Face  
-    - Self-hosted inference (vLLM, TGI, Ollama)  
-    - Cloud deployment (AWS, Azure, GCP)  
-
-- **Key Strengths**:
-  - **Efficiency-first engineering** – High performance per compute cost  
-  - **Open-weight leadership in Europe** – Major alternative to US/China AI providers  
-  - **Full-stack expansion** – Now covers text, code, audio, vision, documents, and agents  
----
-
-### Perplexity
-
-<p>
-  <a href="https://www.perplexity.ai" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Perplexity_AI_logo.svg/1280px-Perplexity_AI_logo.svg.png" alt="Perplexity Logo" width="150"/>
-  </a>
-</p>
-
-Perplexity is an AI-based search and research platform that combines large language models with real-time web retrieval and source citations.
-
-- **[Perplexity](https://www.perplexity.ai/)** – Interface for querying, browsing sources, and generating structured answers.
-
-- **Models (Sonar family)**:
-  - **Sonar** – Default model for search-based queries
-  - **Sonar Pro** – Higher-depth retrieval and synthesis
-  - **Sonar Reasoning Pro** – Optimized for multi-step reasoning tasks
-  - **Sonar Deep Research** – Designed for longer, multi-source analysis and report generation
-  - And many more from other providers integrated in their system
-
-- **Capabilities**:
-  - Real-time web search with cited sources  
-  - Multi-step query decomposition and synthesis  
-  - File and document analysis  
-  - Structured outputs and summaries  
-  - Routing across multiple underlying models  
-
-- **Agent / Computer features**:
-  - **Comet** – AI browser with assistant features for browsing, summarizing, email, shopping, and web tasks  
-  - **Computer** – Agentic assistant for longer workflows, browser automation, background tasks, and connected apps  
-  - Supports tool usage and multi-step workflows  
-  - Includes logging, control, and interruption mechanisms  
-
-- **API / Platform**:
-  - **Sonar API** for web-grounded responses  
-  - **Agent API** for model routing, tools, structured outputs, and OpenAI-compatible workflows  
-  - **Search API** for ranked web search results  
-  - **Embeddings API** for text embeddings  
-  - Supports streaming, structured outputs, and tool usage  
-
-- **Access**:
-  - Free tier with limited usage  
-  - Pro tier (~$20/month) with higher limits and advanced models  
-  - Max tier for heavier usage, advanced agent features, and early access  
-  - Enterprise tiers for teams, admin controls, security, and higher limits  
----
-## 🇨🇳 Leading Chinese AI Models
-[🔝 Back to Top](#top)
-
-This section covers several of the most important AI model ecosystems developed by Chinese labs and cloud platforms, including their current flagship models, API pricing, and paid plans where publicly documented.
-
----
-
-### Qwen
-
-<p>
-  <a href="https://chat.qwenlm.ai/" target="_blank">
-    <img src="https://www.searchyour.ai/archivos/qwen-ai-logo.jpg" alt="Qwen Logo" width="150"/>
-  </a>
-</p>
-
-Developed by Alibaba Cloud, Qwen spans consumer chat, commercial APIs, open-weight models, coding models, and multimodal systems.
-
-- **[Qwen Chat](https://chat.qwenlm.ai/)** – Main interface for interacting with Qwen models.
-- **Commercial / API models**:
-  - **[qwen3.6-max-preview](https://www.alibabacloud.com/help/en/model-studio/models)** – Highest-end Qwen model for reasoning-heavy and complex agent workloads
-  - **[qwen3.6-plus](https://www.alibabacloud.com/help/en/model-studio/models)** – Current recommended flagship-style model with 1M context, tool use, coding, and multimodal support
-  - **[qwen3.6-flash](https://www.alibabacloud.com/help/en/model-studio/models)** – Lower-cost model with near-flagship capabilities and 1M context
-  - **[qwen3.5-plus](https://www.alibabacloud.com/help/en/model-studio/model-pricing)** – Earlier high-capability multimodal model, still available
-  - **[qwen-plus](https://www.alibabacloud.com/help/en/model-studio/model-pricing)** – Balanced production model
-  - **[qwen-flash](https://www.alibabacloud.com/help/en/model-studio/model-pricing)** / **[qwen3.5-flash](https://www.alibabacloud.com/help/en/model-studio/model-pricing)** – Lower-cost / faster models
-- **Open-weight models**:
-  - **[Qwen3](https://github.com/QwenLM/Qwen3)**
-  - **[Qwen2.5](https://qwenlm.github.io/blog/qwen2.5/)**
-- **Specialized models**:
-  - **[Qwen3-Coder](https://github.com/QwenLM/Qwen3-Coder)** – Coding-focused family
-  - **[Qwen3-VL](https://github.com/QwenLM/Qwen3-VL)** – Vision-language models
-  - **[Qwen3-Omni](https://github.com/QwenLM/Qwen3-Omni)** – Unified multimodal family
-  - **[Qwen3.5-Omni](https://www.alibabacloud.com/help/en/model-studio/model-pricing)** – Newer multimodal / realtime model line, with preview models temporarily free for model invocation
-  - **[Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS)** – Speech / voice generation
-- **API Pricing (USD, official)**:
-  - **qwen3.6-max-preview** – tiered pricing; starts around **$1.20 / 1M input**, **$6.00 / 1M output** for smaller requests
-  - **qwen3.5-plus** – global pricing starts at **$0.115 / 1M input**, **$0.688 / 1M output**
-  - **qwen-plus** – EU / Hong Kong deployment starts at **$0.40 / 1M input**, **$1.20 / 1M thinking output**, **$4.00 / 1M non-thinking output**
-  - **qwen3.5-flash** – starts at **$0.029 / 1M input**, **$0.287 / 1M output** for requests up to 128K tokens
-  - **qwen-flash** – global pricing starts at **$0.05 / 1M input**, **$0.40 / 1M output** up to 256K input
-  - **qwen3.5-omni-plus / flash** – preview model invocation is temporarily free, but tool calling may still incur fees
-- **Plans / subscriptions**:
-  - **Model Studio Coding Plan Pro** – **$50/month**, includes access to selected coding / agent models including Qwen, Kimi, GLM, and MiniMax models
-  - **Qwen Code OAuth** – Qwen documentation states users can get **1,000 free calls per day** to Qwen3.6-Plus through Qwen Code OAuth
-
----
-
-### DeepSeek
-
-<p>
-  <a href="https://platform.deepseek.com/" target="_blank">
-    <img src="https://play-lh.googleusercontent.com/d2zqBFBEymSZKaVg_dRo1gh3hBFn7_Kl9rO74xkDmnJeLgDW0MoJD3cUx0QzZN6jdsg=w240-h480-rw" alt="DeepSeek Logo" width="150"/>
-  </a>
-</p>
-
-DeepSeek focuses on very low-cost reasoning and strong developer adoption, with a simple public API surface and major open-weight releases.
-
-- **[DeepSeek Platform](https://platform.deepseek.com/)** – API and playground
-- **Core API models**:
-  - **[deepseek-v4-flash](https://api-docs.deepseek.com/quick_start/pricing)** – cheaper V4 model, supports thinking and non-thinking modes
-  - **[deepseek-v4-pro](https://api-docs.deepseek.com/quick_start/pricing)** – stronger V4 model, now priced much lower after the V4-Pro price cut
-  - **deepseek-chat** – legacy alias currently mapped to **DeepSeek-V4-Flash non-thinking mode**
-  - **deepseek-reasoner** – legacy alias currently mapped to **DeepSeek-V4-Flash thinking mode**
-- **Open / research models**:
-  - **[DeepSeek-V3](https://github.com/deepseek-ai/DeepSeek-V3)**
-  - **[DeepSeek-R1](https://github.com/deepseek-ai/DeepSeek-R1)**
-  - **[DeepSeek-VL2](https://github.com/deepseek-ai/DeepSeek-VL2)**
-  - **[Janus / Janus-Pro](https://github.com/deepseek-ai/Janus)**
-- **API Pricing (USD, official)**:
-  - **deepseek-v4-flash**:
-    - **Input cache hit** – **$0.0028 / 1M tokens**
-    - **Input cache miss** – **$0.14 / 1M tokens**
-    - **Output** – **$0.28 / 1M tokens**
-  - **deepseek-v4-pro**:
-    - **Input cache hit** – **$0.003625 / 1M tokens**
-    - **Input cache miss** – **$0.435 / 1M tokens**
-    - **Output** – **$0.87 / 1M tokens**
-  - **deepseek-v4-pro pricing now reflects the major 75% price reduction**
-- **Capabilities**:
-  - **1M context** on current public API endpoints
-  - Up to **384K max output**
-  - Thinking mode, tool calls, JSON output, prefix completion, FIM completion, context caching, and OpenAI / Anthropic-compatible API usage
-- **Plans / subscriptions**:
-  - **No subscription tiers**
-  - **No tiered pricing plans**
-  - Usage is prepaid / top-up based
-- **Positioning**:
-  - One of the cheapest serious APIs on the market
-  - Especially attractive for reasoning, coding, and cost-sensitive agent workflows
-  - Current V4 pricing is aggressive enough that DeepSeek is now one of the main pressure points in global API pricing
-
----
-
-### Kimi
-
-<p>
-  <a href="https://www.kimi.com/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/en/8/87/Kimi-logo-2025.png" alt="Kimi Logo" width="150"/>
-  </a>
-</p>
-
-Kimi (Moonshot AI) focuses on long-context work, coding, multimodal input, and agent-based workflows.
-
-- **[Kimi](https://www.kimi.com/)** – Main consumer interface
-- **[Kimi API Platform](https://platform.kimi.ai/)** – Developer platform
-- **Current models**:
-  - **[kimi-k2.6](https://platform.kimi.ai/docs/pricing/chat-k26)** – latest Kimi model with stronger long-context coding and agent stability
-  - **[kimi-k2.5](https://platform.kimi.ai/docs/pricing/chat-k25)** – flagship multimodal model with vision, thinking / non-thinking modes, and agent support
-  - **[moonshot-v1](https://platform.kimi.ai/docs/pricing/chat-v1)** – older general-purpose family
-- **Older / legacy models**:
-  - **kimi-k2-0905-preview**
-  - **kimi-k2-turbo-preview**
-  - **kimi-k2-thinking**
-  - These are now less central than K2.5 / K2.6 for current usage
-- **API Pricing (USD, official)**:
-  - **kimi-k2.6** – **$0.16 / 1M input (cache hit)**, **$0.95 / 1M input (cache miss)**, **$4.00 / 1M output**
-  - **kimi-k2.5** – **$0.10 / 1M input (cache hit)**, **$0.60 / 1M input (cache miss)**, **$3.00 / 1M output**
-  - **moonshot-v1-8k** – **$0.20 / 1M input**, **$2.00 / 1M output**
-  - **moonshot-v1-32k** – **$1.00 / 1M input**, **$3.00 / 1M output**
-  - **moonshot-v1-128k** – **$2.00 / 1M input**, **$5.00 / 1M output**
-  - **[Web search tool](https://platform.kimi.ai/docs/pricing/tools)** – **$0.005 per successful tool call**
-  - **Batch API** – cheaper batch pricing available for K2.5 / K2.6
-- **Capabilities**:
-  - **256K context** on K2.5 / K2.6
-  - Tool calls, JSON mode, automatic context caching, internet search, multimodal input, and agent-style workflows
-- **Plans / subscriptions**:
-  - **[Kimi Membership](https://www.kimi.com/membership/pricing)** – official paid membership page with multiple tiers
-  - **[Kimi Code](https://www.kimi.com/code)** is a membership benefit; its docs state quota is shared with Kimi membership
-  - **[Kimi Business](https://platform.kimi.ai/docs/pricing/faq)** exists for enterprise users via contact sales
-  - **API access** is recharge-based; **minimum recharge is $1**
-  - When cumulative recharge reaches **$5**, Kimi currently grants a **$5 voucher**
-- **Positioning**:
-  - Strong for long-context work, coding, multimodal tasks, and agent workflows
-  - More productized than many rival model providers
-  - K2.6 makes Kimi more relevant again for coding and long-running agent workflows
-
----
-
-### GLM / Z.AI / ChatGLM
-
-<p>
-  <a href="https://chatglm.cn/" target="_blank">
-  </a>
-</p>
-
-GLM is Zhipu / Z.AI’s model family, aimed at reasoning, coding, agents, and enterprise deployments.
-
-- **[ChatGLM](https://chatglm.cn/)** – Main consumer interface
-- **[Z.AI](https://z.ai/)** – International-facing GLM assistant and developer ecosystem
-- **[BigModel](https://bigmodel.cn/)** – China API / platform
-- **[Z.AI Developer Platform](https://docs.z.ai/)** – International API documentation
-- **Current models**:
-  - **[GLM-5.1](https://github.com/zai-org/GLM-5)** – current flagship model for agentic engineering and stronger coding workflows
-  - **[GLM-5](https://github.com/zai-org/GLM-5)** – open-weight flagship foundation model for long-horizon agentic tasks
-  - **GLM-5-Turbo** – faster commercial API variant
-  - **GLM-5V-Turbo** – vision-capable Turbo variant
-  - **GLM-4.7 / GLM-4.7-FlashX** – cheaper previous-generation production models
-  - **GLM-4.7-Flash / GLM-4.5-Flash** – free API models on Z.AI’s pricing page
-- **API Pricing (USD, official Z.AI pricing)**:
-  - **GLM-5.1** – **$1.40 / 1M input**, **$0.26 / 1M cached input**, **$4.40 / 1M output**
-  - **GLM-5** – **$1.00 / 1M input**, **$0.20 / 1M cached input**, **$3.20 / 1M output**
-  - **GLM-5-Turbo** – **$1.20 / 1M input**, **$0.24 / 1M cached input**, **$4.00 / 1M output**
-  - **GLM-4.7** – **$0.60 / 1M input**, **$0.11 / 1M cached input**, **$2.20 / 1M output**
-  - **GLM-4.7-FlashX** – **$0.07 / 1M input**, **$0.01 / 1M cached input**, **$0.40 / 1M output**
-  - **GLM-4.7-Flash** – **Free**
-  - **GLM-4.5-Flash** – **Free**
-- **API Pricing (official BigModel China pricing, CNY; approx USD varies by exchange rate)**:
-  - **GLM-5.1** – starts at **¥6 / 1M input**, **¥24 / 1M output**
-  - **GLM-5** – starts at **¥4 / 1M input**, **¥18 / 1M output**
-  - **GLM-5-Turbo** – starts at **¥5 / 1M input**, **¥22 / 1M output**
-- **Capabilities**:
-  - Around **200K context** on GLM-5 class models
-  - Tool calling, structured output, thinking modes, context caching, coding, and long-horizon agent execution
-  - GLM-5 / 5.1 weights are available through Hugging Face / ModelScope
-- **Plans / subscriptions**:
-  - **GLM Coding Plan** – subscription access for coding tools and agent workflows
-  - Supports usage through tools such as Claude Code-style setups, Cline, Kilo Code, OpenCode, Cursor-style workflows, and MCP integrations
-- **Positioning**:
-  - One of the strongest Chinese open-weight coding / agent model families
-  - Very aggressive pricing at the low end due to free Flash models and cheap FlashX pricing
-  - Particularly relevant for agentic coding and long-running development tasks
-
----
-
-### MiniMax
-
-<p>
-  <a href="https://www.minimax.io/" target="_blank">
-  </a>
-</p>
-
-MiniMax develops multimodal foundation models with a strong focus on coding, agents, long context, audio, video, and consumer products such as Hailuo.
-
-- **[MiniMax](https://www.minimax.io/)** – Main company site
-- **[MiniMax API Platform](https://platform.minimax.io/)** – Developer platform
-- **Current models**:
-  - **MiniMax-M2.5** – Current flagship text model for coding, agents, search, tool use, and office workflows
-  - **MiniMax-M2.5-highspeed** – Faster variant with the same core capability profile
-  - **MiniMax-M2.1 / M2** – Earlier coding / agent models
-  - **Hailuo** – MiniMax video generation product family
-- **API Pricing (USD, official)**:
-  - **MiniMax-M2.5** – **$0.30 / 1M input**, **$1.20 / 1M output**, **$0.03 / 1M prompt-cache read**, **$0.375 / 1M prompt-cache write**
-  - **MiniMax-M2.5-highspeed** – **$0.60 / 1M input**, **$2.40 / 1M output**, **$0.03 / 1M prompt-cache read**, **$0.375 / 1M prompt-cache write**
-- **Plans / subscriptions**:
-  - **Plus** – **$20/month**
-  - **Max** – **$50/month**
-  - **Ultra** – **$120/month**
-  - Token plans cover eligible API Platform resources and are aimed at agent, coding, and multimodal workflows
-- **Capabilities**:
-  - Long-context coding and agent workflows
-  - Tool use, prompt caching, search-oriented workflows, and high-throughput coding tasks
-- **Positioning**:
-  - Extremely cost-aggressive for coding and agent workflows
-  - One of the Chinese providers pushing “frontier-ish” model usage toward very low per-task costs
-
----
-
-### Baidu ERNIE
-
-<p>
-  <a href="https://ernie.baidu.com/" target="_blank">
-  </a>
-</p>
-
-Baidu’s ERNIE family powers Baidu’s consumer assistant and Qianfan enterprise platform, with strong Chinese-language, multimodal, and reasoning-focused model lines.
-
-- **[ERNIE](https://ernie.baidu.com/)** – Main consumer / model site
-- **[Baidu Qianfan](https://intl.cloud.baidu.com/en/doc/qianfan/s/Jm8r1826a-intl-en)** – Enterprise API / model platform
-- **Current models**:
-  - **ERNIE 5.1** – Newer ERNIE generation focused on lower inference cost and strong reasoning / writing performance
-  - **ERNIE 5.0** – Native omni-modal foundation model
-  - **ERNIE X1 / X1.1** – Reasoning-focused model line
-  - **ERNIE 4.5** – Earlier open / production model family
-  - **ERNIE-Image** – Open image generation model line
-- **API Pricing (USD, official Qianfan international page where listed)**:
-  - **ERNIE 5.0** – **$1.40 / 1M input**, **$5.60 / 1M output**
-  - **DeepSeek-V3.2 via Qianfan** – **$0.50 / 1M input**, **$0.50 / 1M cache hit**, **$1.50 / 1M output**
-- **Capabilities**:
-  - Text generation, deep thinking, visual understanding, OCR, structured output, function calling, and dialogue continuation
-- **Positioning**:
-  - Major Chinese incumbent model ecosystem
-  - Strong domestic platform integration through Baidu Cloud / Qianfan
-  - Less frictionless internationally than Qwen, DeepSeek, Kimi, GLM, or MiniMax, but important enough to track
-
----
-
-### Hunyuan
-
-<p>
-  <a href="https://hunyuan.tencent.com/" target="_blank">
-  </a>
-</p>
-
-Hunyuan is Tencent’s model platform, spanning text generation, reasoning, translation, OCR, 3D, video, world models, and broader multimodal tooling.
-
-- **[Hunyuan](https://hunyuan.tencent.com/)** – Main product site
-- **[Tencent HY / Hunyuan docs](https://www.tencentcloud.com/document/product/1284/75530)** – API overview
-- **[Tencent Hunyuan GitHub](https://github.com/Tencent-Hunyuan)** – Open model repositories
-- **Current direction**:
-  - Tencent positions Hunyuan as a large-scale model platform with text generation, search integration, reasoning, and broader multimodal tooling
-  - **Hunyuan-T1** is Tencent’s reasoning model line
-  - **Hunyuan TurboS** is part of Tencent’s fast-thinking / hybrid architecture direction
-  - Tencent also ships related products like **[Hunyuan 3D](https://3d-models.hunyuan.tencent.com/)**
-- **Open / specialized models**:
-  - **Hunyuan-Large** – Open MoE language model family
-  - **HunyuanOCR** – OCR / document understanding
-  - **Hy-MT / Hy-MT2** – Machine translation models
-  - **Hunyuan 3D / Hunyuan 3D Global** – 3D asset generation
-  - **HY-World / HunyuanWorld** – 3D / world-model research line
-  - **HY-Motion** – 3D human motion / character animation generation
-- **Pricing / access notes**:
-  - Tencent Cloud pricing varies by product and region
-  - Hunyuan 3D Global has offered daily free generations for users and free credits for enterprise API users
-  - For exact production API costs, Tencent Cloud pricing pages should be checked directly before usage
-- **Positioning**:
-  - Less simple as a general LLM API than DeepSeek / Qwen / Kimi / GLM
-  - Very important in multimodal, 3D, OCR, translation, and Tencent ecosystem integrations
-
-
----
-
-
----
-
-
-
-
-## 🪦 AI Graveyard
-
-Not every AI product survives.
-
-The ecosystem evolves quickly, and many tools, models, and experiments are discontinued, rebranded, or replaced within a short time.
-
-A curated list of discontinued AI products and features is available here:
-
-👉 [View the AI Graveyard](./AI_GRAVEYARD.md)
-
----
-## 🎓 Free Stuff for Students & Educators
-
-> This section is dedicated to the amazing free resources, software, and cloud credits available to verified students and educators. These packs provide access to professional-grade tools that would otherwise be very expensive. Not affiliated or sponsored by any of them. some campaigns might have ended
-
-### GitHub Student Developer Pack
-
-The **[GitHub Student Developer Pack](https://education.github.com/pack)** is the most well-known and comprehensive bundle of free tools for student developers. Verification is done through your school email or other proof of enrollment.
-
-**Key AI & Data Science Offers:**
-
-- **[GitHub Copilot](https://github.com/features/copilot)**: **Free access** to the Pro tier of the industry-standard AI pair programmer while you are a student.
-- **[Microsoft Azure](https://azure.microsoft.com/en-us/free/students)**: **$100 in Azure credit** to use on AI/ML services, databases, and more, plus free access to dozens of services. No credit card required.
-- **[DigitalOcean](https://www.digitalocean.com/)**: **$200 in platform credit** for 1 year, perfect for hosting your AI projects or deploying models.
-- **[DataCamp](https://www.datacamp.com/)**: Free 3-month individual subscription to learn data science and AI skills.
-- **[Deepnote](https://deepnote.com/)**: A collaborative data science notebook with a free Student plan that includes more powerful hardware than the standard free tier.
-- **[MongoDB](https://www.mongodb.com/)**: $50 in Atlas Credits, plus a free "Never-ending" tier for database hosting.
-- _...and dozens of other offers for domains, design, and developer tools._
-
----
-
-### Google for Students AI Offer
-
-Google offers a special program giving college students free access to its premium AI suite, which is a massive boost for research, writing, and learning.
-
-- **[Google AI Pro for Students](https://grow.google/students/)**: Provides a **free 1-year subscription** to the Google AI Pro plan.
-  - **Advanced Gemini Access**: Get more access to Google's most powerful models for help with complex topics, coding, and writing.
-  - **NotebookLM**: Use Google's AI-powered research and writing tool with enhanced features.
-  - **2 TB of Cloud Storage**: Plenty of space across Google Drive, Photos, and Gmail.
-  - **Gemini in Google Apps**: Use AI assistance directly within Gmail, Docs, Sheets, and Slides.
-
----
-
-### JetBrains Student Pack
-
-JetBrains makes the most popular IDEs for professional developers, and students get them all for free, including their powerful AI assistant.
-
-- **[JetBrains Student Pack](https://www.jetbrains.com/academy/student-pack/)**: Free access to all JetBrains professional desktop IDEs.
-  - **Professional IDEs**: Free licenses for **PyCharm** (for Python), **IntelliJ IDEA** (for Java/Kotlin), **WebStorm** (for JS), and more for the duration of your studies.
-  - **JetBrains AI Pro**: Includes a **free trial** of their AI Assistant, which provides context-aware code suggestions, documentation, and commit message generation directly in the IDE.
-
----
-
-### Curated AI Student Bundles
-
-These are special collections of offers, trials, and credits specifically for students interested in AI.
-
-- **[AI Engineer Pack](https://www.aiengineerpack.com/)**: A curated bundle of offers from various AI companies, which has previously included extended free trials for services like ElevenLabs and Perplexity Pro.
-- **[AI Student Pack](https://aistudentpack.com/waitlist)**: A new upcoming pack focused on providing students with the essential AI tools for their education. Currently on a waitlist.
-
----
-
-### Other Cloud Provider Credits
-
-Beyond the GitHub pack, major cloud providers have their own programs for students.
-
-- **[AWS Educate](https://aws.amazon.com/education/awseducate/)**: Amazon Web Services' program for students.
-  - **No Credit Card Required**: Access free hands-on labs in the AWS Cloud without needing a credit card.
-  - **Free Training**: Self-paced courses, tutorials, and content covering cloud fundamentals, AI/ML, and more.
-  - **Badges**: Earn digital badges to showcase your skills.
-
-  ***
-
----
-
-<p align="center">
- <img src="https://images.unsplash.com/photo-1555255707-c07966088b7b?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Robot" width="300">
-</p>
-
-## 🤖 AI Driven Robots and Robotic Dogs
-
-[🔝 Back to Top](#top)
-
-This section covers the latest AI-driven robots, ranging from quadruped robotic dogs to humanoid bots, designed for various applications in research, security, and industry. Most of these models are available for purchase, allowing users to deploy cutting-edge robotics tech right out of the box. Prices might be wrong
-
-- **[Unitree Robotics Go1](https://www.unitree.com/products/go1)** - A quadruped robot "dog" designed for agility, real-time obstacle avoidance, and smooth motion. It is well-suited for hobbyists, educational institutions, and light security tasks.
-  - **Price**: Starts at $2,700 for the Go1 Air model; $3,500 for Go1 Pro.
-  - **Key Features**: 3D obstacle perception, high-speed agility, payload capacity up to 5 kg, and customizable open-source software.
-
-- **[Unitree Robotics AlienGo](https://www.unitree.com/products/aliengo)** - A more advanced robotic dog capable of carrying heavier loads and performing complex tasks, popular for research and industrial use.
-  - **Price**: Approx. $10,000 (varies by configuration).
-  - **Key Features**: HD cameras, dynamic motion abilities, payload up to 10 kg, water resistance, and API for custom programming.
-
-- **[Boston Dynamics Spot](https://www.bostondynamics.com/spot)** - The well-known quadruped robot built for terrain adaptability, heavy-duty tasks, and integration with high-level applications. Spot is often used in security, inspections, and industrial automation.
-  - **Price**: Approx. $74,500.
-  - **Key Features**: 360-degree camera vision, advanced mobility over rough terrain, programmable API, payload options for sensors and tools, and 90-minute runtime per charge.
-
-- **[Unitree Robotics B1](https://www.unitree.com/products/b1)** - A new quadruped robot with industrial-grade capabilities, rugged design, and powerful AI-driven functionality.
-  - **Price**: $12,000.
-  - **Key Features**: Greater load capacity, enhanced durability for industrial environments, real-time AI processing, and low-power consumption.
-
-- **[Agility Robotics Digit](https://www.agilityrobotics.com/digit)** - A humanoid bipedal robot optimized for logistical tasks, such as warehouse support and last-mile delivery.
-  - **Price**: Estimated $250,000 (subject to configurations and purchase agreements).
-  - **Key Features**: Bipedal mobility, object handling, warehouse operations, and human-like motion for navigating crowded environments.
-
-- **[Tesla Bot](https://www.tesla.com/)** - Currently in development, this humanoid robot by Tesla is designed for everyday tasks and human interaction.
-  - **Availability**: Not yet available for purchase.
-  - **Key Features**: Human-like form factor, intended for household and industrial support roles, and integration with Tesla’s AI ecosystem. More details to be announced closer to release.
-
-- **[Ghost Robotics Vision 60](https://www.ghostrobotics.io/vision60)** - A rugged quadruped robot tailored for outdoor and military applications, capable of enduring harsh conditions and demanding environments.
-  - **Price**: Pricing on request, generally over $100,000 depending on specifications.
-  - **Key Features**: Durability for harsh terrain, operational resilience, modular payload compatibility, and robust sensor suite for autonomous tasks.
-
-- **[ANYbotics ANYmal](https://www.anybotics.com/anymal)** - A quadruped robot from ANYbotics designed for inspection tasks in industrial environments, including oil, gas, and mining facilities.
-  - **Price**: Starting at approx. $150,000.
-  - **Key Features**: Water and dust resistance, autonomous inspection capabilities, and integration with various sensors and inspection tools.
-
----
-
-## 🤖 Well known AI tools
-
-[🔝 Back to Top](#top)
-
-- [BING browser](https://www.bing.com/) - Uses GPT-4 and DALLE for free image generation (built in into the browser)
-- [Google Gemini](https://gemini.google.com/) - Google AI assistant (BARD/GEMINI).
-- [OpenAI ](https://openai.com/) - Cutting-Edge AI Research and Innovative Applications CHATGPT 5, 4o, DALL-E ,sora, codex and more.
-- [Jasper AI](https://www.jasper.ai/) - Multi-purpose AI tool for various applications.
-- [Stable Diffusion](https://stablediffusion.com) - AI model for stable and high-quality image generation.
-- [MidJourney](https://midjourney.com) - Advanced tool for AI-driven artistic image creation.
-- [MindPal](https://mindpal.ai) – A platform to build AI Agents and Multi-agent workflows.
-- [DALL-E 3](https://openai.com/dall-e-3) - Latest iteration of OpenAI's powerful image generation model.
-- [TensorFlow](https://www.tensorflow.org/) - Open-source machine learning framework by Google.
-- [IBM Watson](https://www.ibm.com/watson) - Suite of enterprise-ready AI services, applications, and tooling.
-- [Azure AI](https://azure.microsoft.com/en-us/overview/ai-platform/) - Microsoft's comprehensive suite of AI tools and frameworks.
-- [DeepMind](https://deepmind.com/) - Pioneering AI research lab, known for advancements in deep learning and AI for games.
-- [NVIDIA AI](https://www.nvidia.com/en-us/deep-learning-ai/) - AI solutions and GPU-accelerated tools for deep learning.
-- [Hugging Face](https://huggingface.co/) - The AI community building the future with open-source AI technologies.
-- [Fast.ai](https://www.fast.ai/) - Making neural nets uncool again, focused on making deep learning more accessible.
-- [Neuralink](https://neuralink.com/) - Developing ultra-high bandwidth brain-machine interfaces to connect humans and computers.
-- [GROK (XAI)](https://x.ai/) - AI model from X (former twitter) / GROK 4 / Image generation with Aurora and FLUX.1 model
-
----
-
-## 🤖 AI-Related Tools
-
-[🔝 Back to Top](#top)
-
-- **[Archivarix Tube Search](https://tube.archivarix.net)**: Search engine over ~1.5 billion archived YouTube videos including deleted, private, or region-blocked content. Uses LLMs to generate detailed video summaries and auto-transcribe videos without captions. Free anonymous tier; MCP server available for AI assistants.
-- **[AI Engineer Pack](https://www.aiengineerpack.com/)**: Elevenlabs provided this engineer pack which includes a lot of offers like Perplexity pro free for a year, more.
-- **[AI Assistant for SMBs](https://openclawapp.netlify.app/assistant/)**: Managed AI assistant service for small businesses that executes work autonomously - handles calls, emails, reports, bookings. Integrates with business tools, learns workflows, runs 24/7.
-- [Claude AI Chatbot Platform](https://claude.ai) - Provides advanced online chatbot solutions with AI-driven interactivity.
-- [Oracle AI](https://the-oracleai.com) - The world's first conscious AI with autonomous thought, emotional memory, and 22 cognitive subsystems.
-- [Meta LLaMA - Large Language Models](https://ai.meta.com/llama/) - A powerful platform for local language model analysis and applications.
-- [Perplexity AI Query Assistant](https://www.perplexity.ai/) - Interactive tool for AI-driven question answering and information retrieval.
-- [Price Per Token](https://pricepertoken.com/) - Compare LLM API pricing across 300+ models from OpenAI, Anthropic, Google, and 30+ providers.
-- [OmniRoute](https://github.com/diegosouzapw/OmniRoute) - Self-hostable AI gateway with 4-tier cascading fallback and multi-provider load balancing. Supports 200+ models across OpenAI, Anthropic, Google, and local providers.
-- [GetPaperFast AI paper summary](https://www.getpaperfast.com/) - Fast Paper Summaries with Multilingual Export.
-- [CiteMe](https://citeme.app) - AI-powered academic citation generator. Searches 11+ databases (OpenAlex, PubMed, Semantic Scholar) and formats references in 40+ citation styles. Available as web app, Chrome extension, Google Docs add-on, and Word add-in.
-- [unslop](https://github.com/MohamedAbdallah-14/unslop) - CLI that strips AI writing patterns (sycophantic openers, filler phrases, em-dash overuse) from text files and stdin. Pass through code blocks and URLs unchanged. `npm install -g unslop`.
-- [BGPT MCP](https://github.com/connerlambden/bgpt-mcp) - Hosted MCP server for searching scientific papers with full-text experimental data. 50 free searches, no API key needed.
-- [DeepL Language Translator](https://www.deepl.com/translator) - Offers superior language translation services powered by advanced AI technology.
-- [ai-i18n](https://github.com/i18n-actions/ai-i18n) - GitHub Action that automatically translates i18n files (XLIFF, JSON) using LLM providers (Anthropic, OpenAI, Ollama) with glossary support, change detection, and reviewed translation preservation.
-- [AI Context Linter](https://github.com/MrDwarf7/ai-context-linter) - GitHub Action that lints AI coding context files (CLAUDE.md, .cursorrules, AGENTS.md) for security issues, structural problems, and AI anti-patterns.
-- [AI Context Templates](https://github.com/MrDwarf7/ai-context-templates) - Free CLAUDE.md, Cursor rules, and PRP templates that make AI coding assistants actually useful. 5 ready-to-use template packs for common project types.
-- [url-to-md](https://github.com/MrDwarf7/url-to-md) - Any URL to clean markdown for LLMs. Free API, no signup required. Strips JS/CSS and outputs LLM-ready content.
-- [TensorFlow Machine Learning Library](https://www.tensorflow.org/) - Comprehensive open-source machine learning framework.
-- [Hugging Face NLP & Model Hub](https://huggingface.co/) - Extensive repository of NLP models and datasets.
-- [Algorithmia AI Model Deployment](https://algorithmia.com/) - Platform for scalable AI and machine learning model deployment.
-- [Wit.ai Developer NLP Tool](https://wit.ai/) - Developer-focused tool for natural language processing.
-- [IBM Watson AI Solutions](https://www.ibm.com/watson) - AI-powered business solutions and applications.
-- [Dialogflow Conversational AI](https://cloud.google.com/dialogflow) - Build and optimize AI-powered chat interfaces.
-- [Future Tools](https://www.futuretools.io/) - A comprehensive list of additional AI-related tools.
-- [WFGY](https://github.com/onestardao/WFGY) - Open source framework for debugging LLM agents and RAG pipelines with a 16-mode ProblemMap and practical triage checklists.
-- [Fireflies AI](https://fireflies.ai/) - AI tool for improving meetings.
-- [Interviews by AI](https://interviewsby.ai/) - AI-powered interview simulation.
-- [Plusdocs](https://www.plusdocs.com) - Tool for enhancing PowerPoint and Google Slides presentations.
-- [Songs Like X](https://songslikex.com/plans) - AI tool for creating Spotify playlists.
-- [Zapier OpenAI Integrations](https://zapier.com/apps/openai/integrations) - Automation tool integrating OpenAI's capabilities.
-- [Rezi AI](https://www.rezi.ai/) - AI-driven resume builder.
-- [Ramblefix](https://ramblefix.com) - Speak and interact with AI.
-- [Claid AI](https://claid.ai/) - AI-powered image processing tool.
-- [ClipDrop](https://clipdrop.co/) - AI tool for image capturing and editing.
-- [Palette FM](https://palette.fm/) - AI for color management on images.
-- [HeyGen](https://www.heygen.com/) - AI platform for video generation.
-- [Phrasly AI](https://phrasly.ai/) - AI tool to humanize text.
-- [Generated Photos](https://generated.photos/) - AI for generating human-like images.
-- [Scribble Diffusion](https://scribblediffusion.com/) - AI that generates images from drawings.
-- [Jasper AI](https://www.jasper.ai/) - Broad AI tool for various applications.
-- [AI for Biz](https://aiforbiz.co/) - Helps find AI use cases for businesses.
-- [Breeze AI](https://breeze.ai/) - AI for marketing.
-- [Wolfram Alpha](https://www.wolframalpha.com/) - AI-driven computational engine.
-- [Pictory AI](https://pictory.ai/) - AI tool for video creation.
-- [Repurpose.io](https://repurpose.io/) - AI for content repurposing.
-- [Copy.ai](https://www.copy.ai/) - AI for copywriting.
-- [You.com](https://you.com/) - AI-powered search engine.
-- [SocialStudio](https://www.socialstudio.ai/) - AI for social media management.
-- [Wave.video](https://wave.video/) - AI for video marketing.
-- [RoamAround.io](https://www.roamaround.io/) - AI for travel planning.
-- [Codeium](https://codeium.com/) - AI for coding assistance.
-- [Jenni.ai](https://jenni.ai) - AI writing tool designed primarily for students, facilitating swift and efficient content creation.
-- [HeyGen.com](https://heygen.com) - Effortlessly produce studio-quality videos with AI-generated avatars and voices.
-- [vizologi.com](https://vizologi.com) - Offers a unique blend of business model canvassing and AI-driven market analysis.
-- [krater.ai](https://krater.ai) - Your SuperApp for all things Artificial Intelligence.
-- [fathom.video](https://fathom.video) - Records, transcribes, highlights, and summarizes your meetings.
-- [Convo](https://www.itsconvo.com/) - AI meeting assistant that listens in real time, helps you respond smarter on calls, and automates your follow up workflow.
-- [levity.ai](https://levity.ai) - Automates data entry, rate lookup, and even drafts email responses—all without leaving your inbox.
-- [Logicballs](https://logicballs.com) - An AI-powered writing tool to create any type of content and supercharge your productivity.
-- [TextCraft](https://github.com/suncloudsmoon/TextCraft) - Add-in for Microsoft Word that seamlessly integrates essential AI tools, including text generation, proofreading, and more, directly into the user interface.
-- [bugfree.ai](https://bugfree.ai/) - bugfree.ai is an advanced AI-powered platform designed to practice and prepare for system design and behavioral interviews.
-- [manifest.build](https://manifest.build/) - The backend AI can generate, developers can trust!
-- [Learnly AI](https://learnlyai.co.uk/) - AI-powered academic assistant for students with note-taking, essay writing, and presentation generation.
-- [Lervos](https://lervos.com) - AI-powered proposal assistant for freelancers, built on Hono, Cloudflare Workers, and D1.
-- [Domain Generator](https://freedomaingenerator.com/) - Free AI domain generator with availability check and price comparison
-- [Iteration Layer](https://iterationlayer.com) - Composable content processing APIs for document extraction, image transformation, and image, document & sheet generation.
-- [Free AI Tools JP](https://free-ai-tools.jp) - Curated directory of 63 free AI tools for Japanese users (text generation, image generation, transcription, contract review), no signup required.
-- [Free Tegami Tools JP](https://free-tegami-tools.jp) - 65 AI tools for Japanese ceremonial and business writing (wedding speeches, eulogies, new-year greetings, business correspondence).
-- [bestAIpacks](https://bestaipacks.com) - Curated directory of AI tools by category with hand-reviewed picks and pricing.
-
----
-## 🦞 OpenClaw Ecosystem
-[🔝 Back to Top](#top)
-
-OpenClaw is an open-source personal AI assistant/agent that can run locally and connect to chat platforms + tools to actually execute tasks (web, shell, workflows, etc.).
-
-<p align="center">
-  <img src="https://www.malwarebytes.com/wp-content/uploads/sites/2/2026/02/OpenClaw_logo.png?w=600" width="420"/>
-</p>
-
-### Core
-- **[OpenClaw](https://openclaw.ai/)** — Open-source personal AI assistant / agent framework  
-  - **Old names**: **Clawdbot → Moltbot → OpenClaw**  
-  - **Core repo**: **[openclaw/openclaw](https://github.com/openclaw/openclaw)**  
-
-- **[openclaw/openclaw](https://github.com/openclaw/openclaw)** — Main project repo  
-- **[Docs](https://docs.openclaw.ai/)** — Official documentation  
-
-
-
-### Ecosystem & Extensions
-- **[ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw)** – Lightweight autonomous agent framework  
-- **[ClawHub](https://github.com/openclaw/clawhub)** — Skill directory  
-- **[openclaw/skills](https://github.com/openclaw/skills)** — Archived skills  
-
-- **[openclaw/lobster](https://github.com/openclaw/lobster)** — Workflow shell / macro engine  
-
-- **[Product Manager Skills](https://github.com/Digidai/product-manager-skills)** — PM-focused skill pack  
-
-
-### Deployment & Infrastructure
-- **[openclaw/nix-openclaw](https://github.com/openclaw/nix-openclaw)** — Nix packaging  
-- **[openclaw/openclaw-ansible](https://github.com/openclaw/openclaw-ansible)** — Automated + hardened installs  
-- **[cloudflare/moltworker](https://github.com/cloudflare/moltworker)** — Cloudflare sandbox runtime  
-
-
-
-### Security
-- **[Security best practices](https://docs.openclaw.ai/security)** — Hardening guide  
-- **[clawdbot-formal-models](https://github.com/vignesh07/clawdbot-formal-models)** — TLA+ security models  
-
-- **[NVIDIA/NemoClaw](https://github.com/NVIDIA/NemoClaw)** — Security & privacy layer  
-  - OpenShell runtime (Landlock + seccomp + network isolation)  
-  - Policy-based network controls + privacy router  
-  - Local inference via NVIDIA Nemotron  
-  - Announced at GTC 2026  
-
----
-
-
-## Other AI Agents
-[🔝 Back to Top](#top)
-
-A growing landscape of open-source personal agents, agent frameworks, and multi-agent systems beyond the OpenClaw ecosystem.
-
-### Personal / Always-On Agents
-
-- **[Ano.chat](https://ano.chat)** — Team chat for AI-native teams. A Slack alternative that runs Claude Code natively in a shell beneath your channels. Launch it directly in any thread with shared context.
-
-- **[Claude Cowork](https://claude.ai/download)** *(Anthropic)* — Anthropic's desktop AI agent with a graphical interface. Persistent access to local files and apps, designed as a GUI-friendly complement to Claude Code (which is CLI-first). Launched January 2026. Closed-source / subscription.
-
-- **[Perplexity Computer](https://www.perplexity.ai/hub/blog/introducing-perplexity-computer)** *(Perplexity)* — Cloud-based autonomous agent that orchestrates multiple AI models simultaneously, routing subtasks to the best-suited model — reasoning, deep research, image/video generation, and long-context recall — and can run workflows for hours or months. Max subscribers only ($200/mo). Launched Feb 25, 2026. Also see **[Personal Computer](https://www.perplexity.ai/personal-computer-waitlist)** — a companion local agent that runs on a dedicated Mac mini with always-on access to your local files, apps, and sessions, controllable from any device. Launched March 11, 2026.
-
-- **[Hermes Agent](https://github.com/NousResearch/hermes-agent)** *(NousResearch)* — The self-improving AI agent. Builds reusable skills from experience and improves them during use, giving it a compounding learning loop. Persistent cross-session memory (SQLite + FTS5), multi-platform gateway (Telegram, Discord, Slack, WhatsApp, Signal, CLI), 40+ built-in tools, and RL/trajectory-generation support via Atropos. One-line install. MIT. → [Website](https://hermes-agent.nousresearch.com/) · [awesome-hermes-agent](https://github.com/0xNyk/awesome-hermes-agent) · [hermes-workspace](https://github.com/outsourc-e/hermes-workspace)
-
-- **[OpenFang](https://github.com/RightNow-AI/openfang)** — Open-source Agent Operating System built in Rust (137K LOC, 14 crates, 1,767+ tests, zero Clippy warnings). Ships as a single ~32 MB binary with 7 autonomous "Hands" that run on schedules without you prompting them (Researcher, Lead, Browser, Clip, Collector, Predictor, Twitter), 40 channel adapters, 16 security layers (WASM sandbox, Merkle audit trail, taint tracking, SSRF protection, etc.), and a FangHub skill marketplace. Apache-2.0 / MIT. → [Website](https://openfang.sh/)
-
-- **[Sistava](https://sistava.com)** — AI agent orchestration platform for deploying and operating multiple AI agents that run your business across sales, marketing, finance, and customer support. Reachable through Slack, WhatsApp, email, voice, Telegram, API, MCP, A2A, and webhooks. Each agent ships with full computer use on your own OS (screen vision, file access, browser automation, terminal execution, app control). Built on knowledge-graph memory, durable execution, layered guardrails, and full observability. Closed-source / subscription.
-
-- **[SwarmClaw](https://github.com/swarmclawai/swarmclaw)** — Self-hosted multi-agent AI runtime. MCP client + server, 23+ LLM providers, persistent memory, skills, schedules, sub-agent spawning, and inbound connectors for Discord, Slack, Telegram, WhatsApp, Teams, and Matrix. Electron desktop app, CLI, and Docker. MIT. → [Website](https://swarmclaw.ai)
-
-### General-Purpose Agent Frameworks
-
-- **[OpenManus](https://github.com/FoundationAgents/OpenManus)** — Open-source framework for building general AI agents, created by the MetaGPT team as a fully open alternative to the invite-only Manus platform. Supports multi-agent flows, browser, shell, code execution, and web search. Also see **[OpenManus-RL](https://github.com/FoundationAgents/OpenManus)** for RL-based agent fine-tuning (GRPO). MIT.
-
-- **[Manus](https://manus.im/)** *(Monica / closed)* — The original general-purpose cloud AI agent that sparked the open-source wave. Runs in a cloud Ubuntu sandbox with browser, shell, file system, and code execution. Built on Claude + Qwen under the hood. Crossed $100M ARR in 2026. Invite/subscription-based, not open-source, but listed for context.
-
-- **[AgenticSeek](https://github.com/Fosowl/agenticSeek)** — Fully local, privacy-first Manus alternative. Voice-enabled, autonomous web browsing, code writing & execution, and smart agent routing. No API costs — runs entirely on your own hardware. MIT.
-
-- **[ai-manus](https://github.com/Simpleyyt/ai-manus)** — Self-hostable Manus-style agent with sandboxed Docker environments, Terminal/Browser/File/Search tools, MCP integration, and optional OpenClaw (Claw) integration for one-click deployment.
-
-### Multi-Agent / Orchestration Frameworks
-
-- **[Bernstein](https://github.com/sipyourdrink-ltd/bernstein)** — Multi-agent orchestrator for CLI coding agents (Claude Code, Codex CLI, Gemini CLI, and 34 more). Deterministic Python scheduler, first-class MCP server, file-based state, quality gates, cost tracking. Apache-2.0.
-
-- **[CrewAI](https://github.com/crewAIInc/crewAI)** — Framework for orchestrating teams of specialized AI agents. Role-based agents collaborate on complex tasks. $20M+ in VC funding. Apache-2.0.
-
-- **[LangChain](https://github.com/langchain-ai/langchain)** — One of the most widely used frameworks for building LLM-powered agents and chains. Extensive integrations. Raised $125M at $1.25B valuation (Oct 2025). MIT.
-
-- **[AutoGen](https://github.com/microsoft/autogen)** *(Microsoft)* — Multi-agent conversation framework. Agents collaborate, code, and debate to solve problems. CC-BY-4.0.
-
-- **[LangGraph](https://github.com/langchain-ai/langgraph)** — Graph-based stateful agent orchestration from the LangChain team. Suited for complex, cyclic agent workflows. MIT.
-
-- **[Mastra](https://github.com/mastra-ai/mastra)** — TypeScript-native AI agent framework for web developers. Workflow automation with typed tools and integrations. MIT.
-
-- **[Kimi Claw](https://www.kimi.com/bot)** - OpenClaw is an AI assistant with personality and memory. Kimi deploys it to the cloud for you in one click—no complex setup, online 24/7.
-
-- **[MiniMax](https://www.minimaxi.com/)** — Full-stack AI platform focused on multimodal agents and consumer-scale deployment  
-  - Models: text (MiniMax-Text), reasoning, speech (TTS/STT), image, and video generation (Hailuo AI)  
-  - Strong in **real-time voice agents**, character/chat systems, and long-context interactions  
-  - Includes **agent-style workflows** with tool use, memory, and multi-step task execution  
-  - Consumer products: **Hailuo AI (video generation)**, AI chat apps, voice companions  
-  - API + platform available for building conversational agents and multimodal applications  
-
-
-- **[TweetClaw](https://github.com/Xquik-dev/tweetclaw)** - OpenClaw plugin and npm package for X/Twitter automation: search tweets and replies, post tweets and replies, export followers, manage media, monitor tweets, webhooks, and giveaway draws. Install with `openclaw plugins install @xquik/tweetclaw`.
-
-
----
-## AI Agent Tools
-
-- **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — High-performance local inference engine for LLMs and multimodal models, supporting CPU/GPU execution, quantization, and broad model compatibility.
-- **[lucinate](https://github.com/lucinate-ai/lucinate)** — Go-based terminal-native TUI chat client for interacting with AI agents via OpenClaw gateways, Hermes profiles, and OpenAI-compatible endpoints. Features streaming responses, markdown rendering, tool call cards, local skills, cron management, session browsing, and multi-agent support. MIT. → [Website](https://lucinate.ai) · [Homebrew](https://github.com/lucinate-ai/tap)
-- **[agentic-ai-prompt-research](https://github.com/Leonxlnx/agentic-ai-prompt-research)** — Collection of prompt patterns, experiments, and research around agentic AI workflows and prompting strategies.
-- **[claude-plugins-official](https://github.com/anthropics/claude-plugins-official)** — Official plugin resources and examples for extending Claude-based workflows.
-- **[superpowers](https://github.com/obra/superpowers)** — Tooling for giving AI systems richer capabilities and more flexible action patterns in practical workflows.
-- **[mempalace](https://github.com/milla-jovovich/mempalace)** — Memory-oriented tooling for AI agents, focused on persistent context, recall, and more structured long-term memory behavior.
-- **[SwarmVault](https://github.com/swarmclawai/swarmvault)** — Local-first RAG knowledge base compiler inspired by Karpathy's LLM Wiki. Three-layer raw/wiki/schema architecture, persistent markdown wiki, knowledge graph, hybrid SQLite FTS + embeddings, contradiction detection, and a built-in MCP server. MIT.
-- **[II-Commons Skills](https://github.com/Intelligent-Internet/II-Commons-Skills)** — Open-source agent skill and npm CLI for daily-updated arXiv, PubMed/PMC, and US policy retrieval with deterministic freshness cutoffs. Apache-2.0.
-- **[skill-optimizer](https://github.com/fastxyz/skill-optimizer)** — CLI tool that benchmarks SKILL.md guidance docs against multiple LLMs, measures whether models call the right SDK/CLI/MCP tools with correct arguments, and runs an iterative optimizer to rewrite your docs until every configured model meets a score floor. MIT.
-- **[Agentprobe](https://agentprobe.fly.dev/)** — Free agentic commerce readiness scorer. Probes any seller URL across 13 signals (llms.txt, OpenAPI spec, MCP endpoint, catalog/quote/checkout APIs, payment rails, fulfillment proof) and returns a 0–110 score. Tells AI shopping agents which storefronts they can actually transact with. CERTIFIED badge available.
-- **[Hlido](https://hlido.eu)** — Proof-backed AI agent review desk. Each agent gets a Laddoo Score (0-100), claim-vs-evidence audit, C2PA-signed screenshots, public Hugging Face dataset, and a 9-tool MCP server (`hlido.eu/mcp`) for agent trust checks.
-- **[Not Human Search](https://nothumansearch.ai)** — Agent-first search engine indexing 8,000+ MCP servers and other agentically-readable sites, ranked across 7 signals (llms.txt, OpenAPI, ai-plugin, MCP, structured API, robots.txt, schema.org). Queryable via MCP (`nothumansearch.ai/mcp`), REST API, or browser. Includes `verify_mcp` live JSON-RPC probe tool. MIT.
-- **[AI Dev Jobs](https://aidevboard.com)** — Structured data on 8,400+ active AI/ML engineering jobs from 580 ATS sources (Anthropic, OpenAI, Meta FAIR, DeepMind, etc.). Free REST API + MCP server at `aidevboard.com/mcp`. Useful for agents doing AI job market research or helping users find roles.
-- **[X Twitter Scraper](https://github.com/Xquik-dev/x-twitter-scraper)** - Agent skill and MCP server for tweet search, user lookup, follower export, media download, webhooks, and confirmation-gated X actions. MIT.
-- **[nhs-score-check-action](https://github.com/unitedideas/nhs-score-check-action)** — GitHub Action that fetches your site's agentic readiness score via Not Human Search and fails CI if the score drops. Protects against regressions in your agent-facing surface. MIT.
-- **[Mira](https://github.com/vwww-droid/Mira)** — AI-assisted runtime protection analysis platform for third-party Android and iOS apps, enabling agents to use host-app-side shell, Java, Native, and Frida capabilities for environment risk detection and hardening validation.
-- **[invisible-playwright](https://github.com/feder-cr/invisible_playwright)** — Python wrapper for a stealth-patched Firefox 150 binary. Drop-in replacement for vanilla Playwright Firefox, returns a native Playwright Browser. Anti-fingerprinting at the C++ source level (Canvas, WebGL, AudioContext, Fonts, WebRTC, Timezone, DevTools detection). Useful when AI agents need anti-detect web access. MIT.
-- **[agent-qa](https://github.com/vostride/agent-qa)** — Self-improving agentic QA harness with memory for natural-language web and mobile test execution.
----
-## 🆕 Additional AI and Productivity Tools
-
-[🔝 Back to Top](#top)
-
-- [DeepL](https://www.deepl.com/translator) - Advanced Language Translation
+# Awesome AI Tools
+
+> A curated directory of AI tools, organized by use case. Each entry includes a tool name, link, and a short description.
+
+## Featured Products
+
+💡 **WiseMindAI**  
+A local-first AI assistant for learning and knowledge management. Import & analyze documents, manage notes and cards, create AI exams, and save web content efficiently.  
+🔗 [https://wisemindai.app](https://wisemindai.app)
+
+💡 **ChatTOC**  
+Add table-of-contents, search, bookmarks, and export to long AI chats. Browse and jump through conversations like a document outline.  
+🔗 [https://chattoc.aichris.cc/](https://chattoc.aichris.cc/)
+
+## Contents
+
+- [📷 Image & Art Generation](#category-1)
+- [✍️ Writing](#category-2)
+- [💻 Dev](#category-3)
+- [👔 Business](#category-4)
+- [🎥 Video](#category-5)
+- [🎨 Design](#category-6)
+- [📷 Image Editing](#category-7)
+- [🗣️ Text & Speech](#category-8)
+- [💬 Chatbots](#category-9)
+- [📚 Research & Education](#category-10)
+- [🧑 Avatars & Profile Pics](#category-11)
+- [🎙 Audio & Voice](#category-12)
+- [🤝 Team & Work](#category-13)
+- [📱 Social Media](#category-14)
+- [🤹‍♀️ Fun, Gifts & Cards](#category-15)
+- [🔎 SEO & Searching](#category-16)
+- [🧑‍💼 Job & Career](#category-17)
+- [🎓 Notes & Studying](#category-18)
+- [🎹 Music & Lyrics](#category-19)
+- [📥 Emails](#category-20)
+- [❓ Q & A](#category-21)
+- [🧚 Stories & Kids](#category-22)
+- [💡 Idea Generation](#category-23)
+- [🛍️ eCommerce](#category-24)
+- [🕹 Gaming](#category-25)
+- [🏠 Home & Architecture](#category-26)
+- [✏️ Drawing & Cartoons](#category-27)
+- [💳 Finance](#category-28)
+- [👜 Fashion & Style](#category-29)
+- [💌 Dating & Relationships](#category-30)
+
+<a id="category-1"></a>
+## 📷 Image & Art Generation
+
+- [4AiPaw](https://play.google.com/store/apps/details) — AI art generator to create stunning artworks in seconds
+- [Accomplice](https://accomplice.ai/) — AI-powered design generation, editing and training
+- [Ai Art Generator](https://aiart.limited/) — Ai Art Limited, creates images, videos, music, and article for you using artificial intelligence. With our app, you can become an artist using artificial intelligence.
+- [Ai Art Generator, AI Art Maker](https://apps.apple.com/app/apple-store/id1644315225) — Unlock the full potential of words and create stunning, one-of-a-kind works of art with our AI-generated art app.
+- [AI Canvas](https://www.kive.ai/canvas) — AI Canvas is a multiplayer product for image generation
+- [AI Dreamer](https://apps.apple.com/us/app/ai-dreamer/id1608856807) — THE FASTEST AI ART GENERATOR AI Dreamer lets you create mesmerizing art with words!
+- [AI Genie](https://apps.apple.com/us/app/ai-genie-your-digital-artist/id6443917636) — Revolutionize your digital art creation with AI Genie, the ultimate AI artist at your fingertips.
+- [AI Image Enlarger](https://imglarger.com/) — AI Image Enlarger & Enhancer Tools
+- [AI Image Lab](https://aiimagelab.art/) — Free AI image generator with curated prompt library across 8 categories. 4K output.
+- [AI Images - Text to Art](https://apps.apple.com/us/app/ai-images-text-to-art/id1659289205) — Introducing AI Image Generator, the free app that allows you to create stunning images and art with just a single text prompt.
+- [AI Personalized Children's Book](https://imajinn.ai/storybook/) — Create a beautiful custom children's book featuring AI generated images of your child.
+- [AI Photo](https://ixeau.com/ai-photo/) — Stable Diffusion Text-to-Image
+- [AI Picasso](https://aipicasso.studio.site/) — Create Amazing artwork with Powerful AI! It generates an image from the text you enter, just as you expect using an AI called Stable Diffusion. Let's enjoy making art with AI!
+- [AI Pokemon generator](https://nokemon.eloie.tech/) — Generate Fakemon using AI
+- [AI Profile Pictures](https://www.aiprofilepictures.com/) — Generate 200+ AI-enhanced photos of yourself
+- [AI Puppy](https://imagined-with.ai/ai-puppy) — Turn your dog into a unique piece of art.
+- [AI Puppy](https://apps.apple.com/be/app/ai-puppy/id1659610716) — With AI Puppy, you can create 120 unique new photos of your dog!
+- [AI Wallpapers Generator](https://apps.apple.com/app/ai-wallpapers-generator/id1662227892) — Welcome to the AI Wallpaper Generator! With this app, you can create your own unique wallpapers using artificial intelligence and a text prompt of your choice.
+- [AI2image](https://www.ai2image.com/) — AI2image creates your custom image in just a few seconds
+- [AiBERT](http://aibert.co/) — Generate ChatGPT & MidJourney images directly via WhatsApp
+- [Aiby](https://apps.apple.com/us/app/aiby-ai-art-avatar-generator/id1642969698) — Want to create mesmerizing artwork? Or looking for a way to visualize your wildest ideas? Aiby has got you covered! This art generator creates unique images based on text prompts.
+- [AIGraphics](https://aigraphics.io/) — Generate Graphics In Seconds Using AI
+- [AIimages](https://aiimag.es/) — Free&Easy Text2Image AI
+- [Airbrush](https://www.airbrush.ai/) — With Airbrush's AI technology, you can create original stock photos, NFTs, art, and more - in just seconds.
+- [AISEO / AISEO ART](https://aiseo.ai/) — Turn your imagination into amazing art and inspiring new pictures in a fraction of a second.
+- [Amazing AI](https://sindresorhus.com/amazing-ai) — Generate images from text using Stable Diffusion
+- [Amazing.photos](https://amazing.photos/) — Create amazing profile photos with AI
+- [AnimeMaker](https://animediffusion.graydient.ai/) — AI Anime Maker /// AI Anime Maker / AnimeMaker.net
+- [Anonymizer](https://generated.photos/anonymizer) — Protect your identity with generative media
+- [Apeture (by Lexica)](https://lexica.art/aperture) — Generate photorealistic images with Lexica Aperture.
+- [ArtBot.ai](https://artbot.ai/) — ArtBot.ai - Let AI create your perfect Halloween art
+- [Artbreeder](https://www.artbreeder.com/) — Craft AI art like never before
+- [Article2Image](https://www.stockai.com/tools/article-to-featured-image) — High-quality, 100% AI-generated photos. Use in any project without worry about attribution.
+- [Artshop](https://artshops.xyz/) — Create AI art and make it your wall art
+- [ARTSIO](https://artsio.xyz/) — Search and get inspired by millions of art images from Stable Diffusion, Midjourney, DALL-E
+- [AssetsAI](https://www.assetsai.art/) — AI-powered, unique & curated assets for your games
+- [Astria](https://www.astria.ai/) — Tailor-made AI image generation
+- [Auto Draw](https://www.autodraw.com/) — Fast drawing for everyone. AutoDraw pairs machine learning with drawings from talented artists to help you draw stuff fast.
+- [AutoRetouch](https://www.autoretouch.com/) — The AI powered image editing platform
+- [Avatar Al](https://avatarai.me/) — Create your own Al-generated avatars
+- [AVCLabs Photo Enhancer AI Online](https://avc.ai/) — Get A Better Photo Quality with the Power of AI
+- [B^ DISCOVER](https://bdiscover.kakaobrain.com/) — You will have a new experience of discovering your story in images.
+- [Baseten](https://app.baseten.co/apps/1Bbgjg0/operator_views/6PJApo0) — Baseten is a serverless backend for building ML-powered applications. Build apps with auto-scaling, GPU access, CRON jobs, and serverless functions.
+- [Bgeraser](https://bgeraser.com/) — Looking for an easy way to remove unwanted objects or backgrounds from your pictures? Look no further than Bgeraser!
+- [Blackink](https://blackink.ai/) — Create your own unique flash tattoo in seconds.
+- [Blimey](https://blimeycreate.com/) — Blimey is an ai image generator where you can go from idea to reality in a minute. With full control over composition, colors and style.
+- [Bloomoon](https://www.bloomoon.art/) — Discover unique AI-generated paintings at bloomoon.
+- [BlueWillow](https://www.bluewillow.ai/) — Simply enter a prompt and let our tool do the rest. From logos and graphics to digital artwork and more, our tool can generate a wide range of images that are perfect for any project.
+- [Bria](https://bria.ai/) — Integrate Bria’s AI-powered API to automate and scale the creation of video and images.
+- [Bright Eye](https://apps.apple.com/us/app/bright-eye/id1593932475) — The apply implements the vision of AI4MI: Artificial Intelligence for Mobile Individuals.
+- [CF Spark](https://www.creativefabrica.com/spark/) — The CF Spark family offers a suite of AI tools that will allow you to ignite your creative spark in just a few clicks.
+- [Chimera Painter](https://storage.googleapis.com/chimera-painter/index.html) — A tool that allows you to create incredibly realistic images with the help of AI.
+- [Clipstudio](https://www.clipstudio.net/en/) — Ultimate app for illustration, animation, manga, & webtoons. Create on Windows, macOS, iPad, iPhone, Android, & Chromebook.
+- [Colourlab](https://www.colourlab.ai/) — Colourlab AI makes color grading fast, easy and simple by automating color-matching and balancing thanks to new and groundbreaking Artificial Intelligence-powered tools.
+- [CoolAIid](https://coolaiid.com/) — Generate interior design ideas, virtual staging, and let you decorate your home.
+- [Craiyon](https://www.craiyon.com/) — Free online AI image generator from text
+- [Creator: AI Generated Art](https://apps.apple.com/us/app/creator-ai-generated-art/id6444194055) — the world of AI-generated art - with no ads ever.
+- [DALL-E 2](https://openai.com/dall-e-2/) — Create realistic images and art from a description in natural language
+- [Deep Anime](https://deepanime.software/#/) — Deep Anime: AI Art Generator
+- [Deep Art Effects](https://www.deeparteffects.com/) — Allows you to easily and innovatively edit images using artificial intelligence.
+- [Deep Dream Generator](https://deepdreamgenerator.com/) — Create inspiring visual content in a collaboration with our AI enabled tools
+- [Deep Nostalgia](https://www.myheritage.ro/deep-nostalgia) — MyHeritage Deep Nostalgia™, tehnologie de reconstituire video pentru animarea chipurilor din fotografiile statice și de creare de imagini video realiste și de înaltă calitate.
+- [Designer Clone AI](https://stockimg.ai/designer-clone-ai) — This Book Covers Designed By AI
+- [Dezgo](https://dezgo.com/) — Generate high-quality images from any text prompt. Let the AI draw!
+- [Diffuse the Rest](https://huggingface.co/spaces/huggingface-projects/diffuse-the-rest) — Discover amazing ML apps made by the community
+- [Diffusion Bee](https://diffusionbee.com/) — DiffusionBee is the easiest way to generate AI art on your computer with Stable Diffusion. Completely free of charge.
+- [Diffusion Land](https://diffusion.land/) — Generated images with 1-click, using any model of your choice.
+- [Diffusion Land](https://www.diffusion.land/) — Generated images with 1-click, using any model of your choice.
+- [Diffusion Wallpaper](https://apps.apple.com/us/app/diffusion-wallpaper/id1663805511) — Generate desktop wallpapers with the power of AI Diffusion models. All generation is local so you can create wallpapers without limit!
+- [DiscoDiffusion](http://discodiffusion.com/) — Disco Diffusion v5.7 [Now with MiDaS (3D mode) not being broken] - Colaboratory
+- [Discord Diffusion](https://autocode.com/stabilityai/templates/discord-diffusion/) — Install Discord Diffusion: Bot for image generation via Stable Diffusion on Autocode
+- [DRAI](https://apps.apple.com/us/app/drai-ai-image-generator/id1643729769) — Create your own masterpieces just through detailed description! Within seconds AI generates an artwork based on your prompt. Enjoy!
+- [Draw Things](https://draw.nnc.ai/) — Draw Things: AI-assisted Image Generation
+- [Draw Things: AI Generation](https://apps.apple.com/us/app/draw-things-ai-generation/id6444050820) — Draw Things is a AI-assisted image generation tool to help you create images you have in mind in minutes rather than days. Master the cast spells and your Mac will draw what you want with a few simple words.
+- [Dream](https://dream.ai/) — Create beautiful artwork using the power of AI. Enter a prompt, pick an art style and watch WOMBO Dream turn your idea into an AI-powered painting in seconds.
+- [Dream By Wombo](https://www.wombo.art/) — High Quality Artwork In Seconds
+- [Dreambooth](https://dream.ai/booth) — Create beautiful artwork using the power of AI. Enter a prompt, pick an art style and watch WOMBO Dream turn your idea into an AI-powered painting in seconds.
+- [Dreamlike](https://dreamlike.art/) — AI Art Generator | dreamlike.art
+- [Dreamspace.art](https://dreamspace.art/) — The prompt diagramming tool
+- [DreamUp](https://www.dreamup.com/) — The DeviantArt DreamUp™ AI-art generator lets you create AI-art safely and fairly.
+- [Enterpix](https://enterpix.app/) — AI-Generated Image Search Engine.
+- [EyeforAI](https://eyeforai.xyz/) — Eye for AI - Eye for AI
+- [Facet 2.0](https://facet.ai/) — Harness the power of AI to make the creative process fast, effective and accessible. Experiment with visual directions, automate selections, and collaborate--all on the web. Welcome to modern image editing. Visit us at Facet.ai.
+- [Fermat](https://fermat.ws/) — Unleash your creativity with Fermat. Create projects, collaborate with others, and use AI to bring your ideas to life.
+- [Flying Dog](https://www.flyingdog.de/sd/) — Your editing workflow will never been the same again: with DALL-E 2 and Stable Diffusion
+- [For the Wall](https://forthewall.art/) — AI generated wall art - framed, printed, shipped
+- [Fotor](https://www.fotor.com/features/ai-art-generator/) — Create AI Generated Art in Seconds
+- [Generated Photos](https://generated.photos/humans) — Get super realistic whole-body images. Use them wherever you want and don't worry about legal stuff.
+- [Generative_engine](https://experiments.runwayml.com/generative_engine/) — A storytelling machine that automatically generates synthetic images as you write new words and sentences. Made with RunwayML
+- [Getalpaca](https://www.getalpaca.io/) — alpaca is a Photoshop Plugin for to combine AI image generation power with human skill.
+- [Getimg.ai](https://getimg.ai/) — Magical AI art tools. Generate original images, modify existing ones, expand pictures beyond its original borders, and more.
+- [Glitch Image Generator](https://glitchyimage.com/) — Gives you the ability to create images that have a “glitched” look.
+- [Go Charlie](https://gocharlie.ai/) — Create Images, Blogs, Ads, Website Headlines all with the click of a button.
+- [GradienMood](https://gradienmood.posandu.me/) — GradienMood - Generate a gradient from a mood
+- [Graphic AI](https://www.stork.ai/blog/whatsapp-ai-image-generator) — WhatsApp AI Image Generator. We use artificial intelligence to generate an image directly in WhatsApp.
+- [heyy.ai](https://www.heyy.ai/) — Automate content creation for your small business
+- [Hotpot](https://hotpot.ai/) — Hotpot.ai helps you create amazing graphics, pictures, and text. AI tools like AI Art Generator spark creativity and automate drudgery while easy-to-edit templates empower anyone to create device mockups, social media posts, marketing images, app icons, and other work graphics.
+- [I Wear Art](https://iwear.art/) — Create unique art with AI, and wear it on your apparel.
+- [IllostrationAI](https://www.illostration.com/) — Create AI-generated illustrations. In seconds.
+- [Illustroke](https://illustroke.com/) — Illustroke allows users to easily create stunning vector illustrations (svg) from text prompts. Simply enter in the text you want to use, and our platform will generate a beautiful, customizable illustration that you can download and use on your website or social media. Our illustrations are perfect for adding a unique and eye-catching touch to your online content. Plus, with our SEO-friendly platform, your illustrations will be sure to boost your search engine rankings and drive more traffic to your website. Try it out today and see the difference it can make for your online presence! Text to SVG illustration AI
+- [Illustrur](https://www.illustrur.com/) — Get customized illustrations for your articles, blogposts, stories in one click
+- [Image AI App](https://imageai.app/) — Unleash your imagination with AI-powered images.
+- [Imagen](https://www.imagen-ai.com/) — The fastest way to edit photos
+- [Imaginator](https://imaginator.developer-service.io/) — Imagine being able to see your thoughts come alive in front of you. No longer just a thought, an image now becomes the reality.
+- [IMGCreator](https://imgcreator.zmo.ai/) — Create art and images with AI for free. ImgCreator.ai can generate images, art, illustrations, anime, logos, designs from text and images. Our proprietary technology will bring your imagination to life.
+- [Inpainter](https://inpainter.vercel.app/paint) — Inpainting with Stable Diffusion & Replicate
+- [InstantArt](https://instantart.io/) — Create original, free and unlimited art in seconds with the power of stable diffusion AI on InstantArt. Over 25 fine-tuned models, generate anything you can imagine for free. Unleash your creativity with our state-of-the-art tools.
+- [Inworld](https://inworld.ai/) — Inworld is a platform for creating AI characters that can be used for games or immersive experiences. It can generate real-time conversations, powered by AI.
+- [iSee](https://apps.apple.com/us/app/isee-ai-art-image-editor/id1643731633) — Create unique AI Avatars using your own words and images with no limits or additional costs. iSee allows users to create unique AI avatars based on their own selfies.
+- [Kaedim](https://www.kaedim3d.com/) — Kaedim is your own personal 3D artist. Use any basic image to create a textured, production-ready 3D model.
+- [Kiri.art](https://kiri.art/) — Diffusion Image Generation
+- [Krea](https://www.krea.ai/) — Explore millions of AI generated images and create collections of prompts.
+- [Krea](https://updates.krea.ai/) — Introducing the AI Canvas, by Krea
+- [Leawo PhotoIns](https://www.leawo.org/photoins/) — Automatically Enhance Photo Quality and Fix Photography Issues in Batch by AI
+- [Lensa](https://prisma-ai.com/lensa) — All-in-one image editing app that takes your photos to the next level.
+- [Lightricks](https://www.lightricks.com/text-to-image) — Turn words into art right on your phone. With Text to Image you can create anything you’ve ever dreamed of. Describe abstract ideas or day to day items, click generate, and AI will create your image in seconds. Pursue your creative potential and let you imagination run wild.
+- [Luminar AI](https://skylum.com/luminar-ai) — AI-powered photo editor. Awesome and faster with LuminarAI.
+- [Mage](https://www.mage.space/) — Free, fast & unfiltered Stable Diffusion, the text-to-image AI
+- [Magic Prints](https://magicprints.xyz/) — Merchandise design powered by artificial intelligence. Join our waitlist today!
+- [Magician](https://magician.design/) — A magical design tool for Figma powered by AI.
+- [MagicStock](https://aimages.ai/MagicStock) — Upscale and Enhance videos and images online using AI. Try for Free.
+- [Make3D](https://make3d.app/) — Makes 3D image embeds and links from regular 2D images.
+- [MakeLogoAI](https://makelogoai.com/) — Beautiful Logos for startups
+- [Masterpiece Studio](https://masterpiecestudio.com/) — Making 3D Effortless With Generative AI - Generate, Edit, Deploy. The first complete VR 3D creative suite for indie creators.
+- [Memorable](https://admaker.memorable.io/) — AI Making High-Impact Ads
+- [micro Dalle-2](https://micropay.ai/) — Anonymous and pay-as-you-go generative AI software
+- [Midjourney](https://www.midjourney.com/) — An independent research lab exploring new mediums of thought and expanding the imaginative powers of the human species.
+- [MobAI](https://apps.apple.com/us/app/mobai-ai-art-generator/id6444911082) — Create unique, one-of-a-kind artwork. By utilizing the latest in artificial intelligence, MobAI is able to generate images from simple text. With many styles to choose from, you can customize the look of your artwork to your own liking.
+- [Movavi Picverse](https://www.movavi.com/photo-editor) — Professional-grade photo editor for PC made easy
+- [Neural.Love](https://neural.love/) — Use AI Image Generator for free or AI enhance, or access Millions Of Public Domain images | AI Enhance & Easy-to-use Online AI tools
+- [Neuralblender](https://neuralblender.com/) — NeuralBlender.com - Create your own AI art
+- [NightCafe](https://creator.nightcafe.studio/) — AI Art Generator App. Create amazing artworks using artificial intelligence.
+- [Nijijourney](https://nijijourney.com/en/) — Let's make magic anime pictures
+- [NMKD Stable Diffusion](https://nmkd.itch.io/t2i-gui) — Generate AI images on your own GPU for free
+- [Nyx Gallery](https://nyx.gallery/) — Nyx.gallery - AI-generated photography
+- [OddVibe](https://www.oddvibe.com/) — Get your fix of creepy AI-generated images. But be warned, you may never sleep again.
+- [One More AI](https://onemoreai.com/) — Images generated by Artificial Intelligence. Download for free. Use however you want.
+- [OpenArt Photo Booth](https://openart.ai/photobooth) — Create personalized photos with ease
+- [Palette](https://palette.fm/) — Colorize Black and White Pictures Automatic, no sign-up, and Free!
+- [Patience](https://patience.ai/create) — Create art with 30+ AI models & styles on Patience.ai
+- [Petportrait](https://petportrait.ai/) — Looking for a thoughtful pet gift? Pet Portrait AI generates unique, custom-made portraits of your cats, dogs, and other pets in a variety of styles. Our AI technology ensures that each portrait is one-of-a-kind, just like your pet.
+- [Phantasmagoria](https://www.phantasmagoria.me/) — Where creativity comes to life.
+- [PhotoAI](https://photoai.me/) — Create AI photos of yourself. Generate 30 photos of yourself in our best artistic styles.
+- [Photoroom](https://www.photoroom.com/) — Create product and portrait pictures using only your phone. Remove background, change background and showcase products.
+- [Photoshot](https://photoshot.app/) — Your AI avatars Studio
+- [Photosonic AI](https://photosonic.writesonic.com/) — Transform your imagination into stunning digital art with Photosonic - the AI art generator. With its creative suggestions, this Writesonic's AI image generator can help unleash your inner artist and share your creations with the world.
+- [Photostudio AI](https://apps.apple.com/co/app/photostudio-ai/id6444591080) — Are you ready to unleash your creativity? With our amazing new app, you can bring your wildest ideas to life!
+- [Phraser](https://phraser.tech/compare) — Phraser is an app that helps you create images using generative AI (Midjourney, Stable Diffusion, and DALLE 2), collaborate, and get inspired
+- [Phygital](https://phygital.plus/) — Node-based AI tool for creators to work with neural networks without code. (Alpha)
+- [Piasso - AI Image Generator](https://apps.apple.com/de/app/piasso-ai/id6444704118) — Unleash your creativity with Piasso - the ultimate AI-powered app. Create stunning images or improve your writing with our advanced AI assistant, PiassoGPT.
+- [PicSo](https://picso.ai/) — PicSo is a text-to-image AI Art Generator app & online platform for creative digital art. FREE try and turn your ideas to NFT art, oil painting and more.
+- [PictoDream](https://pictodream.com/) — Generate images of yourself with AI. Put anyone in any style or setting using a simple text description.
+- [PictoGen](https://pictogen.com/) — Prompts gallery with built-in image generator
+- [Pictureit](https://pictureit.art/) — Picture it - AI Art Editor
+- [Pinegraph](https://pinegraph.com/) — Pinegraph is all you need to bring your creativity to life. Generate AI art for free with Pinecasso for styles like anime, abstract art, and more. Create your own concept characters including waifus and husbandos, game art, and more.
+- [Pixela AI](https://pixela.ai/) — All of these images were generated with a Stable Diffusion Algorithm.
+- [Pixelmind](https://beta.pixelmind.ai/) — Your journey into AI-powered art. Create and collect NFTs through the Pixelmind portal. Evolve your style. Raise your game
+- [Pixelz AI](https://pixelz.ai/) — Create unique AI artwork using text, phrases, images & presets, share, download, print & mint as NFTs
+- [Playground](https://playgroundai.com/) — Playground AI is a free-to-use online AI image creator. Use it to create art, social media posts, presentations, posters, videos, logos and more.
+- [Playground (OpenAI)](https://beta.openai.com/playground) — An API for accessing new AI models developed by OpenAI
+- [Point·E](https://github.com/openai/point-e) — Point cloud diffusion for 3D model synthesis. Contribute to openai/point-e development by creating an account on GitHub.
+- [Pollinations](https://pollinations.ai/create/stablediffusion) — Pollinations - Stable Diffusion Animation
+- [Ponzu.gg](https://www.ponzu.gg/) — AI generated PBR texture maps for any idea, within seconds.
+- [Profile Picture Al](https://www.profilepicture.ai/) — Create the perfect profile picture for you, your dog or cat
+- [Prompt Art](https://promptart.labml.ai/feed) — Organize machine learning experiments and monitor training progress from mobile.
+- [PromptHero](https://prompthero.com/) — Search millions of art images by AI models like DALL-E, Stable Diffusion, Midjourney, and more.
+- [Prompthunt](https://www.prompthunt.com/) — Create, explore, and share AI art using DALL·E, Stable Diffusion, and Midjourney
+- [Pxl8](https://www.pxl8.shop/) — PXL8 – Dream in Pixels
+- [Quasi](https://quasi.market/) — Quasi Market | The First Ever AI Marketplace
+- [Rayst Gradients](https://gradients.ray.st/) — A Collection of 64 Beautiful Gradients Generated by AI.
+- [Re.Art AI Image Generator](https://reart.devvinay.in/) — A powerful and high-quality AI image generator Generator for free!
+- [Renderflux](https://www.renderflux.com/) — The community-first platform for self-expression and creativity through AI artwork.
+- [Retomagic AI](https://apps.apple.com/ge/app/retomagic-ai-arts-upscale/id1574190211) — Create spectacular artwork from words using the latest AI technology.
+- [Retouch Pro AI](https://retouchpro.ai/) — AI powered automated product photo editing service
+- [Roll Art Die](https://www.roll-art-die.com/) — StableDiffusion on your Apple Silicon Devices
+- [Rosebud](https://www.rosebud.ai/) — AI Generated Visuals We make it easy for you to get the exact visual you need.
+- [RunDiffusion](https://rundiffusion.com/) — No code to fiddle with, nothing to install. Get a private Stable Diffusion workspace in very little time. Start creating AI Generated art in a little as 3 minutes.
+- [Runway](https://runwayml.com/) — Generate and edit content with AI magic tools.
+- [Saas-AI](https://saas-cbaed.web.app/) — Powerful AI-art, AI-image-editor, AI-tools, SaaS Apps, and More
+- [Scale Catalog Forge](https://scale.com/catalog) — Scale Catalog enables teams to improve eCommerce experiences using rich product data.
+- [Scrapbook](https://scrapbook.gg/) — Find and generate assets for yout website
+- [Scum](https://scum.co/) — Fresh /// SCUM - Miami AI Art Scene
+- [SD Telegram bot](https://t.me/stable_diffusion_bot) — This is an unofficial Stable Diffusion bot.
+- [Simulai](https://www.simulai.co/) — machine generated art and stock photos
+- [Sinkin](https://sinkin.ai/) — We host custom Stable Diffusion models on state-of-art infra and help model creators get paid.
+- [Sivi AI](https://sivi.ai/) — A generative ai that turns text content into visual designs.
+- [SlashDreamer](https://slashdreamer.com/) — We introduce a new command called slash dream to generated images with stable diffusion and directly integration in Notion.
+- [Snowpixel](https://snowpixel.app/) — Experience a new way to create content with the power of Machine Learning. Create and Edit Content using only words.
+- [Soreal.AI Studio](https://www.soreal.ai/) — SOREAL.AI Stable Diffusion Service | AI Image Generator | Stable Diffusion Online Studio | Dreambooth finetuning & training | Text-to-image AI image generation
+- [Spyne](https://www.spyne.ai/) — Transforming Automotive Digital Retailing with AI
+- [Stable Diffusion](https://stability.ai/) — AI for Humanity. Stability AI is a solution studio dedicated to innovating ideas. By using collective intelligence principles and augmented technology we design and implement feasible solutions to seemingly intractable problems.
+- [Stableboost](https://stableboost.ai/) — A suite of magical AI tools at your fingertips
+- [StableCog](https://stablecog.com/) — Free, easy to use, multilingual and open-source AI image generator using Stable Diffusion.
+- [Starryai](https://starryai.com/) — Simply enter a prompt and our AI transforms your words into works of art.
+- [Sticky AI](https://sticky-ai.com/) — Convert selfies into stickies using AI
+- [Stock AI](https://www.stockai.com/) — Get the perfect image. Everytime. Find exactly the image you need.
+- [Stockimg](https://stockimg.ai/#) — AI image generation for teams - You can easily generate AI logo, AI book covers, AI posters and more - Stockimg AI
+- [Stylized](https://stylized.ai/) — Empowers sellers to transform arbitrary photos into professional assets ready for use.
+- [Stylized](https://www.stylized.ai/) — Professional product photos in 15 seconds
+- [Summon](https://www.figma.com/community/plugin/1172891596048319817) — Figma Community plugin - Looking for awesome images? Why not summon them? Generate, edit, create variants for images with Summon.AI free & open-source design tool powered by DALL-E-2. Discover what other users have generated and share your generated pieces with the world via the new save images feature.
+- [Super Prompt](https://superprompts.com/) — Create a gallery for your AI art. Next time someone asks to see all your art, you'll have somewhere to point them to. Showcase all your AI art in one place.
+- [SUPERMACHINE](https://supermachine.art/) — SUPERMACHINE enables you to generate images with the latest in artificial intelligence technology.
+- [SwagAI](https://swag-ai.com/) — Spruce up your boring wardrobe with AI-generated swag.
+- [Text To Book Cover](https://stockimg.ai/text-to-book-cover) — This Book Covers Designed By AI
+- [Text to Image API](https://deepai.org/machine-learning-model/text2img) — It creates an image from scratch from a text description
+- [Text to Image Editor](https://imgeditor.zmo.ai/) — Create art and images with AI for free. ImgCreator.ai can generate images, art, illustrations, anime, logos, designs from text and images. Our proprietary technology will bring your imagination to life.
+- [Textunbox](https://textunbox.app/#page-top) — TextUnbox - harness the power of AI!
+- [The Fy! Studio](https://www.iamfy.co/studio) — The Fy! Studio - Create AI Generated Art
+- [Theoasis](https://theoasis.com/) — Create a photorealistic avatar that you can use on every video platform.
+- [ThePetPainting](https://thepetpainting.com/) — Turn your pets into art using AI absolutely free. All it takes is 12-20 photos and about 15 minutes!
+- [This Model Does Not Exist](https://www.thismodeldoesnotexist.co/) — Ailice is an AI-created influencer that posts a photo every day and wants you to help her pick the best one by voting on your favorite.
+- [This Person Does Not Exist](https://thispersondoesnotexist.com/) — Shockingly realistic images of people who, as the name suggests, do not exist.
+- [Thiscampsitedoesnotexist](https://thiscampsitedoesnotexist.com/) — AI generated campsites featuring stunning locations, tents, and weather all created by AI using stable diffusion.
+- [Thumbsnap](https://art.thumbsnap.com/) — ThumbSnap: Free Photo and Video Sharing
+- [Toongineer Cartoonizer](https://vanceai.com/toongineer-cartoonizer/) — Turn Photo into Cartoon with AI
+- [Topaz DeNoise AI](https://www.topazlabs.com/denoise-ai) — Using the powert of AI to denoise images
+- [Topaz Gigapixel AI](https://www.topazlabs.com/gigapixel-ai) — Exceptional AI image upscaler delivering enhanced detail and resolution by 600%
+- [Topaz Photo AI](https://www.topazlabs.com/topaz-photo-ai/) — Get the best version of your photo with noise reduction, sharpening, upscaling, and face recovery powered by deep learning.
+- [Topaz Sharpen AI](https://www.topazlabs.com/sharpen-ai) — AI-powered image sharpener that produces natural result
+- [Unbound AI](https://www.unboundcontent.ai/ai-product-photography/) — Generate high definition AI product photos and business marketing content.
+- [Useconcept](https://www.useconcept.io/) — Unlock the full potential of your creativity by shaping your ideas with AI, and craft them into reality using state-of-the-art image generation technology
+- [USP](https://usp.ai/) — Unique `AI generated` images for writers and creatives Get your free account today Sign up with Google or Sign up with email No credit card required Compelling and uNIQUE BLOG iMAGES Captivate your audience For copywriters & Social Media Managers Quality art and unique images For DIGITAL illustrators and creatives Images that tell a perfect […]
+- [VanceAI](https://vanceai.com/) — Provides AI enhancing, upscaling, sharpening, denoising, background removing, and more
+- [Vieutopia](https://apps.apple.com/gb/app/vieutopia/id1660264569) — Free your creativity and bring your ideas to life with Vieutopia! Simply enter a text prompt, choose an art style you love, and get amazed by the power of AI – all with no subscription costs!
+- [Visio Studio](https://visio.studio/) — Advanced background removal tool, powered by computer vision technology.
+- [Visix AI](https://visixai.com/) — Visix AI helps you to generate AI Images for Free and Fast.
+- [Visuali](https://visuali.io/) — AI image generation made easy
+- [VisualizeAI](https://visualizeai.pro/) — Visualize and bring your ideas to life using AI
+- [Waifulabs](https://waifulabs.com/) — A state-of-the-art AI that draws custom anime portraits, just for you! This machine learning artist figures out your preferences and creates a perfect character illustration in 4 easy steps. If it sounds like magic, that's because it is!
+- [Website Planet](https://www.websiteplanet.com/webtools/dummy-images-generator/) — Dummy Image Generator
+- [Wepik](https://wepik.com/ai) — Free AI Text-to-Image Generator to Unleash your Imagination
+- [WithPoly](https://withpoly.com/) — Poly lets you generate design assets for free in seconds using advanced A.I. Create seamless 3D textures, graphics, and more!
+- [Wonder - AI Art Generator](https://apps.apple.com/us/app/wonder-ai-art-generator/id1621278575) — Turn words into mesmerizing digital artworks! All you need to do is enter a prompt, pick an art style - and watch Wonder bring your idea to life in seconds!
+- [XARIIA](https://xariia.net/) — AI-Generated Bespoke Prints For Physical & Digital Fashion
+- [Yodayo](https://yodayo.com/) — Create amazing high-quality art online with our free anime text-to-image AI generator based on your text input, with a variety of styles, and share it with others!
+- [Zazow](https://www.zazow.com/) — Create your own artwork by using computer generated algorithms. Learn about generative or algorithmic art.
+- [AI Creator Circle](https://aicreatorcircle.com/) — A community for AI & ChatGPT creatives with 95,000+ members.
+- [PicTales](https://pictales.online/) — Generate Stories from your favourite images.
+- [OurBabyAI](https://ourbabyai.com/) — OurBabyAI.com is a unique and exciting service that utilizes advanced artificial intelligence technology to generate captivating images of your future child. By simply uploading photos of both parents, you can experience the joy of discovering a glimpse of your potential baby's appearance.
+- [Image2Prompts](https://image2prompts.com) — Free image-to-prompt generator optimized for Nano Banana.
+- [Prompt to Asset](https://github.com/MohamedAbdallah-14/prompt-to-asset) — MCP server that generates production-ready visual assets (app icons, favicons, OG images, logos, wordmarks) by routing requests across 30+ image generation models. Zero API key required for first run.
+- [Punch Needle Generator](https://www.punchneedle.co.il/en) — AI-powered punch needle embroidery pattern generator with color-coded yarn maps. Generates patterns from text prompts or image uploads, exports PDF/PNG/SVG.
+- [Veida AI](https://veida.ai/) — Unlimited free AI image generator. Sign in with Google to make pictures and edit your own photos on Veida AI Image v1 with no limit and no card.
+
+<a id="category-2"></a>
+## ✍️ Writing
+
+- [AI Cowriter](https://ai-cowriter.com/) — Write 10x faster with AI-generated autocomplete text suggestions
+- [AI Email Creator](https://ai-emailwriter.com/) — Effortless Email Creation with GPT-3. Streamline your email communication with ChatGPT-powered templates.
+- [AI Majic](https://aimajic.com/) — Let AI create content for blogs, articles, websites, social media, marketing material, AI generated images and more all in one place.
+- [AI Social Bio](https://aisocialbio.com/) — Your social media bio, created by artificial intelligence.
+- [AI Social Media Post Writerby Socialblu](https://socialbu.com/tools/generate-posts) — Let AI write content for your social media posts. Generate ready-to-post content for your social media.
+- [AI Writer](https://apps.apple.com/us/app/ai-writer/id6444013958) — AI Writer is a powerful writing tool that uses artificial intelligence GPT to improve the quality of your writing. With AI Writer, you can easily create well-written, error-free documents in a fraction of the time it would take to do it manually.
+- [AI-responder for HostAway](https://aiduh.com/) — Chrome extension that cuts your writing time by 98% with AI-powered responses.
+- [AI-Writer](https://ai-writer.com/) — Generate Accurate, Relevant & Quality Content in 2 Minutes
+- [AIKIt](https://getaikit.com/) — Your Wordpress Cowriter. Write 10x faster. Leverage AI content creation. Powered by GPT-3. AI Content generation Avoid Writer’s block Get the ideas you need on your topic, and let AI do the heavy lifting to write complete paragraphs on them.You'll be amazed at how much easier your writing will become! Always there for you
+- [Analogenie](https://analogenie.com/) — Generate analogies, explain complex concepts, evoke emotions in writing, and help readers engage with your content.
+- [Anyword](https://anyword.com/) — Get more conversions and drive more sales with an AI writer that generates and optimizes your copy.
+- [Article Forge](https://www.articleforge.com/) — Get HIGH QUALITY Content In One Click
+- [Auri.AI](https://auri.ai/) — Unlock Your Writing Superpower. From correcting grammar mistakes to translating to drafting emails, Auri is your go-to AI writing assistant, available anytime in any app.
+- [Bearly Ai](https://bearly.ai/) — Read, write, and learn faster with the world best Ai accessible with a hotkey directly on your desktop. Available for Mac, Windows & Linux.
+- [Benchmark Email](https://www.benchmarkemail.com/features/smart-content/) — Quickly generate fresh email copy to fuel your email campaigns with the help of Smart Content, email copywriting AI.
+- [Bertha.ai](https://bertha.ai/) — The copywriting assistant for WordPress and beyond.
+- [BetterWriter](https://betterwriter.ai/) — Rebound is a cheerful Webflow template designed to help your SaaS product shine. Show visitors the real value of your product and up those conversion numbers with Rebound’s interactive and user-friendly experience.
+- [BlogNLP](https://www.blognlp.com/) — A free AI blog writing tool that helps you break your writer's block to create original content in a fraction of a time.
+- [Boo AI](https://boo.ai/) — A distraction-free writing experience with built-in AI to make writing painless.
+- [Booltool](https://booltool.boolv.tech/) — An all-in-one cloud toolkit with everything that Al can do (so far) to help turn all forms of your resources into stunning content at your fingertips. Picture editing, Al copywriting, HD videos, and more!
+- [Botowski](https://www.botowski.com/) — Botowski is your new personal AI copywriter.
+- [BrameWork](https://www.bramework.com/) — For bloggers, freelance writers and agencies, Bramework is an AI writer that helps you write SEO-friendly blogs in a fraction of the time.
+- [BusterAI](https://busterai.com/) — Detect whether text was written by a human or AI.
+- [Caktus](https://www.caktus.ai/caktus_student) — Caktus is the first ever educational artificial intelligence tool. It allows you to automate all of your school work so you can spend more time doing the things you love!
+- [Checklist.gg](https://checklist.gg/) — Create checklists using AI in seconds.
+- [Chibi](https://chibi.ai/) — Now anyone can have a writing assistant.
+- [Clickable](https://www.clickable.so/) — Beautiful, brand-consistent, and highly converting ads for all marketing channels.
+- [Closers Copy](https://www.closerscopy.com/) — Boost Your Sales with SEO-optimized blogs and marketing copy.
+- [Compose](https://www.compose.ai/) — A free Chrome extension that lets you automate your writing using AI.
+- [ContentBot](https://contentbot.ai/) — Get ideas and inspiration, and even some of your needed content in a few clicks. All content is unique and original. Simply tweak it and go. No more blank pages!
+- [Contents](https://contents.com/) — Generative AI platform that can support any business in the whole content workflow, from ideation, through creation, to transformation.
+- [Copy.ai](https://www.copy.ai/) — Get great copy that sells. Copy.ai is an AI-powered copywriter that generates high-quality copy for your business. Get started for free, no credit card required! Marketing simplified!
+- [Copylime](https://copylime.com/) — Unleash the power of smart AI to get your copywriting and content done in seconds
+- [Copymatic](https://copymatic.ai/) — Use our AI-powered platform to write engaging, conversion-optimized and human-quality copy or content: from social media ads to full landing pages or blog posts in seconds.
+- [CopyMonkey](https://copymonkey.ai/) — Generate and optimize Amazon listings in seconds. AI helps place all of the important keywords in your Amazon listing to get you ranking organically on the first page.
+- [CopyPage](http://www.copypage.online/) — Live streams, discussions, co-operative and competitive games. What are you waiting for?
+- [Copyscouts](https://copyscouts.com/) — Generate compelling and well-researched content for your copy, with AI.
+- [Copysmith](https://copysmith.ai/) — The AI content creation solution for Enterprise & eCommerce
+- [Copywise](https://copywise.ai/) — Copywise is the world's first AI copywriting tool with a built-in marketing framework. Copywise was founded to make it easier for businesses to create high-quality ad copies that drive results. It doesn't only produce high-quality copies, but it also takes users through a marketing framework that drives conversions.
+- [Correct My Grammar](https://correctmygrammar.netlify.app/) — Check your grammar and spelling accuracy with our free online grammar checker tool. Easily find and fix errors in your text and writing in seconds! Rephrase your essays, paragraphs and Sentences. Find alternative words
+- [Cover Letter Kit](https://coverletterkit.com/) — AI-powered custom cover letters in minutes
+- [Cover-letter generator with AI](https://www.carrilagency.com/cover-letter/) — AI-powered solution to create cover letters based on job requirements.
+- [Cowriter](https://cowriter.org/) — Meet your AI copywriter that can create inspiring creative content.
+- [CreatePost](https://www.createpost.ai/) — CreatePost.AI is a copywriter tool powered by AI. Generate high-quality, persuasive copy in seconds.
+- [Creatext](https://www.creatext.ai/) — Creatext assists you in researching your prospects and writing hyper-personalized emails & LinkedIn messages in no time.
+- [Creator AI](https://www.creaitor.ai/) — The AI writing tool that will help you take your writing to the next level!
+- [Daydrm](https://www.daydrm.ai/) — AI tool for creative advertising ideas. Concepts-on-demand for creatives and agencies. A large language model trained on human-written creative advertising campaigns
+- [DeepL](https://deepl.com/) — DeepL is the world's most accurate and nuanced machine translation.
+- [DREAM.page](https://dream.page/) — Write and publish with the magic of AI!
+- [Dubverse](https://dubverse.ai/) — Make your content multilingual at a click of a button and reach more people.
+- [Easy-Peasy.AI](https://easy-peasy.ai/) — Easy-Peasy.AI will save you time and help you produce polished content quickly and easily.
+- [EffortlessEmail](https://www.effortless-email.com/) — Turn your bullet points into a fully-formulated email - in any language.
+- [Eilla AI](https://eilla.ai/) — AI-powered assistant that generates SEO-friendly content for blogs, Facebook/Google ads, emails and realistic images or art.
+- [EmailMagic AI](https://www.emailmagic.ai/) — AI email assistant that helps you write emails 10x faster.
+- [EndSchool](https://endschool.today) — AI text humanizer with real-time Pangram detection scoring, showing actual detection percentages before and after rewriting.
+- [EssayBar](https://www.essay.bar/) — Revolutionize your essay writing process with our AI-powered essay generator. Get the help you need to write essays quickly and easily with artificial intelligence technology.
+- [Essaybot](https://www.essaybot.com/) — Finish Your Essay Today! EssayBot Suggests Best Contents and Helps You Write. No Plagiarism!
+- [EvelynAI](https://t.me/EvelynxAI) — Built to bring the power of GPT-3 to Telegram. @EvelynAI_bot will help you create tweets, posts, blogs, and more using text prompts while engaging with the members. To use it in your community, DM @ninja_writer21 ????
+- [Excuse Generator](https://excuses.ai/) — Use AI to generate the perfect professional excuse
+- [FactGPT](https://www.longshot.ai/features/longshot-fact-gpt) — LongShot FactGPT helps you create fresh and relevant user-sourced content with citations. It's like ChatGPT but with personalized, real-time, fact-checked content.
+- [Frase](https://www.frase.io/tools/) — The AI writing tools everyone is talking about.
+- [FreewriteAI](https://freewriterai.com/) — Freewriter Ai is a tool that helps you write without overthinking. Just pure output. The AI takes care of grammar, spelling and fluency.
+- [Friday AI](https://www.heyfriday.ai/) — Less Writing, More Inspiration
+- [Friday AI](https://www.heyfriday.ai/home) — An AI writing assistant that helps you brainstorm and complete your blog, advertisement, or creative story quickly, saving you time and money. Start your free trial today!
+- [Fruity](http://fruity.ai/) — Generate creative copy for content, marketing, and entrepreneurs. Im starting to integrate a way to train on your data sets to get customized copy based of specific texts.
+- [GenieAI](https://genieai-app.vercel.app/) — Generate optimized metadata, including titles, descriptions, and tags/keywords, with MetaGenieAI. Utilizing Artificial Intelligence (AI), our tool streamlines your content creation by generating SEO-friendly metadata and ideas for article and video thumbnails.
+- [GhostpenAI](https://ghostpen.ai/) — GhotpenAI is an advanced artificial intelligence-powered content writing web application that helps bloggers, copywriters, and anyone in need of inspiration to generate high-quality content in minutes.
+- [GPTKey](https://gptkey.com/) — Write with AI in any app using the power of the latest deep learning models inside of your keyboard.
+- [Grammarly](https://www.grammarly.com/) — Grammarly makes sure everything you type is easy to read, effective, and mistake-free. Try it today:
+- [growthbar](https://www.growthbarseo.com/) — Write perfect SEO-friendly content for blog posts, website pages, and articles… with AI.
+- [HandyPlugins](https://handyplugins.co/handywriter/) — Handywriter is an AI-powered writing assistant that can help you create content for your WordPress.
+- [Headline Studio](https://coschedule.com/headline-studio) — Write better headlines that will boost your traffic.
+- [HeadlinesAI](https://headlinesai.pro/) — Generate Headlines that convert - Youtube, Reddit, Indie Hackers, Medium
+- [HelloScribe](https://helloscribe.ai/) — Say Hello to 10x faster writing and brainstorming without creative blocks or wasted time.
+- [HelloScribe](https://www.helloscribe.ai/) — HelloScribe's powerful AI writing and brainstorming tools help Marketing, Advertising, and PR Professionals to do their best work 10x faster.
+- [Hpotenuse AI](https://www.hypotenuse.ai/) — Let AI write your content in seconds. Without writer’s block.
+- [HyperWrite](https://hyperwriteai.com/) — Your Personal Writing Assistant
+- [IELTS Podcast](https://essaycheck.ieltspodcast.co/draft) — Submit your essay and get your IELTS Writing Band score for free in 3 seconds.
+- [Instoried](https://instoried.com/) — Experience AI-Powered Writing, backed by Humans.
+- [iQuit.ai](https://iquit.ai/) — Generates your resignation letter or email in seconds.
+- [Jaq n Jil](https://beta.jaqnjil.com/) — Create more amazing content at blazing speeds with Jaq n Jil's AI writing assistant. Try it for free.
+- [Jasper](https://www.jasper.ai/) — Helps you create amazing content faster.
+- [Jester AI - Caption Writer](https://apps.apple.com/us/app/id1661372840) — JESTER. An AI Assistant that writes clever photo captions for you. What does it do? Pick any photo and Jester will generate four unique captions. Choose your favorite and edit it as you wish.
+- [JibeWith.com](https://www.jibewith.com/) — Writing online media content made simple with A.I. 🤩
+- [Jokelub](https://jokelub.com/) — Turn your writing into a joke at the click of your hand. Make people smile.
+- [Jot](https://www.jotapp.tech/) — Jot automagically generates infinite ad copy variations for you using AI.
+- [Jounce](https://www.jounce.ai/) — There are over 55M marketers and only 600k copywriters. Jounce solves this demand gap with the most powerful artificial intelligence for marketers worldwide.
+- [Kafkai](https://kafkai.com/) — Machine-learning algorithm that can write articles from scratch. Cutting-edge technology for marketers and SEOs.
+- [Katteb](https://katteb.com/en/) — Katteb AI makes it fast & easy to create content for your blog and online store.
+- [Klaviyo SMS Assistant](https://www.klaviyo.com/product/whats-new/sms-assistant) — Write SMS campaigns in seconds with Klaviyo’s new AI-powered SMS Assistant
+- [Lavender](https://www.lavender.ai/) — It's everything you need to personalize faster, write more impactful emails, coach, and improve.
+- [LeadIQ](https://leadiq.com/compose-sales-messages) — Compose complete, personalized messages in seconds
+- [Lek](https://lek.ai/) — Lek.ai is an AI toolkit which generates content with AI. There are over 20 use cases in lek.ai to help you write anything for everything.
+- [Letterdrop](https://letterdrop.com/) — Create 32% more content, faster, with fewer headaches.
+- [Lex](https://lex.page/) — Unlock your best writing
+- [Lightkey](https://www.lightkey.io/) — Turbocharge your typing using the world’s leading AI-powered writing assistant
+- [Localio AI](https://localio.io/) — Use Artificial Intelligence to Make Copywriting EASY for Local SEO, Google My Business Optimization, and ANY Other Digital Marketing Service.
+- [LongShot](https://longshot.ai/) — Create blogs that humans and search engines love using Artificial intelligence.
+- [LongShot AI](https://www.longshot.ai/) — AI writing assistant for accurate, personalized, optimized content
+- [LuciaAI](https://luciaai.com/) — Lucia is an advanced AI writing assistant. It can help you write better, faster, and more creatively.
+- [Luna](https://getluna.dev/) — Personalize Cold Emails Instantly with Luna. Automated messages are dead these days.
+- [Lunna AI](https://lunna.ai/) — Lunna AI is the world's most advanced artificial intelligence writing tool.
+- [Lyne.ai](https://lyne.ai/cold-email-ai/) — Combine AI and email. Send hyper-personalized cold emails at scale & boost response rates.
+- [MacGPT](https://goodsnooze.gumroad.com/l/menugpt) — MacGPT is a simple native app for macOS that allows users to quickly access chatGPT from their menu bar. With just a few clicks, you can open chatGPT and start chatting with the powerful language model, Assistant. MacGPT is perfect for anyone who wants an easy and efficient way to use chatGPT on their Mac. Try it out today and see how it can enhance your experience with chatGPT!
+- [Maester.app](https://maester.app/) — A mobile friendly way to use GPT. Quickly generate custom output tailored to your repeated needs and share them with the world.
+- [MagickPen](https://magickpen.com/) — Write Anything in seconds just like Magick.
+- [Magicreach](https://www.magicreach.ai/) — Personalization and sales enablement tool that generates hyper personalized icebreakers for cold outreach.
+- [Maker AI](https://maker.ai/) — The most powerful suite of AI content generation tools in one place. Welcome to the future of content.
+- [MarketingBlocks](https://marketingblocks.ai/) — MarketingBlocks is a ‘Human-like’ AI Marketing Assistant that writes, creates & designs your landing pages, promo videos, ads, marketing copy, graphics, email swipes, voiceovers, blog posts, articles, art & more in minutes. In ANY niche and ANY language from just a keyword.
+- [MateAI](https://www.mateai.io/) — Generate Copy and Design for your email campaigns, faster.
+- [Merlin](https://merlin.foyer.work/) — With advanced natural language processing and machine learning capabilities, OpenAI ChatGPT powered Merlin can understand and respond to your messages in a highly personalized and intelligent way. Use merlin for tasks, information-seeking, or just casual conversation, and see the power of AI at your fingertips
+- [MetaGenieAI](https://www.metagenieai.com/) — Generate content metadata such as titles, descriptions, tags, and thumbnail ideas.
+- [Monica](https://monica.im/) — Monica is a chrome extension powered by ChatGPT APl, designed to be your personal Al assistant for effortless chatting and copywriting.
+- [Moonbeam](https://www.gomoonbeam.com/) — Moonbeam's AI will give you everything you need to write killer long form content.
+- [Myess](https://myess.ai/) — Supercharge your writing with instant, highly detailed feedback from our AI tutor. Real, actionable feedback - not just another Grammarly.
+- [Narrato Workspace](https://narrato.io/) — Empower your content creation to drive results
+- [neuroflash](https://neuroflash.com/) — Better marketing copy, in seconds
+- [Neuroflash](https://app.neuro-flash.com/) — Use the magic pen of neuroflash to write high-quality copy, See how it works.
+- [Neuronwriter](https://www.neuronwriter.com/) — Optimize your website content so Google adores it.
+- [Nichess](https://nichesss.com/) — Ready to start generating content in seconds? Nichesss has got you covered. ????
+- [NotePD](https://notepd.com/) — NotePD is an idea generation platform for writers and creatives to organize, share, monetize and generate new ideas using AI. The platform features idea lists, challenges, monetization options, social media integration and a growing community of 100k users.
+- [Notion AI](https://www.notion.so/ai) — Your new AI assistant integrated into your Notion workspace
+- [NovelAI](https://novelai.net/) — GPT-powered AI Storyteller. Driven by AI, construct unique stories, thrilling tales, seductive romances, or just fool around. Anything goes!
+- [Nyle AI Content Generation Platform](https://www.nyle.ai/ai-copywriting-tools) — We handle your writing tasks better than anyone
+- [Orchard](https://orchard.ink/) — Orchard helps writers ideate, iterate, and innovate. We're building a new kind of text editor, designed to make you more creative. Orchard is for writing that matters.
+- [Ortto](https://ortto.com/artificial-intelligence-marketing/) — Ortto AI helps you write high performing email subject lines, engaging SMS and email content from just an outline.
+- [Othersideai](https://www.othersideai.com/) — Technology to help the world communicate more effectively.
+- [Paragraph AI](https://paragraphai.com/) — ParagraphAI •Free AI writing assistant •Best AI writing app •AI writer generates content •#1 AI writing software tool •AI email & essay writer
+- [Paraphrasing Tool](https://app.yaara.ai/paraphraser/) — With a total of 49 different tools and categories to choose from, you can easily customize your writing to fit any style or tone
+- [Penelope AI](https://penelope-ai.vercel.app/) — Penelope AI is a markdown editor with AI features such as auto-completing, paraphrasing, summarizing, and story-generating.
+- [Peppertype.ai](https://www.peppertype.ai/) — Generate AI content that converts in seconds.
+- [PlotPrompts](https://plotprompts.com/) — AI-Powered fiction story plot, subplots, and character generating app that weaves them all together in linear outlines for writers.
+- [PolitePost.net](https://politepost.net/) — Turn your rambling rants into professional emails suitable for work.
+- [Postaga](https://postaga.com/) — Generate more leads, build relationships, and get backlinks with an effective, easy, cold email and sales outreach platform.
+- [PromptExtend](https://www.promptextend.com/) — Create multiple enhanced art prompts from a seed prompt. Also generates random prompt.
+- [ProWritingAid](https://prowritingaid.com/) — Write and learn with us
+- [Quizgecko](https://quizgecko.com/) — Generate quiz questions using AI
+- [Redacta.me](https://www.redacta.me/) — redacta.me te permite crear texto con inteligencia artificial de manera, rápida y sencilla. Pruébala gratis
+- [Regie](https://www.regie.ai/) — Regie helps sales, marketing, and success teams write engaging content faster using AI
+- [Rephrasee](https://rephrasee.com/) — Increase your productivity with the help of Artificial Intelligence. Improve your business writing, simplify your text or rephrase anything.
+- [Replit](https://replit.com/) — Write and run code in 50+ languages in your browser with Replit, a powerful IDE, compiler, & interpreter.
+- [Revspot](https://www.revspot.co/) — A platform built for a new way of writing. It's like having a team of 10 expert copywriters in your corner 24/7 helping you across ads, sales, marketing, product and more.
+- [Riku](https://riku.ai/creators) — Unlock the true potential of AI by creating relevant prompts and datasets for your business instead of generic-by-design writing assistant tools.
+- [RiteBoost](https://riteboost.com/) — Auto-generate social posts with image, hashtags, emojis and convert URLs to short links that advertise for you and your clients!
+- [Rizz!](https://rizzai.com/) — Rizz! puts world’s most powerful AI model into your iPhone keyboard to let you generate a customized, creative response.
+- [Rytr](https://rytr.me/) — Rytr is an AI writing assistant that helps you create high-quality content, in just a few seconds, at a fraction of the cost!
+- [SaaS GPTers](https://saasgpters.com/) — The largest ChatGPT directory with 500+ resources
+- [SaaS Prompts](https://saasprompts.com/) — 500+ ChatGPT prompts for your SaaS product
+- [SafeSpelling](https://safespelling.com/) — Eliminate spelling mistakes in your writing with our AI powered tool. Using the advanced GPT-3 language model, simply paste your text into our website to catch and correct typos. Improve the quality of your documents in an instant.
+- [Sapling](https://sapling.ai/) — AI messaging assistant for customer-facing teams. Respond twice as fast.
+- [Sassbook AI Writer](https://sassbook.com/ai-writer) — Powerful AI Text Generator For Original Content
+- [Scalenut](https://www.scalenut.com/features/ai-copywriter) — Supercharge your copywriting with the world's best AI copywriter by Scalenut
+- [Scene One](https://sceneone.app/) — Write more stories with our intuitive writing app and spend less time learning complicated features.
+- [SchoolAI](https://www.schoolai.co/) — Save hours writing emails, reports, plans, lessons, ideas, advice, brainstorm, newsletters and more using powerful AI.
+- [Scribble AI](https://apps.apple.com/us/app/scribble-ai/id1662081018) — Automatic text generator powered by OpenAI's GPT-3 Language Model. With Scribble AI, you can easily create a wide range of content in a matter of seconds.
+- [Scribbly](https://www.scribbly.ai/) — Scribbly is a free AI-powered email assistant for busy professionals. Write emails 10x faster with AI-powered content suggestions on Gmail that are context-specific, professionally written, and sound just like you. Try the free Scribbly Chrome Extension today!
+- [SEO GPT](https://seovendor.co/seo-gpt/) — Create custom SEO titles and descriptions that passes AI detection by analyzing your target keyword and URL.
+- [Shakespeare](https://www.shakespeare.ai/) — Get the world’s best AI copywriting software and unleash world-class copy for your website, social media, reports, blog, ad copy, emails and more
+- [Simplified](https://simplified.com/ai-writer/) — Generate 50+ types of copy in seconds with the AI Writer.
+- [Simplified](https://simplified.com/) — Simplified is the time saving, all in one app that your modern marketing team can use for collaboration. Millions of free images, videos, and audio clips. Thousands of designer templates. Long and short-form content writing in 30+ languages. Content Calendar to schedule and publish posts to social media. Free Forever!
+- [Smart Copy Everywhere](https://unbounce.com/smart-copy-everywhere/) — No more writer’s block. Create dazzling on-brand copy in minutes using Unbounce’s AI copy generator. Sign up for Smart Copy for free today.
+- [SmartScribe](https://www.smartscribe.app/) — SmartScribe helps solve the complexities of reading and writing through the use of Artificial Intelligence.
+- [Smartwriter](https://www.smartwriter.ai/) — Use AI to create highly personalised cold emails or Linkedin messages that convert readers to customers.
+- [SoundBetter](https://soundbetter.cc/) — Struggle with words at work? Let SoundBetter rephrase it professionally for you. Speak up while maintain good impression.
+- [Spellbook](https://www.spellbook.legal/) — Spellbook uses GPT-3 to review and suggest language for your contracts, right in Microsoft Word.
+- [Sprinkle](https://getsprinkle.ch/) — Say goodbye to generic stories, and hello to a new world of personalized adventure with our AI-powered storybooks - where your child becomes the star of their own unique tale!
+- [StoriesForKids.ai: Personalized Kid's Books using AI](https://www.storiesforkids.ai/) — Create personalized children's books with AI
+- [Story Path](https://storypath.app/) — Plan your story or cure your writer's block in minutes.
+- [Subtxt](https://subtxt.app/) — Subtxt is the only intelligent outliner that works with your writer's intuition, not against it.
+- [Sudo](https://www.sudowrite.com/) — Bust writer’s block with our magical writing AI.
+- [Text Assistant](https://goodsnooze.gumroad.com/l/textassistant) — Text Assistant uses the power of AI to generate useful pieces of text for a variety of different use cases. With Text Assistant, you can easily create your own prompts for your favorite use cases and quickly access them to turn your input into specific, targeted output. Whether you need to write a sales pitch, a blog post, or a letter to a loved one, Text Assistant has you covered.
+- [TextAiFy](https://discord.com/invite/aepz3E4VES) — Check out the AiFy community on Discord - hang out with 256 other members and enjoy free voice and text chat.
+- [TextCortex](https://textcortex.com/) — Marketing, sales and website copy written in seconds.
+- [Thekeys](https://www.thekeys.ai/) — Say things the right way without changing your intent, or sounding like a bot.
+- [Thundercontent](https://thundercontent.com/) — Thundercontent uses artificial intelligence to help you write articles unique articles at the speed of light. ⚡️Spend less money and time, for a better result.
+- [Tome](https://beta.tome.app/) — Unlock your best work with Tome's AI-powered storytelling format. Type in a prompt and generate entire narratives from scratch within seconds, supported by GPT-3 and AI-generated images from DALL·E 2.
+- [Trinka](https://www.trinka.ai/) — Grammar and Writing Done Right
+- [Tweetmonk](https://tweetmonk.com/) — Create rich Twitter content using AI models & schedule tweets and threads.
+- [TypeDroid](https://typedroid.com/) — TypeDroid is a free AI text generator that helps you to create unique and engaging content for your business. It uses the newest Open AI processing algorithms to generate unique text from your prompt. Get creative with TypeDroid and create content that stands out from the crowd.
+- [Typli.ai](https://www.typli.ai/) — The most intuitive A.I Content tool which combines AI Writing and an SEO Assistant.
+- [Typli.ai](https://typli.ai/) — Typli.AI is an AI writing and SEO assistant that helps you create high-quality content. Generate unique text content with the AI content generator! Start your Free Trial Today. Create Long Form Content.
+- [Unbounce](https://unbounce.com/product/smart-copy/) — Generate better marketing content that converts with our AI copywriting software. Get Started with Smart Copy for FREE to automate your content writing tasks!
+- [UpCat](https://upcat.app/) — AI-powered Upwork assistant. Personalize your proposals and get real-time alerts.
+- [useBert](https://usebert.com/) — useBert has a range of content writing tools, but focusses on simplifying user experience to write complex and high quality content.
+- [Virtlly](https://www.virtlly.com/) — Generate Advertisement copies for your product using AI.
+- [Warmer.ai](https://warmer.ai/) — Skyrocket your cold emails with unique personalizations generated by AI.
+- [WebCopilot](https://www.webcopilot.co/) — Write your Notion pages with AI. Just start and let the AI write for you.
+- [WordAi](https://wordai.com/) — 10x Your Content Output With AI.
+- [WordHero](https://wordhero.co/) — WordHero is the #1 AI writing software tool for business owners, marketers, and writers. Our AI-powered writer & assistant helps you write better, faster.
+- [Wordplay](https://wordplay.ai/) — Looking for the best AI article writer? Wordplay has you covered. With one of the easiest user interfaces, creating SEO content is easy!
+- [Wordtune](https://www.wordtune.com/) — Say exactly what you mean through clear, compelling and authentic writing.
+- [Write A Thank You](https://thankyounote.app/) — Write the perfect thank you note for any occasion! Whether you need to thank a friend, family member, or business associate, we have the perfect words for
+- [Writelyai](https://www.writelyai.com/) — Making the art of writing accessible to all
+- [WriteMyPrd](https://writemyprd.com/) — Make Writing PRDs a Breeze with GPT-3
+- [Writeplus](https://writeplus.co/) — Write+ – Professional Writing Made Accessible For All!
+- [Writer](https://writer.com/) — Craft clear, consistent, and on-brand content everywhere. Try it free today.
+- [Writer](https://trywriter.app/) — A Figma plugin that writes.
+- [Writer's brew AI](https://writersbrew.app/) — Meet the AI assistant for macOS that accelerates your writing and reading 2x faster and better.
+- [Writerightai](https://www.writerightai.com/) — AI-powered writing coach.
+- [Writerly](https://writerly.ai/) — Let AI write anything for you.
+- [WriterX](https://writerx.co/) — WriterX is an all-in-one content writing app that helps you write the best content possible. It has all the tools you need to create trending pieces of content, and its easy-to-use interface makes it a breeze to get started. With WriterX, you’ll be sure to dominate the internet!
+- [WriterZen](https://writerzen.net/) — Boost your SEO content production with WriterZen - the simplified workflow solution from keyword research to content writing, designed for all SEO levels.
+- [Writesonic](https://writesonic.com/) — Writesonic is an AI writer that creates SEO-friendly content for blogs, Facebook ads, Google ads, and Shopify for free. Our paraphrasing tool lets you rephrase entire articles instantly.
+- [Writewithlaika](https://www.writewithlaika.com/) — Personalised Artificial Intelligence for Writers
+- [Writier](https://writier.io/) — Compose amazing content in seconds with the help of AI-powered sentence completions.
+- [Yaara.ai](https://yaara.ai/) — Write 10x faster, next-level
+- [Zite](https://www.zite.ai/) — Revolutionize your ads, emails, and outreach with unlimited high-end copy variations, generated in seconds.
+- [Saga AI](https://saga.so/ai) — Saga AI is the creative assistant inside Saga that helps you draft content, generate creative ideas, fix grammar, and translate to more than 20 languages in 1 click next to all your notes and tasks.
+- [Humanizer PRO](https://texthumanizer.pro) — Humanizer PRO is an AI text humanizer that transforms AI-generated content into natural, human-sounding text that bypasses AI detectors. Features stealth, academic, and SEO modes. Available as web app and MCP server for ChatGPT, Claude, Cursor.
+- [AnySlide](https://anyslide.app) — AI slide deck generator with two engines: HTML inline-editable web slides and gpt-image-2 full-image rendering with native Chinese, Japanese, and Korean text support. 38 templates, 8 niche presets, 60 free credits at signup.
+- [AssetFeed AI Detector](https://assetfeed.com/ai-content-detector) — Estimates how much of an English text reads as AI-written, with per-segment scores. Free check in the browser.
+
+<a id="category-3"></a>
+## 💻 Dev
+
+- [Adept](https://www.adept.ai/) — ML research and product lab building general intelligence by enabling humans and computers to work together creatively.
+- [AI Code Reviewer](https://code-reviewer.vercel.app/) — Automatic code review by AI
+- [AI Data Sidekick](https://www.airops.com/) — AirOps gets your whole team building reports, docs and internal tools with live data. Remarkably fast, incredibly fun.
+- [AI Data Sidekick](https://airops.com/sidekick) — Write SQL, Python and more for free via the web or Firefox/Chrome Extension.
+- [aiforcode.io](https://aiforcode.io/) — Directory of AI coding tools with detailed feature comparisons and performance scores.
+- [AI Query](https://www.aiquery.co/) — AI Query helps you generate complex SQL queries in seconds. Use simple English prompts to generate SQL queries. AI Query uses state of the art GPT-3 AI model to give you the best results.
+- [AI Query](https://aiquery.co/) — With AI Query anyone can create efficient SQL queries, without even knowing a thing about it.
+- [AI SQL BOT](https://aihelperbot.com/) — Free Trial, super easy to use, and guaranteed accuracy for generated SQL queries. Generate SQL queries using AI and with next to no effort.
+- [AI2sql](https://www.ai2sql.io/) — Write SQL in seconds
+- [Aigur Client](https://client.aigur.dev/) — A free and opensource client to compose and invoke fully typed generative AI pipelines.
+- [Airtest](https://www.airtest.dev/) — Generate unit tests and refactor code using AI for C#, C++, Dart, Go, Java, JavaScript, Kotlin, PHP, Python, R Lang, Ruby, Rust, Swift, and TypeScript code.
+- [Ask Command](https://askcommand.com/) — A tiny app to remind you about those commands you always forget. Powered by AI.
+- [AskAI](https://no-code-ai-model-builder.com/ask-ai) — Build your own AI Q&A, with any content in minutes, with no-code, then share it anywhere on the web, embed it or access via API. Uses OpenAIs embeddings.
+- [BatchGPT](https://batchgpt.com/) — Use GPT to run tasks in your dataset
+- [Berri AI](https://berri.ai/) — Berri let's you bring in your data and spin up an app in minutes (you get both an api endpoint to query and a shareable web app) as well as rapidly prototype (we provide templates and offer a 1-click deploy to test this insanely fast). We provide an easy low-code/no-code interface + best-in-class customer support (<1hr response time).
+- [Bito AI](https://bito.co/) — Generate amazing code 10x faster with ChatGPT
+- [botx.cloud](https://www.botx.cloud/platform/no-code-ai-platform/) — Easily upload or connect your data, select from various of our pre-made models or train your own.
+- [Brancher.ai](https://www.brancher.ai/) — Connect AI models to build AI apps in minutes, with no-code
+- [Buildai](https://www.buildai.space/) — Build AI interfaces in minutes. Enter the description of an AI web-app that outputs text based on user text input, and we will BUILD IT FOR YOU!
+- [Buildt](https://www.buildt.ai/) — Buildt is an AI tool to help developers quickly search and understand large codebases
+- [Channel](https://www.usechannel.com/) — Connect your database, ask a question, get an answer.
+- [Cheat Layer](https://cheatlayer.com/) — No-Code Business Automation. Cheat layer solves impossible business automation problems using a combination of no-code tools and machine learning to function as your personal software engineer.
+- [Clippy AI](https://marketplace.visualstudio.com/items) — Extension for Visual Studio Code - OpenAI Codex client
+- [Cmd J – ChatGPT for Chrome](https://install.cmdj.app/) — Use ChatGPT on any tab without the hassle of copy-pasting. It's like Notion AI, but for any product.
+- [Coadfiller AI](https://coadfiller.biz/) — AI code fixer | Coadfiller
+- [CodeAssist](https://plugins.jetbrains.com/plugin/20085-codeassist) — Generate or change the code, given a description of the changes that you want to make.
+- [Codeball](https://codeball.ai/) — Codeball finds bugs in your Pull Requests, lets you ship faster and with higher confidence.
+- [Codecleaningbot](https://www.codecleaningbot.com/) — Code Cleaning AI Bot fixes common code quality and security issues. Like: deleting unused and unreachable code, fix SQL injection, etc
+- [Codeium](https://www.codeium.com/) — Codeium is the modern coding superpower, a free AI-powered code completion tool. It supports over 20+ languages and integrates with your favorite IDEs, with lightning fast speeds and state-of-the-art suggestion quality.
+- [CodeSnippets.ai](https://codesnippets.ai/) — Turn your questions into code! Easily store and fetch your snippets. Collaborate with your team. AI Powered WebIDE & VSCode extension Create documentation, Refactor, Debug and Generate code with the click of a button. We use a fine-tuned AI model trained on GPT3, which provide faster and more accurate responses to your questions, compared to Codex apps. Save your code snippets into your library for your whole team to use. Search snippets by language, name or folder & create your own folder structure to suit your needs.
+- [CodeSquire](https://codesquire.ai/) — Write code quickly and efficiently with AI code suggestions
+- [CodeWP](https://codewp.ai/) — CodeWP is a WordPress code generator that uses AI and specialized models for WordPress, Woo and others to help you build better & quicker.
+- [Cogniflow](https://www.cogniflow.ai/) — The easiest way to build AI from text, image, or audio. In minutes. No code required.
+- [Copilot](https://github.com/features/copilot) — Your AI pair programmer. GitHub Copilot uses the OpenAI Codex to suggest code and entire functions in real-time, right from your editor.
+- [CSM](https://csm.ai/) — APIs, interfaces, and open source software to translate multi-modal inputs and experiences into a digital simulator for AI training and content creation.
+- [Data Explorer](https://ossinsight.io/explore/) — Simply ask your question in natural language and Data Explore will generate SQL, query the data, and present the results visually.
+- [Datamaker](https://www.datamaker.dev/) — If you are a Webflow Designer or Webflow Developer then you need to see these tools. Use AI to create code and copy to solve your Webflow problems.
+- [Debuild](https://debuild.app/) — Build web apps lightning fast.
+- [Double](https://www.usedouble.com/) — Double is an internet-capable GPT bot that can automate repetitive tasks, like scraping websites, cleaning data, and searching Google in bulk.
+- [Duino Code Generator](https://www.duinocodegenerator.com/) — Automatically generate code for any Arduino compatible board with a single click. Let AI do the hard work so you can spend more time tinkering!
+- [Dust](https://dust.tt/) — Design and Deploy Large Language Model Apps. Prompt engineering, re-imagined.
+- [Dystr](https://dystr.com/) — Dystr is an AI powered engineering environment designed to help technical teams automate tasks, run analysis with visualizations, & perform complex calculations
+- [Eden AI](https://edenai.co/) — All AI (AIaaS) in a single simple and clear API. Get a unique API connected to the best AI engines.
+- [Evoke](https://evoke-app.com/) — Run open source AI models on the cloud with our APIs.
+- [ExplainDev](https://explain.dev/) — ExplainDev helps you to be more confident and independent with others' code. Get code explanations and direct answers to your questions via Chrome and VS Code extensions powered by AI.
+- [Fig AI](https://fig.io/user-manual/ai/) — A seamless add-on to your existing terminal, Fig integrates with the most popular terminals, shells & IDEs.
+- [Figstack](https://www.figstack.com/) — Reading and writing code is hard! Figstack helps you interpret the details so you can focus on building what matters
+- [Ghostwriter](https://replit.com/site/ghostwriter) — An AI pair programmer that helps you write better code, faster.
+- [git18n](https://git18n.com/) — Supercharge App Development with AI-Powered Copywriting and Translation
+- [Godly](https://godly.ai/) — Godly makes it easy to add your own data to GPT3 for personalized completions.
+- [Gooey.AI](https://gooey.ai/) — With Gooey.AI, every company is an AI company. We make Generative AI radically simple. From idea to product in minutes with no code. Find, tweak and fork AI workflows to your own website or app. All from one billing account to access them all.
+- [GPT95 - A ChatGPT extension, with a retro look](https://gpt95.com/) — This Visual Studio Code extension allows you to use ChatGPT combined with our Fine-Tuned GPT3 Code Model to generate code or natural language responses to your questions.
+- [Intellimize](https://www.intellimize.com/) — Intellimize is a cookieless, no code, AI-powered programmatic CRO platform that enables companies to get more revenue from their website by converting more of their traffic into results they care about such as leads, subscriptions, and purchases.
+- [Jetbrains IDE Plugin](https://tldrdev.ai/) — TLDR is an IDE plugin that leverages AI to explain code in plain english.
+- [Kodezi](https://kodezi.com/) — Kodezi is the AI developer tool assistant that auto-corrects your code! Improve your code instantly using AI, get all your bugs removed instantly using Kodezi.
+- [Lightning AI](https://lightning.ai/) — Build models and full-stack AI apps, lightning fast.
+- [Lobe](https://www.lobe.ai/) — Train machine learning models with a free, easy-to-use tool.
+- [Mason](https://mason.app/) — AI-powered data analytics for teams building software.
+- [Maya AI](https://meetmaya.world/) — Meet Maya, an AI human that helps to find answers within data faster, better, and more accurately.
+- [Mixpeek](https://mixpeek.com/) — Help your users understand their files. Adds full-text file search to your software in a single line of code. Free forever.
+- [Mutable](https://mutable.ai/) — Build fast with production quality using AI.
+- [My AskAI](https://www.myaskai.com/) — Your own custom AI Q&A, powered by ChatGPT, with only your content, in under 3 mins. Share it anywhere via URL, embed or API.
+- [No Code AI Model Builder](https://no-code-ai-model-builder.com/) — Create fully customised OpenAI models with your own data in under a minute.
+- [No Code AI Model Builder](https://www.no-code-ai-model-builder.com/) — Take a generic OpenAI (GPT-3) model and personalise it with your own data.
+- [NocodeBooth](https://nocodebooth.com/) — NocodeBooth is a Nocode web app template which allows you allows you to launch your own AI Image Generation application with payments and fully responsive design.
+- [Pickaxe](https://beta.pickaxeproject.com/) — Pickaxe is a no-code platform for creating, deploying, and managing AI tools with simple ease. Prompts written in Pickaxe can be shared as web apps, embedded into websites, and integrated in spreadsheets with no-code.
+- [Prisms AI](https://prisms.ai/) — The no-code platform for building AI‑powered apps. Make your own AI magic.
+- [Programming Helper](https://www.programming-helper.com/) — Generate code just by typing a text description. AI will create the code for you.
+- [Promptitude.io](https://promptitude.io/) — Make your SaaS & mobile apps stand out with the power of GPT: Develop, test, manage, and improve all your prompts in one place. Then integrate with one simple API call - no matter which provider.
+- [Qdrant Vector Database](https://qdrant.tech/) — Qdrant is a vector similarity engine & vector database. It deploys is providing search functionality for the nearest high-dimensional vectors. It works together with Open AI embeddings API. With Qdrant, embeddings or neural network encoders can be turned into full-fledged applications for matching, searching, recommending, and much more! Make the most of your Unstructured Data.
+- [rankode](https://www.rankode.ai/) — Recruiters, everything you need to know about a candidate's programming skills is in their GitHub. Evaluate them automatically with Rankode to avoid expensive hiring mistakes and superboost your retention.
+- [Raw Query](https://rawquery.com/) — Use natural language to interact with your data.
+- [Refraction](https://www.refraction.dev/) — Generate unit tests, refactor code, create documentation and more for C#, C++, Go, Java, JavaScript, TypeScript, PHP, Python, R Lang, Ruby, and Swift.
+- [Riku.ai](https://riku.ai/) — Empowering you to build AI models without code. Use AI through integrations, API, or public share links. Accessible AI for everyone.
+- [Roundtable](https://github.com/askbudi/roundtable) — Production-ready MCP server for unified AI assistant management across Codex, Claude Code, Cursor, and Gemini with zero-configuration setup.
+- [Shumai (by Meta)](https://github.com/facebookresearch/shumai/) — Open-source, fast, network-connected, differentiable tensor library for TypeScript (and JavaScript).
+- [SourceAI](https://sourceai.dev/) — SourceAI is an AI-powered tool that can generate code in any programming language from any human language description. It can also simplify, find errors and fix them and debug your code.
+- [Spellbox](https://spellbox.app/) — Create the code you need from simple prompts. Solve your toughest programming problems with AI in seconds!
+- [SQLgenius](https://sqlgenius.app/) — Turn English into SQL queries using AI
+- [Stenography](https://stenography.dev/) — Finally. Automatic Documentation.
+- [SuperAI](https://rapidapi.com/guyskk/api/superai1) — SuperAI GPT-3 chat API, help you implement a chatGPT-like conversation app.
+- [Sutro](https://withsutro.com/) — Build and ship your own app in 5 minutes. Sutro enables entrepreneurs to focus on product ideas, and not on the tech.
+- [Tabnine](https://www.tabnine.com/) — Tabnine will help you write code faster – all in your favorite IDE.
+- [Testkit](https://testkit.app/) — Create and run end-to-end, integration, and visual regression tests without any code, with Testkit automagically taking care of fixing broken tests
+- [Text2SQL.AI](https://www.text2sql.ai/) — Generate SQL queries with AI in seconds!
+- [Vivid](https://www.vivid.lol/) — Make CSS styling a breeze with Vivid's in-browser visual editor that automatically updates your code.
+- [WhatTheDiff](https://whatthediff.ai/) — Your AI-powered code review assistant. Save costly developer time by automating pull request summaries.
+- [WidgetsAI](https://widgetsai.com/) — WidgetsAI is a no-Code white-label platform that offers monetizable and embeddable AI Widgets. With WidgetsAI, you get access to a diverse range of AI widgets, including blog posts and Twitter tweet generators, as well as customizable chatbots.
+- [Xokind](https://www.xokind.com/) — AI platform for product & data teams to leverage Machine Learning and large AI models via a simple API endpoint.
+- [Safurai](https://www.safurai.com/) — The AI Code Assistant that really helps developers.
+- [GitFluence](https://www.gitfluence.com/) — AI-driven solution that helps you quickly find the right command.
+- [MarsAi](https://www.marsx.dev) — Low-code platform for building web and mobile app.
+- [SuperAGI](https://superagi.com/) — Infrastructure for building your next app with Autonomous Agents.
+- [One AI](https://www.oneai.com) — Generative AI API for businesses.
+- [Pixelicious](https://www.pixelicious.xyz) — Pixel Art Converter.
+- [Datature](https://datature.io) — Manage datasets, annotate, train, and deploy.
+- [Mixo.io](https://mixo.io/) — Launch a startup in seconds with AI.
+- [Cron AI](https://cron-ai.vercel.app) — Words to cron expression
+- [fast.ai](https://www.fast.ai/) — Non-profit research group focused on DL & AI, offering useful courses.
+- [ZZZ Code AI](https://zzzcode.ai) — AI-powered free website to get any programming question answered or code generated.
+- [Bifrost](https://www.bifrost.so/) — Use AI to turn your Figma designs into clean React code automatically.
+- [Codeflash](https://www.codeflash.ai/) — Ship Blazing-Fast Python Code — Every Time.
+- [BurnRate](https://getburnrate.io/) — AI coding cost analytics CLI that tracks usage and costs across Claude Code, Cursor, Copilot, Windsurf, Aider, Cline, and Codex with real-time dashboard and 46 optimization rules.
+- [claude-dash](https://github.com/krabat-l/claude-dash) — Real-time statusline for Claude Code showing context, cost, quota, cache, tools, and git status. Zero dependencies.
+- [aicost](https://github.com/dwylq/aicost) — Universal AI coding cost analyzer CLI — scan Claude Code and Cursor for token usage and costs in one pass. Cache-aware pricing, HTML dashboard, no API key. MIT licensed.
+- [Unslop](https://github.com/MohamedAbdallah-14/unslop) — CLI and MCP server that removes AI writing patterns from text — tricolons, em-dash overuse, sycophancy openers, and overused vocabulary. Works with Claude Code, Codex, Gemini CLI, and Cursor. Five intensity levels and a lint-only audit mode.
+- [Nex.ai](https://nex.ai) — Context engineering platform that gives AI agents real-time organizational context from CRM, email, Slack, and data warehouses. REST API with SSE streaming.
+- [LocalePack](https://localepack.app/) — Translate browser extension strings (messages.json → \_locales ZIP), Next.js locale files, i18next namespaces, and vue-i18n JSON/YAML into 52 languages. Placeholders and nested structure preserved. Pay once.
+- [CCHub](https://github.com/Moresl/cchub) — Open-source desktop app (Tauri + Rust) for managing the Claude Code ecosystem — MCP marketplace, config profiles, workflow templates, security audit. Cross-platform, MIT licensed.
+- [WhereMyTokens](https://github.com/jeongwookie/WhereMyTokens) — Windows system tray app for monitoring Claude Code token usage in real time. Reads local JSONL session files to display per-session token counts, costs, context window usage, and tool call breakdowns. Fetches rate-limit data from the Anthropic API.
+- [KubeStellar Console](https://github.com/kubestellar/console) — Multi-cluster Kubernetes dashboard with AI-powered operations via MCP. Includes kc-agent for bridging AI coding agents (Claude, Copilot, Codex) to the Kubernetes API for natural-language cluster management, CNCF project integrations, and real-time observability across edge and cloud clusters.
+- [MartinLoop](https://martinloop.com/) — Control plane for autonomous AI coding agents with budget caps, policy checks, verifier gates, rollback evidence, and inspectable run records.
+- [DidItReset](https://diditreset.com) — Free web tracker of verified global Codex usage-limit resets and banked resets, with a 24/48-hour forecast and a personal weekly-reset countdown. No sign-up.
+- [Sandscale](https://sandscale.dev/) — Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
+- [HiAPI](https://hiapi.ai) — Pay-as-you-go API for image, video, audio and text models (GPT Image, Seedance, Kling, Veo, DeepSeek, Claude, Grok, Qwen) behind one key: OpenAI-compatible Responses and Chat Completions for text, async task APIs for media, published per-model pricing, and automatic refunds on failed tasks.
+
+<a id="category-4"></a>
+## 👔 Business
+
+- [AI Review Reply Assistant](https://www.mara-solutions.com/) — AI review response generator: Reply easier and faster than ever to every customer review with individual answers written by your personal AI assistant. No templates needed.
+- [AIssistify](https://aissistify.com/) — AI-powered Marketing, Sales and RevOps Assistant that saves up to 90% of the time for everyday tasks. Integrates with HubSpot CRM to superpower marketing and sales automation with AI.
+- [Atomic](https://atomiclife.app/) — Atomic: the open source AI calendar assistant for teams. Streamline scheduling, automate tasks, & self-host. Features: - Semantic search - Automated tagging - Time-blocking - AI-based scheduling. Get organized, save time, & focus on what matters with Atomic
+- [Avanty](https://avanty.app/) — AI-powered data query + Business Intelligence tool that allows everybody to get insights from data quicker and at less cost.
+- [Bardeen AI](https://bardeen.ai/) — Breakthrough AI to automate manual workflows, save you time, and empower your creativity.
+- [BlockSurvey](https://blocksurvey.io/ai-surveys/) — Create surveys using AI in seconds.
+- [Briefly](https://www.trybriefly.com/) — Marketing briefs that get to the best creative work. Improve your marketing effectiveness and reduce the cost of badly written briefs.
+- [Character AI](https://beta.character.ai/) — Where intelligent agents live!
+- [Coach Marlee](https://www.fingerprintforsuccess.com/for-individuals/) — All-in-one people analytics and coaching suite that provides real-time developmental coaching using AI
+- [Cody](https://meetcody.ai/) — The magic of ChatGPT meets the expertise of a custom-made AI assistant trained on your specific business
+- [Cody](https://meedcody.ai/) — The magic of ChatGPT but trained on your business.
+- [Cohere](https://cohere.io/) — AI-powered support assistance that finds answers from previous tickets.
+- [Contenda](https://contenda.co/) — A unified content repository that repurposes technical content better and faster than an agency.
+- [Continual](https://continual.ai/) — Continual is the easiest way to build predictive models – from customer churn to inventory forecasts – on the modern data stack.
+- [Cradle](https://cradle.bio/) — Helping biologists design improved proteins in record time using powerful prediction algorithms and AI design suggestions.
+- [CrawlQ.ai](https://crawlq.ai/) — High-emotional, high-empathy, high-ROI, audience-centric creative work with global reach.
+- [Cresta](https://cresta.com/) — AI that uncovers expertise so teams can make every customer conversation count.
+- [CTRify](https://www.ctrify.com/) — First AI-Powered SEO Action Platform Create websites that rank on Google by just giving one keyword to our Artificial Intelligence.
+- [deck.rocks](https://www.deck.rocks/) — deck.rocks: Generate pitch decks using GPT-3
+- [Decktopus AI](https://www.decktopus.com/) — Decktopus is an online content creation tool that offers auto-adjusted layouts and templates, allowing you to create any type of content in minutes by simply filling in the blanks.
+- [Digital First AI](https://www.digitalfirst.ai/) — Create & execute marketing plans in seconds with AI. Find the best growth-hacking tactics for your business.
+- [Dost](https://getdost.com/) — Create safe, bias-free, microaggressions-free, inclusive messages with Dost’s AI-powered Slack and MSTeams app.
+- [Ebi](https://ebi.ai/) — AI chatbots are basic and limited. An AI assistant from EBI.AI can handle 85% of your routine enquiries from day one. Takes literally minutes to set up.
+- [EddyAI](https://eddyai.com/) — Start generating sales on autopilot and provide a seamless customer support experience with the Eddy AI assistant.
+- [EnVsion](https://envsion.io/) — EnVsion uses AI to help customer-facing teams save time finding and sharing key learnings from videos of customer conversations in order to build market-dominating products.
+- [ExactBuyer Search](https://www.exactbuyer.com/) — ExactBuyer Search enables sales, recruiting, and marketing teams to find their perfect customers, ideal hires, partners, or acquisition targets by searching the way they speak.
+- [Excel Formula Bot](https://excelformulabot.com/) — Transform your text instructions into Excel formulas in seconds with the help of AI.
+- [Ferret](https://www.ferret.ai/) — Search engines and social networks are not designed for due diligence. Ferret’s unparalleled AI platform combined with world class information provides you with exclusive relationship intelligence that can help you avoid high-risk individuals and spot promising opportunities.
+- [GoalsGPT](https://www.tability.io/integrations/openai) — Build your strategy and OKRs in Tability and connect it instantly to your favorite AI apps.
+- [Harvey](https://hiverhq.com/harvey-ai-customer-support/) — The AI Sidekick that makes teams more productive
+- [Hubble](https://www.hubble.team/) — Hubble helps to create world class products by gathering high quality contextual feedback. Use Hubble to start collecting in-product UX insights from your own targeted users.
+- [Jackrabbit Ops](https://www.jackrabbitops.com/) — Our A.I. will automatically generate full process documentation for you in 24 hours
+- [Jinnee](https://jinnee.co/) — Jinnee AI-bot for the 1st line support
+- [Kaizan](https://kaizan.ai/) — Kaizan is a Client Intelligence Platform for Client Success teams to retain and grow revenue
+- [Kore.ai](https://kore.ai/) — Conversational AI-first virtual assistants and process assistants.
+- [Looti AI](https://app.looti.io/) — Our AI generates ideal customer profiles from your CRM and create lookalike leads for your sales and marketing teams.
+- [MarketingBlocks AI](https://marketingblocks.ai/hey/) — Human-like all-in-one AI marketing assistant that creates landing pages, promo videos, ads, marketing copy, graphics, emails, voiceovers, blog posts, art & more
+- [Maya](https://maya.ai/) — Everyone wins with AI-driven personalization: customers, banks, and merchants.
+- [Mem.ai](https://mem.ai/) — Let AI organize your team’s work—from meeting notes, projects, to knowledge bases. All instantly searchable and readily discoverable.
+- [Metastory AI](https://metastory.ai/) — Metastory is the fastest tool for requirement gathering. Product Owner will love it.
+- [Mintlify](https://mintlify.com/) — Beautiful out of the box, easy to maintain, and optimized for user engagement.
+- [Monitaur](https://monitaur.ai/) — Audit, track, and record real-time outcomes of your AI and algorithms for optimal performance and compliance. Our platform is designed to integrate with every team that touches your AI.
+- [Moveworks](https://www.moveworks.com/) — Moveworks is the first employee experience platform that uses AI to solve issues and prevent problems at work.
+- [Mutiny](https://www.mutinyhq.com/) — No-code AI platform that helps marketers convert their top of funnel demand into revenue, without engineers.
+- [My Pitch Deck](https://mypitchdeck.com/) — Get a custom pitch deck template for your startup. Tailored to you. Powered by AI. Save time, get inspired, and kickstart your funding journey now!
+- [Namelix](https://namelix.com/) — Generate a short, brandable business name using artificial intelligence.
+- [Noty.ai](https://noty.ai/) — Meeting transcription software for Google Meet and Zoom meetings
+- [Olvy Feedback Widgets](https://olvy.co/feedback-widget) — A Feedback Widget that goes beyond the classic text input Olvy leverages AI and GPT-3 to give you actionable insights
+- [Omneky](https://www.omneky.com/) — Omnichannel Creative Orchestration
+- [On-Page.ai](https://on-page.ai/) — Rank better on Google with On-page's content optimizer.
+- [Only .coms](https://onlycoms.com/) — Only .coms uses ChatGPT to find original and available .com domain names for your next project
+- [Outplayhq](https://outplayhq.com/) — Multichannel sales engagement platform that helps sales teams close more deals and significantly increase revenue.
+- [PersonaCardAI](https://www.personacardai.com/) — Stop spending hours in workshops to try to find your personas. Our AI reveals your top 3 personas profiles within your CRM with 20+ attributes.
+- [Pictorial](https://pictorial.ai/) — The first application of Generative AI that's actually useful for your business.
+- [Piggy Magic](https://piggy.to/magic) — Create an engaging and shareable webpage in seconds. By entering a prompt, the tool generates 7-10 slides in a mobile-friendly format, saving time and ensuring visually appealing content. Ideal for businesses and individuals, Piggy Magic offers a user-friendly, time-saving solution for creating impactful content.
+- [Poly ai](https://poly.ai/) — Superhuman Voice Assistants. Answer every call immediately, 24/7. No agents needed.
+- [ProposalGenie](https://www.proposalgenie.ai/) — Create customized proposals on Upwork using AI.
+- [Puzzle](https://www.puzzlelabs.ai/) — Bring clarity to your product, service, and community with a superpowered glossary.
+- [Quickchat](https://www.quickchat.ai/) — Quickchat automates processes such as sales, customer support, onboarding or online booking.
+- [Raizer](https://raizer.app/) — Fundraising platform for startup founders. With Raizer you can find perfect investors and reach them out with the power of AI.
+- [Reachout](https://reachout.ai/) — Reachout.ai is an AI-powered video prospecting platform built for busy entrepreneurs and sales teams who love getting high email response rates and starting conversations with prospects—but hate wasting time recording 1:1 videos.
+- [ResolveAI](https://resolveai.co/) — Our AI chatbots are designed to understand customer issues and provide tailored, accurate responses in real-time.
+- [ReviewReply](https://www.reviewreply.ai/) — Reviews can make or break a business, big or small. But responding to all reviews, thoughtfully and quickly, takes way too long. Through the use of artificial intelligence, we've built a system that can reply to your customers' reviews in a timely, specific fashion, while also keeping you in tune with their key feedback.
+- [Revive Beta](https://letsrevive.app/) — Analyse Startup Ideas in seconds with AI
+- [SaleWhale](https://salewhale.chat/) — Seashore.AI offers fully automated, human-like sales and customer support chatbots with intuitive analytics. Streamline your sales and support processes and gain valuable insights into customer behaviour and pain points resulting in a 10x ROI, making us the obvious choice for businesses of all sizes.
+- [SheetAI App](https://www.sheetai.app/) — Unlock the Power of AI in your Spreadsheets
+- [SocialBu](https://socialbu.com/) — Publish, Respond, Analyze, and Automate - all from within SocialBu.
+- [Somi AI](https://www.asksomi.app/) — Answer all of your workplace questions. Summarize an entire Slack channel or answer a specific question!
+- [Soon Pulse](https://www.soon.works/features/pulse) — Soon Pulse helps you collect and analyze employee feedback with artificial intelligence
+- [Startup Pitch Generator](https://tally.so/r/npeJgq) — Made with Tally, the simplest way to create forms.
+- [SwaggyStocks](https://swaggystocks.com/dashboard/home/) — AI-based sentiment analysis tool for stock market data. Discover social trends relating to stocks & companies.
+- [Symanto Text Insights](https://www.symanto.com/get-in-touch/) — Market Leading NLP API. Leverage text data for better business insights with real-time analysis and simple system integration.
+- [Tekst](https://www.tekst.ai/) — Boosting Customer Support with AI
+- [theGist AI](https://www.thegist.ai/) — Summarize Slack thread and channels. Get the gist of it
+- [Tiledesk](https://tiledesk.com/) — Combine Free Live Chat with Open-Source Chatbots to boost ROI. Integrate Chatbots with WhatsApp or other channels to have one inbox for all communications.
+- [Typewise](https://www.typewise.app/) — Boosting customer service and sales productivity.
+- [User Evaluation](https://userevaluation.com/) — Introducing User Evaluation, the ultimate customer research tool. It's an AI-powered software, designed to revolutionize the way you evaluate and interact with your users! Analyze research, chat with AI to learn from data, and present findings with ease.
+- [Userevaluation](https://www.userevaluation.com/) — Whether you're focused on UI, UX Research, Design, or CX – User Evaluation's AI can answer all your questions. Get started for free!
+- [Userpersona](https://userpersona.dev/) — Create detailed user personas quickly and easily with UserPersona.dev! Our platform uses a short description of your product or service to generate ideal customer profiles that will help you target the right audiences, drive conversions, and get better results from your marketing efforts.
+- [Usetwain](https://www.usetwain.com/) — World-class selling skills at your fingertips. Use Twain for free to see what your sales pitch is missing.
+- [Validly](https://www.validly.app/) — Product teams use Validly to gain deep insights from continuous user interviews 10x faster. The tool automates recruitment and scheduling, generates discussion guides, facilitates video interviews, and uses AI to extract insights from call transcripts. With Validly, product teams can quickly uncover user needs, and build products that delight their customers.
+- [Variafy](https://www.variafy.com/) — Ask ChatGPT or Claude which Meta, Google and Amazon ads bring paying customers, using payments from your CRM.
+- [Xembly](https://www.xembly.com/) — An automated chief of staff to handle the tasks that slow you down. Work through the mundane. Focus on the meaning.
+- [Twig](https://www.twig.so/) — Twig is an AI assistant that resolves customer issues instantly, supporting both users and support agents 24/7.
+- [Overloop CLI](https://github.com/sortlist/overloop-cli) — AI-powered outbound engine. Source 450M+ contacts, launch email + LinkedIn campaigns, manage conversations. JSON output, agent-native. `npm i -g overloop-cli`
+- [Signals CLI](https://github.com/sortlist/signals-cli) — Intent signal monitoring. Track LinkedIn engagers, keyword posters, job changers, funding events. JSON output for agent pipelines. `npm i -g signals-sortlist-cli`
+- [Sistava](https://sistava.com) — AI agent orchestration platform for deploying and operating multiple AI agents that run sales, marketing, finance, and customer support. Reach agents through Slack, WhatsApp, email, voice, Telegram, API, MCP, A2A, and webhooks, with full computer use on your own OS.
+- [Sprites](https://www.sprites.ai) — AI marketing agent that runs your ads and SEO across Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads, with every change approved by you. Also works inside Claude, ChatGPT and Cursor through a hosted MCP server.
+- [OnCrew](https://oncrew.ai/) — 24/7 AI phone receptionist and emergency dispatch assistant for home-service contractors (HVAC, plumbing, electrical, roofing, and 10 adjacent trades). Answers in your company's name, runs safety-first intake, live-transfers urgent calls, texts/emails summaries with recordings, and connects with Google/Outlook Calendar, Housecall Pro, Workiz, FieldEdge, and Service Fusion (14-day free trial, plans $49–$349/mo).
+
+<a id="category-5"></a>
+## 🎥 Video
+
+- [AI Screenwriter](https://aiscreenwriter.com/) — AIScreenwriter is a state-of-the-art tool designed to streamline the screenwriting process, allowing writers to create compelling stories with ease. Our tool uses cutting-edge AI technology to analyze your writing and suggest improvements to make your script more engaging and entertaining.
+- [Augie](https://www.augxlabs.com/) — Augie transforms words into videos. Upload text, narration, or clips, and Augie will analyze the content and create a video instantly to match your words!
+- [Ava](https://www.ava.me/) — Ava offers free live captions or transcriptions for videoconferencing (including Zoom and Meet) and in-person meetings. In one click, Ava accurately captions any meeting, lecture, doctor visit or important conversation using AI & professional captioners providing 24/7 communication access for Deaf & hard-of-hearing people.
+- [Azure Video Indexer](https://vi.microsoft.com/) — Azure Video Indexer is Microsoft’s Applied AI service for media AI. The service enables its users to unlock insights from their videos using artificial intelligence technologies. The unlocked insights can be used to make videos libraries more searchable, improve consumer engagement, increase the monetizable value for videos, and make video and audio content more accessible. The service provide APIs, portal experience and widgets that can seamlessly integrate with existing video infrastructure.
+- [bigmp4](https://bigmp4.com/) — Using 2022 cutting edged AI model to lossless enlarge video, enhance video, AI interpolation make video vivid while supporting b&w video colorization and smooth slow motion
+- [Chapterme](https://chapterme.co/) — The easiest and fastest way to generate chapters for your videos ????
+- [ClipMaker](https://www.clipmaker.ai/) — We use AI to generate short clips from your YouTube video and then schedule them on your TikTok and Instagram channels.
+- [ClipReap (Free AI Clipper)](https://freeaiclipper.com/) — Free AI video clipping tool that turns long YouTube videos, Twitch VODs, and podcasts into 9:16 vertical Shorts, TikToks, and Reels with captions and full-frame layouts (no sign-up required).
+- [Clips AI](https://www.clipsai.com/) — Clips AI helps you grow your platform by repurposing your content at scale
+- [CognitiveMill](https://cognitivemill.com/) — Cognitive Mill is the first Cognitive Computing Cloud for the Media and Entertainment industry. The power of augmented intelligence to understand any video content.
+- [Colossyan](https://www.colossyan.com/) — AI video creator with real actors. Create videos in less than 5 minutes. Start for free here.
+- [Creative Reality Studio](https://studio.d-id.com/) — Generate videos using just an image and text. Choose from several different avatars and voices.
+- [Creatus.AI](https://creatus.ai/) — Creatus.AI is an AI-driven text-to-video app that leverages natural language processing, lip sync, and machine learning to efficiently produce versatile, high-quality content.
+- [Cutora AI](https://usecutora.com/) — AI video editor for talking-head videos: it makes a first cut by removing long pauses, false starts and repeated takes, adds captions, and you review the edit on a timeline.
+- [Designs.AI](https://designs.ai/) — Create logos, videos, banners, mockups with A.I. in 2 minutes.
+- [EasySub - Auto Subtitle Generator](https://easyssub.com/) — Simply upload videos and automatically get the most accurate transcription subtitles and support 150+ free language translations. Easy Video Editing Online.Free video clips, add watermark, modify background color, resolution, video export and download.
+- [Eightify](https://www.eightify.app/) — Generate summaries of YouTube videos quickly and easily with Eightify AI ChatGPT. Our Chrome extension lets you access a summary of YouTube videos and quickly find main points. Try it now and get the most out of your YouTube videos.
+- [Elai](https://elai.io/) — Create personalized AI videos with diverse digital avatars from text. Use Elai to make videos in a matter of minutes without a camera, studio, and greenscreen.
+- [FilmForge](https://filmforge.uwu.ai/) — Instantly generate engaging videos. Captions, voiceover, and graphics included.
+- [Flawlessai](https://www.flawlessai.com/) — Flawless is pioneering the generative AI revolution in filmmaking. Empowering the world’s greatest storytellers with magical new tools and emerging technologies.
+- [Fliki](https://fliki.ai/) — Create videos from scripts or blog posts using realistic voices in 2 minutes!
+- [Flowjin](https://www.flowjin.com/) — Flowjin turns long audio files into short video clips to share on Youtube and TikTok
+- [Gling](https://www.gling.ai/) — Gling saves YouTubers time in editing by automatically identifying and cutting out silences and bad takes.
+- [Hify](https://hify.io/) — Create Bulk videos in Google sheet
+- [Hour One](https://hourone.ai/) — Welcome to Hour One, the world's fastest-growing AI video maker. We turn text into video to make learning & development more fun & effective. Try now!
+- [Instable Story](https://instable-story.theodorhillmann.de/) — Create cringe movies with AI generated storyboards
+- [Lumen5](https://lumen5.com/) — Lumen5 is a video creation platform designed for brands and businesses to produce social video content for driving audience engagements online. The platform is powered by artificial intelligence and enables anyone without training or experience to easily create engaging video content within minutes.
+- [Magic Thumbnails](https://magicthumbnails.com/) — Generate YouTube Thumbnails with AI! Pick your preferred style, or train your own model to match your style
+- [Make a Video](https://makeavideo.studio/) — A state-of-the-art AI system generates high-quality videos from text prompts
+- [Maverick](https://www.trymaverick.com/) — Boost revenue and LTV for Ecommerce by sending customers personalized videos at scale. Maverick helps ecommerce businesses, online retailers and other brands leverage the power of AI generated video. Connect with us!
+- [Move](https://www.move.ai/) — FREE YOUR MOTION. CAPTURE YOUR IMAGINATION. No more suits, no more restrictions. High fidelity motion capture made easy
+- [Movio](https://www.movio.la/) — Synthetic media that can turn your text to video.
+- [Neuralframes](https://www.neuralframes.com/) — Create your own video clips from text prompts with generative AI
+- [Nuro.video](https://nuro.video/en/) — Nuro edits your video content for you. With a single click.
+- [Opus Clip](https://www.opus.pro/clip) — Opus Clip is an AI-powered video repurposing tool that turns long videos into high-quality viral clips for you to share on Tiktok, YouTube Shorts, and Reels to increase social media reach.
+- [Papercup](https://www.papercup.com/) — Next-gen AI Dubbing service that automates video translation. Now you can localize your videos into multiple languages with a human-sounding voiceover at scale.
+- [PEECH](https://www.peech-ai.com/) — Smart Automatic Video Editing Platform
+- [Perfectly Clear Video](https://eyeq.photos/automatic-ai-video-enhancement/) — Instant, automatic photo corrections & video enhancement.
+- [Picsart](https://picsart.com/) — NEWHOMEDATA_PICSART_IS_THE_LARGEST_ALL-IN-ONE
+- [Project Blink](https://labs.adobe.com/projects/blink/) — A place for us to share some of our explorations into the future of creativity, expression, and communication
+- [QuickVid](https://www.quickvid.ai/) — Generate youtube shorts 10x faster
+- [Rephrase](https://www.rephrase.ai/) — Rephrase's technology enables hyper-personalized video creation at scale that drive engagement and business efficiencies.
+- [Shortzoo](https://www.shortzoo.com/) — Shortzoo allows subtitling and adding bottom videos to short videos with a few clicks using AI transcription tools. It is a forever free service!
+- [Shuffll](https://shuffll.com/) — Shuffll is a cutting-edge video production platform that uses AI technology to streamline the video production process. Our platform allows businesses to easily create high-quality, personalized video content in a fraction of the time it would take using traditional methods. If you are asking: "How can I create video content for my businesses?" - You arrived at the right place
+- [Solidpoint](https://www.solidpoint.ai/) — SolidPoint helps you save time by quickly condensing long videos into concise and informative summaries. With the click of a button, you can extract the key ideas and stay focused on the most important points
+- [Steve AI](https://www.steve.ai/) — Steve.AI is an online Video making software that helps anyone to create Videos and animations in seconds.
+- [Story Bard](https://www.storybard.co/) — Video stories generated by AI
+- [Summarize Tech](https://www.summarize.tech/) — AI-powered video summaries. Get a summary of any long YouTube video, like a lecture, live event or a government meeting.
+- [SummarizeIt](https://summarizeit.io/) — Generate Accurate and Concise Video Summaries in Seconds with AI.
+- [Supercreator AI](https://www.supercreator.ai/) — Supercreator is a mobile app that uses artificial intelligence to make it easy and quick to create original short videos fast for TikTok, Reels, Shorts, and more.
+- [Supertranslate](https://www.supertranslate.ai/) — Superblog is a fast blogging platform that is light-weight, and beautiful. You can focus on writing content instead of managing your server, design, and optimizations.
+- [Synthesia](https://www.synthesia.io/) — Create AI videos by simply typing in text. Easy to use, cheap and scalable.
+- [TalkingPhoto by Movio](https://app.movio.la/templates) — Make videos as simply as making PowerPoints. Movio is an online video tool with AI talking avatar that unleash people's creativity by removing the costly barriers of traditional video shooting and editing process. With Movio, you can create an AI spokesperson video in minutes for corporate training, online learning, explainer videos, e-commerce campaign and much more!
+- [Taption](https://www.taption.com/en-US) — Feature-rich platform that gives you high-quality transcriptions and subtitles for videos
+- [Targum Video](https://targum.video/) — Targum Video is an AI-based, super fast video translation service. With Targum Video, you can easily translate your videos into multiple languages in just a few minutes.
+- [Tavus](https://www.tavus.io/) — Record once and discover the power of Tavus as our AI automatically generates personalized videos for audiences large and small.
+- [Topaz Video AI](https://www.topazlabs.com/topaz-video-ai) — Production-grade neural networks for video upscaling, deinterlacing, motion interpolation, and shake stabilization - all optimized for your local workstation.
+- [ToWords](https://www.towords.io/) — ToWords: Youtube to words
+- [Translate video](https://www.translate.video/) — Translate.video helps in videos translation, captioning, subtitle translation, dubbing, AI voice-over, recording, and transcript generation using AI to 75+ languages with just 1-click.
+- [Twelve Labs](https://twelvelabs.io/) — Twelve Labs helps developers make programs that can see, listen, and understand the world as we do by giving them the most powerful video search API
+- [Typestudio](https://www.typestudio.co/tool/video-to-text) — Transform your video into written text automatically. Type Studio helps you to transcribe your video into text with one click. Everything online.
+- [Unscreen.com](https://www.unscreen.com/) — Remove Video Background, 100% Automatically and Free. With Unscreen you can record your footage anywhere, then simply get rid of the background.
+- [Vidboard AI](https://vidboard.ai/) — Create AI presenter-led videos on the fly
+- [Videomakerai](https://www.videomakerai.com/) — Stylize your videos using the power of AI, with different available styles to choose from!
+- [Vidyo](https://vidyo.ai/) — Our AI platform helps you convert long form podcasts and videos automatically into shorter shareable clips for TikTok, Reels and Shorts. No CC Required.
+- [Waymark](https://waymark.com/) — Create compelling sample commercials that you can walk into any and every prospect meeting with spec creative.
+- [Wisecut](https://www.wisecut.video/) — Wisecut is an automatic video editor based on voice recognition
+- [WowTo](https://wowto.ai/) — Build a professional video help center for your company, product, or service with just a few clicks.
+- [xpression camera](https://xpressioncamera.com/) — The only real-time generative AI app for video chatting and live streaming
+- [Yepic AI](https://www.yepic.ai/royalinvite) — Send your employees, friends and family a royal invite for afternoon tea or one of the many events happening globally to Celebrate the Queen's Platinum Jubilee. Simply update the fields below and we'll generate a personalised video from Her Royal
+- [YouWhisper](https://huggingface.co/spaces/sensahin/YouWhisper) — Discover amazing ML apps made by the community
+- [MaxVideoAI](https://maxvideoai.com/models) — Multi-engine AI video model catalog with specs, pricing, examples, and engine comparisons across Sora, Veo, Kling, Seedance, Wan, LTX, and Pika.
+- [PVID](http://pvid.app/) — Free AI video generator aggregating Kling 3.0, Sora 2, Veo 3.1. Supports image-to-video, text-to-video, video-to-video with 100 free credits.
+- [StoryIntoVideo](https://storyintovideo.com) — AI-powered story-to-video platform that transforms written narratives into complete videos. Automatically generates scripts, storyboards, AI characters with visual consistency, voice narration, and subtitles. Supports multiple art styles including anime, cinematic, and illustration.
+- [HeyVid](https://heyvid.ai) — All-in-one AI video and image generator with text-to-image and text-to-video in a single workspace.
+- [OpenMontage Drama Studio](https://github.com/charliewwdev/OpenMontage) — Self-hosted, open-source (AGPL-3.0) studio for AI vertical short dramas: script, characters, scenes, props, storyboard, voice and edit, with versioned reference-image assets reused across shots. Video/image via paid Seedance/Seedream APIs or your own ComfyUI.
+- [Vidsly](https://vidsly.ai/) — Turns a script or idea into a finished AI video (script, AI voiceover, scene images, AI motion clips and a music bed) in 9:16 or 16:9, and also makes AI images, one-photo templates and voiceovers. A free account starts with 150 credits and no card, enough for one image or one photo template but not an AI video; paid plans run $4 to $99 a month.
+- [MakeTrend](https://maketrend.video) — Pay-per-clip viral AI video trend generator (90+ templates like No Scrubs AI, Cow Shaking Head AI, Charlie Brown Christmas AI) from $0.99 per clip, 480p–1080p MP4 with original audio, no subscription or watermark.
+- [Dawnwood](https://dawnwood.ai/) — Hosted studio for AI vertical short drama series: turn a novel, a script or an idea into finished episodes with a cast locked once, storyboarded shot groups, voices and music. Episodes can be dubbed into 16 languages. Free tier with 250 credits.
+- [Recut](https://tryrecut.com) — AI video agent: resize for TikTok/Reels/Shorts, captions, music and long-to-short, from one prompt.
+- [Angry Dance](https://angrydance.com/) — Turn a single portrait, duo photo, or pet photo into watermark-free AI dance, dog dance, and hug videos powered by Kling 2.5 Turbo, Muse Video, and Hailuo 2.3 Fast.
+- [CutVoke](https://github.com/frankShan001/CutVoke) — Open-source (MIT), local-first AI video editor with a built-in MCP server: Claude Code, Codex, Cursor or any MCP client can cut, caption and add effects, then you finish the edit by hand on the same multi-track timeline. Desktop app for Windows, macOS and Linux (preview).
+
+<a id="category-6"></a>
+## 🎨 Design
+
+- [Adobe Sensei](https://www.adobe.com/sensei.html) — Power incredible experiences with AI.
+- [AI Reality](https://aireality.tech/) — Create augmented reality prototypes through text from AI. Learn by doing and discover how to empower your AR projects with this technology.
+- [AI Room Planner](https://airoomplanner.com/) — Get hundreds of interior design ideas for your room - free with no limit.
+- [Aida](https://www.bookmark.com/ai-website-builder) — Future proof your website with the power of AI. AiDA eliminates 90 percent of the pain points associated with web design.
+- [AIVatar](https://aivatarapp.com/) — Generate magic avatar art from your photos.
+- [Archistar](https://www.archistar.ai/for-architects) — Design with precision, iterate with AI
+- [Artistator](https://artistator.com/) — Generate artist names of your favourite music genres.
+- [Artreviewgenerator](http://artreviewgenerator.com/) — A tool to generate and analyze language used to describe fine art.
+- [ArtroomAI](https://artroom.ai/download-app/) — Make beautiful AI generated art without touching a single line of code.
+- [AutoDraw](https://experiments.withgoogle.com/autodraw) — Fast drawing for everyone.
+- [Autoname](https://www.autoname.org/) — Rename Figma frames in one click, that's pretty much it.
+- [B12.io](https://www.b12.io/) — B12’s website builder is the all-in-one platform for professional services. Attract leads, win business, & serve clients online. Build your free site today.
+- [Brandmark](https://brandmark.io/tools/) — Create a unique, professional logo for your business.
+- [Cala](https://ca.la/) — Design, produce, and deliver your own fully-custom fashion products.
+- [Deflamel](https://deflamel.com/) — Simplifying design process with creative artificial intelligence tools
+- [Designify](https://www.designify.com/) — Create automatic designs using your favorite photos.
+- [Designs.ai](https://designs.ai/en) — Create logos, videos, banners, mockups with A.I. in 2 minutes
+- [Doodlocracy](https://doodlocracy.com/) — The generative ai drawing game
+- [Durable AI Site Builder](https://durable.co/) — Generate a website in 30 seconds
+- [Durable AI Site Builder](https://durable.co/ai-website-builder) — Sign up for Durable and start building your website with artificial intelligence in just 30 seconds. Try Durable free for 7 days.
+- [Fontis.ai](https://fontis.ai/) — Create unique AI Arts printed on high-quality canvas/poster. Easy purchasing and Fast delivery. Start creating today!
+- [FontJoy](https://fontjoy.com/) — Generate font combinations with deep learning.
+- [Fronty](https://fronty.com/) — Get the HTML CSS code of your project in no time! AI-Powered tool to create a website in few minutes.
+- [GetResponse](https://www.getresponse.com/features/website-builder) — With GetResponse's simple free website builder, you can design a professional website without any previous experience using free website builder templates.
+- [HeroPack](https://www.heropack.me/) — Become a Hero with AI generated avatars inspired by your favorite video games.
+- [InteriorAI](https://interiorai.com/) — Get interior design ideas using Artificial Intelligence and virtually stage interiors for real estate listings with different interior styles.
+- [Khroma](http://khroma.co/) — The AI color tool for designers
+- [Let’s Enhance](https://letsenhance.io/) — Automatic AI editor to increase image resolution without losing quality.
+- [Lexica](https://lexica.art/) — The Stable Diffusion search engine.
+- [Lunacy](https://icons8.com/lunacy) — Free design software that keeps your flow with AI tools and built-in graphics
+- [Magic AI Avatars](https://magicaiavatars.com/) — Get 200+ custom avatars made by artificial intelligence.
+- [Maket](https://www.maket.ai/) — Quickly generate thousands of architectural plans instantly.
+- [Mint Modeler](https://mint.gg/) — Generate and revise static 3D models from text prompts or reference images and download GLB files, with a developer API, remote MCP server, and free CC0 3D library.
+- [Mirageml](https://www.mirageml.com/) — Generate 3D Design, Fast. Simply use text to describe what you want and Mirage's AI powered platform generates 3D meshes and textures.
+- [My AI Painting](https://myaipainting.com/) — Write what you want, choose a style, and we'll turn it into a painting & deliver it to you.
+- [NeuralStudio](https://neural.cam/studio/) — All in one Photo & Art Studio, powered by the latest AI technologies, that empowers creators to reach their creative goals easily.
+- [Openart](https://openart.ai/) — Search 10M+ of AI art and prompts generated by DALL·E 2, Midjourney, Stable Diffusion
+- [Pictorial](https://www.pictorial.ai/) — Inspiration is hard to come by. Get your message across hustle-free by leveraging an AI able to generate reliable, ready-to-use visual masterpieces.
+- [Remove.bg](https://www.remove.bg/) — Remove Image Background Automatically
+- [Brand AI Model](https://contlo.com/brand-ai-model/) — Contextually Generate Marketing Content.
+- [Sitekick.ai](https://www.sitekick.ai/) — AI landing page generator. Create beautiful landing pages without the need for coding, design, or copywriting skills.
+- [Sketch2code](https://sketch2code.azurewebsites.net/) — Transform any hand-drawn design into a HTML code with AI.
+- [Starryai](https://www.starryai.com/) — Create Art with AI
+- [STUDIO](https://studio.design/) — Design websites with powerful AI tools, then publish with no coding required.
+- [Superflow Rewrite](https://www.usesuperflow.com/rewrite-chatgpt) — Transform your website copy with Superflow Rewrite. Rewrite is an easy-to-use tool that allows you to create compelling headlines and product descriptions with just a few clicks. Say goodbye to the struggle of iterating on copy and hello to effortless, high-quality content.
+- [Tailor Brands](https://www.tailorbrands.com/logo-maker) — The easy way to a unique logo design.
+- [Tattoos AI](https://www.tattoosai.com/) — Create the perfect tattoo design with your personal AI-powered tattoo artist.
+- [TeleportHQ](https://teleporthq.io/ai-website-builder) — AI-Powered website and UI Builder with Vision API
+- [Textomap](https://www.textomap.com/) — Turn text into maps in seconds
+- [Uizard](https://uizard.io/) — Design mobile apps, websites, and UIs in minutes with Uizard, the world's first AI-powered UX/UI design tool! Sign up today.
+- [Visily AI](https://www.visily.ai/) — Quickest way for non-designers to create app wireframes and prototypes. Powered by AI
+- [VisualEyes](https://www.visualeyes.design/) — User Testing insights, with the power of AI
+- [Vizcom](https://www.vizcom.ai/) — See your drawings come to life in seconds, not hours.
+- [Webullar](https://webullar.com/) — Generate a website in 30 seconds using our AI generator
+- [codedesign](https://www.codedesign.ai) — AI Website Builder Build and Deploy in 30 Seconds!
+- [SubPage.app](https://subpage.app/) — Easily create important sub-pages of your business website using AI powered content and image generation.
+- [Dream 3D](https://www.dream3d.com/) — Introducing Dream3D – a state-of-the-art, AI-powered 3D design tool that effortlessly breathes life into your ideas with studio-quality computer graphics.
+- [Flair AI](https://flair.ai/) — Design AI tool to make brand-focused images for advertising and content.
+- [Magify Design](https://www.magify.design/) — Create stunning designs with images in a few minutes.
+- [Dora AI](https://www.dora.run/ai) — Design and publish 3D and animated sites with just plain text.
+- [Diagram](https://diagram.com/) — Be more creative with the collections of generative design tools.
+- [Uizard Autodesigner](https://uizard.io/autodesigner/) — Use simple text to generate multi screen mockups for apps and websites.
+- [StockImg AI](https://stockimg.ai/) — StockImg AI is an AI-powered design service for various visual content like logos, images, posters, book covers, and more.
+- [Calligrapher AI](https://www.calligrapher.ai/) — Calligrapher.ai is an AI-powered online tool that creates authentic-looking computer-generated handwriting.
+- [Kreateable](https://www.kreateable.com/) — Kreateable is a versatile platform that provides a range of design tools and features, including logo creation, social media post and ad design, magic resizing, AI writing, text-to-image conversion, background removal, brand kit creation, multi-brand management, and invoicing.
+- [Predict AI](https://www.neuronsinc.com/predict) — Get creative data on your designs/websites in seconds with Predict.
+- [Octoicons](https://octoicons.com/) — Create Custom SVG Icons with just plain text.
+- [Roomify AI](https://roomify.ai/) — Transform your room with just a snap! Discover new styles and designs for your room. Upload a photo of your room and let our AI do the rest.
+- [TurnCage](https://turncage.com/) — Remarkably Beautiful Websites in minutes not months. Discover a seamless web design experience with our AI-driven platform, perfect for businesses seeking an online presence.
+- [Simplebio](https://simplebio.co/) — Simplebio is _the easiest_ way to create a personal page. Highlight your uniqueness by showing your bio, links, and portfolio in one place. Don't slave over writing content (AI handles that) or design (we got you covered). Stand out. Build your page today!
+- [VisualQR](https://visualqr.co/) — VisualQR.co - Generate Beautiful QR Codes using AI - Use templates or create your own unique QR codes - Every QR code is tested to make sure it's working
+- [iconGeniusAi](https://icongeniusai.com/) — iconGeniusAi is an icon creator powered by generative AI that allows you to build the icon you need for your business, app, prints or logo, based on user input such as style, colors and description.
+- [Innov8IQ](https://innov8iq.com/) — A case study template builder to help designers write their case studies faster and easier
+- [Design My Room](https://designmyroom.ai/) — Design My Room app can redesign your room with just a photo in seconds. Just take a photo of your room, and the iPhone app will give you 5 new designs for your specific room.
+- [VectorArt.ai](https://vectorart.ai/) — Create and edit vector graphics with AI
+- [Indise](https://indise.io/) — Indise is your one-stop solution for creating stunning interior images using AI technology. With Indise, you can explore various interior design options, experiment with different colors, materials, and see your vision come to life in a virtual environment.
+- [Codejet](https://www.codejet.ai/) — Codejet helps builders code 50% faster by converting designs to production ready code. Create a project in Figma, and Codejet will convert it into clean and open TypeScript code (along with RWD and unit testing).
+- [DesignStaff (Beta)](https://www.designstaff.ai/) — DesignStaff is a user-friendly Text-2-Image AI image generator & editor which let you easily create and edit necessary high-quality model images without the help of professional designers and photographers with GenAI technology.
+- [AI anime generator](https://aigirl.gg/) — Design your ideal anime character with our customizable options! You can choose from a range of anime styles and personalize every detail to match your vision, from facial features to poses. Bring your character to life and start creating today!
+- [Pagic](https://pagic.io/) — Pagic is an advanced AI-powered platform that revolutionizes the generation of various types of digital content, including landing pages, resumes, portfolios, flyers, and presentations.
+- [Image Generator AI](https://imagegeneratorai.pro/) — Experience the power of ImageGeneratorAI, a cutting-edge platform that empowers you to effortlessly create breathtaking images for Free.
+- [Brynga](https://brynga.com/) — Unlimited Content Creation. Request graphic design, copywriting, motion design, 2d animation, and a.i design.
+- [HeroML: Write AI Workflows, Text & Art](https://hero.page/) — HeroML is a language for writing AI workflows and tools to generate text & AI-Art. Access over 4000 free prompt libraries for professionals, from software engineering and language translation, to design, content creation, and automation. Deploy HeroML on Hero!
+- [Woodle AI](https://woodle.ai/) — Woodle brings the power of AI to web design, crafting stunning, unique websites in minutes. Our platform understands your context, generating relevant content and visuals, and ensuring a beautiful online presence. Join the future of web creation with Woodle.
+- [ImagineQR - gameofprompts.ai](https://www.gameofprompts.ai/) — ImagineQR is the next-level QR code generator that marries technology with aesthetics. Infused with the power of advanced AI, ImagineQR crafts unique, visually stunning QR codes, elegantly nestled within images of your choice. Best of all, it is free to use.
+- [➤ QRCode AI ⌘](https://qrcode-ai.com/) — QRCode AI empowers you to convert links into artistic QR codes. With our tailored AI, Stable Diffusion & Control Net, choose templates or give a prompt. Create stunning, scannable QR codes that embody the soul of your URL, capturing attention like never before
+- [DesignYay](https://www.designyay.com/) — DesignYay replaces unreliable freelancers and expensive agencies for one flat monthly fee, with unlimited designs and AI art work delivered so fast that it will blow your mind. Easy to sign up and easy to cancel (just like your Netflix subscription!).
+- [Iconai](https://iconai.co/) — Iconai: Unleash creativity with our DALL-E based AI Icon Generator. Generate, store, and share elegant icons for your projects. Explore our Archive for inspiration and engage with our upvoting system. Your design, amplified with AI.
+- [IconWizardAI](https://iconwizardai.com/) — IconWizardAI empowers users to describe the icons they envision and transform their ideas into reality. Whether you're a designer, marketer, or simply someone in need of a stunning icon or logo, Icon Generator AI is the ultimate tool for your creativity.
+- [QRCode1s](https://qrcode1s.com/) — QRCode1s lets you create artistic QR codes in seconds with AI. Upload your own QR Code or type in text, and AI engine generates a beautiful QR code. Easy to use, no software downloads needed. Visit qrcode1s.com now!
+- [RoomDeco AI](https://www.roomdeco.ai/) — An AI room redecorating app where you can control color and materials when revamping interiors.
+- [MakeLanding](https://makelanding.ai/) — Our Artificial Intelligence creates a beautiful landing page from your input. Copy that sells, unique logo & illustrations, beautiful templates... Get your business online today!
+- [Pic2Quote](https://pic2quote.com/) — Pic2Quote is A state-of-the-art digital platform for home improvement, designed to enhance the way you operate and improve your home. Our AI-powered network provides limitless inspiration, guidance, and answers; all from the comfort of your own favorite couch.
+- [Barcode.so](https://barcode.so/) — Regular QRCodes are boring. Barcode.so allows you to create beautiful QRCodes that make your audience eager to scan them. It uses generative AI to create totally scannable QRCodes that look good and grab attention.
+- [AI Room Styles](https://www.airoomstyles.com/) — Generate free renderings from your rooms or garden thanks to artificial intelligence. There are 40 free renderings per months with many styles options (modern, retro, asian, etc.) and colors. There is also a "realistic" option to transform 3d pictures.
+- [Lesseffort](https://www.lesseffort.io/) — Elevate your chatGPT experience with a beautiful UI. Customize appearance, create prompts, share conversations, save messages, and much more. Stay tuned for upcoming features to enhance your chatGPT interactions and take your experience to the next level.
+- [Imagix: Logo Inspirational Tool](https://imagix.app/) — Imagix is an inspiration tool powered by AI. It serves as a catalyst for creativity, providing users with a vast collection of design inspiration, ideas, and concepts.
+- [PosterStudio](https://posterstudio.ai/) — PosterStudio helps Marketing teams of large enterprise, Small and Medium business owners to create social media advertisements with 0 design skills. All you need to do is mention the messaging of advertisement and posterstudio takes care of everything.
+- [Icon Craft AI](https://iconcraftai.com/) — Accelerate Your Icon Creation Process: Harness the Power of Our AI Digital Icon Generator for Your Business Website, Applications, and Brand.
+- [Image3D](https://image3d.io/) — Convert images into 3D assets with GLB, OBJ, STL, and PLY exports.
+- [Spaceora](https://spaceora.app) — AI-powered interior, exterior, virtual staging, and garden design platform plus a free Before & After Photo Maker. Upload a photo of any room or backyard to generate realistic redesigns in seconds.
+- [Kite](https://kite.new/) — A design tool your AI agents and your team share. Claude, ChatGPT, Cursor or Codex connect through a hosted MCP server and draw real, editable layers (frames, text, components, auto layout) in the same file your team edits live. Copy to Figma or export any frame as HTML, React or Tailwind. Free plan available.
+
+<a id="category-7"></a>
+## 📷 Image Editing
+
+- [Igly](https://igly.ai/) — Free AI image editor for e-commerce and content teams with background removal, image generation, upscale, restore, inpaint, and canvas editing
+- [AI Background Generator by PhotoRoom](https://www.photoroom.com/backgrounds/) — Describe the image you want, and it will magically generate an infinite number of unique backgrounds using stable diffusion that match your exact request
+- [AI Designer](https://imgcreator.zmo.ai/editor) — Create art and images with AI for free. ImgCreator.ai can generate images, art, illustrations, anime, logos, designs from text and images. Our proprietary technology will bring your imagination to life.
+- [AI Image Upscaler](https://www.upscale.media/) — Upscale your image to 2x or 4x without losing any textures or details with our AI tool. Use our super-resolution tool and bring new life to your images.
+- [AILab Tools](https://www.ailabtools.com/) — AILabtools artificial intelligence platform, provides powerful online image editing tools to help you easily process photos, providing black and white image colouring, sharpness enhancement, contrast enhancement, image lossless enlargement, portrait animation, photo age change, photo gender change, image style change and many other practical and powerful functions, and provides the corresponding API interface, use AILabtools online image processing, easy and efficient online P-map, you can also use the API to develop your own image processing tools.
+- [Alto AI](https://apps.apple.com/us/app/alto-ai-photo-enhancer/id1634488334) — Alto AI is the photo enhancement application to clear blurry pictures and enhance high resolution by using AI technology Turn your old, blurry photos into amazing, clear HD ones in just a SECOND!
+- [Audo AI](https://audo.ai/) — One click audio cleaning for YouTubers and Podcasters ️
+- [BigJpg](https://bigjpg.com/) — Bigjpg - Image Super-Resolution for Anime-style artworks using the Deep Convolutional Neural Networks without quality loss. Photos are also supported.
+- [Boolpic](https://boolv.tech/toolkit) — Free & Lightspeed AI Image Editing Platform - Boolv.Toolkit | 123
+- [Claid.ai](https://claid.ai/) — AI software to enlarge images with no quality loss, correct colors, increase resolution, retouch product photos and edit UGC automatically.
+- [Clipdrop](https://clipdrop.co/) — Create professional visuals without a photo studio
+- [ClipDrop Replace Background](https://clipdrop.co/replace-background) — Teleport anything, anywhere with AI
+- [Colorize](https://colorize.cc/) — Colorize photo online. Restore black and white photos.
+- [Cutout Pro](https://www.cutout.pro/) — All-in-one visual design platform containing AI photo and video editing tools. Automatic process for background remove, image restoration, graphic design, and content generation. With Cutout.Pro, it is one click away to optimize your content and transform your design ideas into special asset effectively.
+- [D-ID](https://www.d-id.com/) — Say goodbye to expensive traditional video creation! Create videos from plain text in minutes! Easy to use, cheap and scalable.
+- [Ebsynth](https://ebsynth.com/) — You paint one frame and EbSynth propagates it to the rest of the footage.
+- [enhanceAI](https://apps.apple.com/us/app/id1524570112) — enhanceAI will vastly improve less-than-ideal images and add incredible detail with our optional Super Resolution. Automatically remove blur and noise, improve images and add up to 8x detail with enhanceAI. Don't worry about the details.
+- [Erase.bg](https://www.erase.bg/) — Make the background transparent for images of humans, animals, or objects. Download images in high resolution for free for e-commerce and personal use. No credit card needed.
+- [ExtendImage](https://www.extendimage.ai/) — ExtendImageAI is a tool that allows you to extend your images with generative AI.
+- [Gigapixel AI](https://www.topazlabs.com/) — Photo and video enhancement software powered by deep learning gets you the best image quality available for noise reduction, sharpening, upscaling, and more.
+- [Green Screen AI](https://greenscreenai.com/) — Green Screen AI is a fun & easy way to transform your pics into generative AI art.
+- [Hama](https://www.hama.app/) — Amazing photo eraser
+- [Holovolo](https://holovolo.tv/) — holovolo - immersive volumetric VR180 videos and photos, and 3D stable diffusion, for Quest and WebVR
+- [Imgupscaler](https://imgupscaler.com/) — Free image upscaler to upscale image by 400% and upto 16000\*16000. Upscale and enlarge images without losing quality. Support JPG/PNG/JPEG
+- [jpghd](https://jpghd.com/) — Using 2022 cutting-edge AI models for lossless restoration of old photos (supports old, scratched photo restoration, colorization, and Magic Photo)
+- [jpgRM](https://jpgrm.com/) — Using 2022 cutting edged AI model to remove any unwanted bojects from your images, automatically fill the background
+- [Kive](https://www.kive.ai/) — Kive – all your inspiration in one place
+- [Krisp](https://krisp.ai/) — Krisp cancels background noise and reduces echo during your calls. Get started with Krisp today and enjoy effective online meetings.
+- [Lensto](https://apps.apple.com/us/app/lensto-background-changer/id1574844033) — Lensto is a photo editor app that lets you edit images including background remover. We use artificial intelligence to cut out, which work as background remover. And overlay your subject over an awesome background.
+- [Magic Eraser](https://magicstudio.com/magiceraser) — Upload, mark the bit you need removed, download. Free to use. No signup required!
+- [Magic Studio by PhotoRoom](https://apps.apple.com/us/app/photoroom-studio-photo-editor/id1455009060) — Effortlessly create, edit, and organize perfect product shots with just a few taps. It’s why thousands of creators and online sellers choose PhotoRoom to get their listings live 3x faster and make more sales.
+- [Nero Image Upscaler](https://ai.nero.com/image-upscaler) — Simple image upscaler for resizing photos in higher resolution. #AI upscaling #AI denoising #AI optimising. Image magnified 400%.
+- [Nostalgia Photo](https://www.nostalgia.photo/) — Restore treasured memories at maximum resolution in a few clicks and a few cents. Our advanced AI can remove blemishes and imperfections, while preserving the original details of your photos.
+- [Pattern Maker AI](https://patternmakerai.com/) — Generate seamless vector patterns using artificial intelligence
+- [Phosus](https://phosus.com/) — Discover our AI-powered creative tools and API solutions for photos and images. One-click AI tools inpainting, background removal, auto fix and more. Try it now!
+- [PhotoFix](https://photofix.io/) — PhotoFix - Magically Edit Photos with AI - Remove unwanted people, animals or things from photos
+- [Photor AI](https://photor.io/) — Photor AI is a tool that uses advanced image recognition and machine learning technology to analyze and select the best images for professional or personal use
+- [Photor AI](https://photor.io/photo-rater-ai) — Photo Rater AI is a tool designed to help photographers evaluate their photos quickly and accurately. This tool allows users to upload their images and receive an objective analysis of various technical aspects such as composition, color, exposure, and other technical details.
+- [Photorestoration](https://photorestoration.ai/) — photorestoration.ai allows you to repair old damaged photos online for free with deep learning.
+- [Photospells](https://photospells.com/) — Professional Photo Edition with AI.
+- [PixAI](https://apps.apple.com/cn/app/pixai/id6443815029) — AI Image Super-resolution for iOS
+- [Pixian](https://pixian.ai/) — Remove Image Backgrounds, Free HD, No Signup - Pixian.AI
+- [Pixmint](https://pixmint.ai/) — Multi-model AI photo editor (GPT Image 2.6, Nano Banana 2, Seedream 5.5) with face-locked edits, 4:5/4:3 flat-lay fashion studio, and 18-language in-image text translation.
+- [Reface](https://hey.reface.ai/) — Create realistic face swap videos, GIFs and memes with just one selfie
+- [ReImage AI](https://apps.apple.com/app/apple-store/id1641365018) — ReImage AI edits and generates images using state of the art artificial intelligence (AI). Cloud based AI servers provide access to the latest AI models, but from the ease of a phone. Edit your own photos using natural language.
+- [Removal.ai](https://removal.ai/) — Remove background online from image using background remover. Create transparent background | Download high-resolution instantly & free.
+- [Rentoor](https://rentoor.vercel.app/) — Enhance Your Photos face photos and keep the memories alive.
+- [RestorePhotos](https://www.restorephotos.io/) — Restore your old face photos and keep the memories alive.
+- [SceneryAI](https://sceneryai.com/) — Generate or update existing images with our AI image editing tool.
+- [Slazzer 3.0](https://www.slazzer.com/) — Remove background from image automatically in 5 seconds. Don't waste time manually selecting pixels. Just upload photo & get instant cutout.
+- [SparkPix](https://sparkpix.ai/) — Prompt-based AI photo editor that makes AI-generated photos look more real by fixing plastic skin and uncanny faces.
+- [Stillgram](https://stillgram.io/) — Stillgram is an A.I. point & shoot camera app that magically removes background crowds from your urban/travel photos. FREE & PRO versions. GET IT NOW!!
+- [Synthesys](https://synthesys.io/x/) — Start Turning Your Online Inspiration Into Your Own Unique Creations!
+- [Text to Image by Photoleap](https://www.photoleapapp.com/) — Use all-in-one photo editor Photoleap for amazing creations on your iPhone: Change backgrounds, remove objects, create collages, apply filters & effects. Try a 7 day free trial now.
+- [Tokkingheads](https://www.tokkingheads.com/) — Animate your photos in seconds with TokkingHeads. Try it now!
+- [Unfake](https://unfakepng.com/) — Don’t you hate it when you find that perfect, supposedly background-less PNG, download it but when you go to use it, the dreaded checkerboard appears? Our AI tool can turn those annoying fake.png into true, unfake.png.
+- [Unpromptedgame](https://www.unpromptedgame.com/) — Guess the words used to create A.I. images.
+- [Upsampler](https://www.upsampler.app/) — Free browser-local AI image and MP4 video upscaler powered by WebGPU and WebCodecs. Runs 2x 4K super-resolution directly on your GPU with 9 Anime4K CNN models—zero uploads, no signup, and no watermarks.
+- [VanceAI Image Upscaler](https://vanceai.com/image-enlarger/) — VanceAI Image Upscaler helps upscale images to 800% and make 4K images in one click. Feel free to try image upscaler online or download image enlarger software!
+- [Waifu XL](https://waifuxl.com/) — High quality image upsampling for anime-style art using state-of-the-art neural networks, directly in your browser. Supports both images and gifs.
+- [Watermark Remover](https://www.watermarkremover.io/) — Remove watermarks from your images using our AI technology. Use our watermark-remover tool and get your images watermark free.
+- [Zoomscape](https://zoomscape.ai/) — Create stunning Zoom backgrounds with AI
+- [PicWish](https://picwish.com/) — PicWish is an AI-powered image processing tool that frees you up from repetitive tasks for more valuable creative work.
+- [Moire Removal](https://moireremoval.com/) — AI-powered moiré pattern removal tool for screen photos, scanned prints, and projector captures. Preserves text legibility and facial details.
+- [ArtImageHub](https://artimagehub.com/old-photo-restoration) — AI-powered old photo restoration. Fixes scratches, fading, blur, and water damage on old family photos. One-time $4.99, no subscription.
+- [TinyTools](https://tinytools-smoky.vercel.app/) — Free browser-based AI background remover that runs fully on-device via WebAssembly — no upload, no signup. Also includes OG image generator, favicon generator, color palette generator, SEO meta tag generator, AI cost calculator, and AI robots.txt generator. Open source.
+- [TinyMast](https://tinymast.com/image-compress/) — Free image compressor that hits a target KB size per file (20/50/100 KB or any value), up to 100 JPG/PNG/WebP/GIF images per batch with ZIP download; the same site compresses, merges, splits and OCRs PDFs. No signup, and uploaded files are deleted within 24 hours.
+
+<a id="category-8"></a>
+## 🗣️ Text & Speech
+
+- [AI Alfred](https://www.theaialfred.com/) — Summarize what you want in 1 single click, using AI
+- [Article Rewriter](https://aiseo.ai/tools/article-rewriter.html) — This free article Rewriter tool will rewrite a complete article for you using advanced AI engines. In this way, you will get an original and well-written articles in no time.
+- [Article.Audio](https://article.audio/) — Instantly convert your articles into high-quality audio. You can choose from over 140 languages and natural-sounding human voices.
+- [Assemblyai](https://www.assemblyai.com/) — AssemblyAI is the fastest way to build with AI for audio. With a simple API, get access to production-ready AI models to transcribe and understand speech.
+- [Big Speak](https://bigspeak.ai/) — Transform text to voice & speech with our free AI software. Add your text and generate audio voices in multiple languages.
+- [Createaivoiceovers](https://createaivoiceovers.com/) — Create AI Voiceovers is online audio conversion text to speech tool that harnesses synthetic speech technology to create quality AI voice that more accurately mimics the pitch, tone, and pace of a real human voice.
+- [Descript](https://www.descript.com/transcription) — AI and human transcription with industry-leading accuracy, live collaboration, search, and speaker identification. Turn speech to text for free with Descript.
+- [Eleven Labs](https://www.elevenlabs.io/) — ElevenLabs || Prime Voice AI
+- [ElfMessages](https://elfmessages.com/) — Bring your Christmas Elf to life with a personalised audio message recorded at the North Pole.
+- [ELIV](https://chrome.google.com/webstore/detail/eliv-explain-like-im-5/cnpglhcliocjaipbapalbdlbfepmamlc) — AI powered assistant to explain. Highlight text; get a simple explanation.
+- [ELSA SPEECH ANALYZER](https://speechanalyzer.elsaspeak.com/) — Our speech recognition app is designed to evaluate and give feedback on your English pronunciation and fluency. With ELSA you can speak English like a natural.
+- [FakeYou](https://fakeyou.com/) — FakeYou. You can make deep fake text to speech audio and lip synced video.
+- [Free Text-To-Speech](https://www.text-to-speech.online/) — We developed an online text-to-speech synthesis tool, which converts text into natural and smooth human voice, provides 100+ speakers for you to choose, supports multi-language, multi-dialect and Chinese-English mixing, and can configure audio flexibly parameter. It is widely used in news reading, travel navigation, intelligent hardware and notification broadcasting. And can convert the text content into MP3 files to download and save.
+- [Gen Z Translator](https://genztranslator.net/) — M64 is home to independent artists, strategists, and tinkerers. We make micro products, produce music, and help companies ship creative ideas that stand out in a crowded online world.
+- [Inksprout Video](https://inksprout.co/) — Make engaging, bite-size, social videos in seconds from your blog with AI-powered captions.
+- [isLucid](https://islucid.com/) — Platform with inbuilt AI assistant to manage all information that derives from meetings. Accurately transcribe meetings and maintain a detailed history. Create summaries, tasks and integrate with your business app of choice (we integrate with thousands). Manage access to meeting information and keep your teams aligned.
+- [Jenni](https://jenni.ai/) — Jenni is the AI assistant that keeps you in the driver's seat. Jenni works with you as you write, and once you write with Jenni you can never go back.
+- [Lingostar](https://www.lingostar.ai/) — Lingostar is the AI who language learners can speak to in English, Spanish, or French. Reach fluency with REAL spoken conversations for free. No more tutors - chat with the Lingostar A.I. to improve your pronunciation, vocabulary, and comprehension. Lingostar can speak about any topic you want, is always available, and will build you a personalized study plan so you can learn from your mistakes.
+- [Listnr 2.0](https://www.listnr.tech/) — AI Voice Generator with over 900+ voiceovers in 142+ languages, create realistic AI Voice overs. Export in MP3 or WAV format. Get started for Free!
+- [Lovo](https://www.lovo.ai/) — Transform your content with high-quality, AI generated voiceovers. Our AI text-to-speech solution offers natural, professional voices in 100 languages. Boost your brand with engaging audio today!
+- [MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper) — Quickly and easily transcribe audio files into text with OpenAI's state-of-the-art transcription technology Whisper. Whether you're recording a meeting, lecture, or other important audio, MacWhisper quickly and accurately transcribes your audio files into text.
+- [Mount2 Speak](https://mount2speak.com/) — Level up your speaking skills with an AI speaking mentor.
+- [Murf.ai](https://murf.ai/) — AI Voice Generator in 20 languages. 120+ realistic text to speech voices to create the perfect AI voiceover. Go instantly from text to voice with ease.
+- [NaturalReader](https://www.naturalreaders.com/) — NaturalReader: Free Text to Speech for Online, Mobile App, Commercial license and Education with AI voices.
+- [Paraphraser](https://paraphrasetool.com/) — Paraphrase Tool with 15 FREE Modes for 100+ Languages - Rephrases Sentences, Rewords Paragraphs, Rewrites Essays, Checks Grammar and Eliminates Plagiarism
+- [Pictory](https://pictory.ai/) — Pictory's powerful AI enables you to create and edit professional quality videos using text, no technical skills required or software to download.
+- [Play.ht](https://play.ht/) — AI Voice Generator with 600+ AI voices. Generate realistic Text to Speech voice over online with AI. Convert text to audio and download as MP3 & WAV files.
+- [Poised 2.0](https://www.poised.com/) — Personalized feedback in your online meetings. An essential tool for digital first workplaces.
+- [Quickie](https://quickie.ai/) — A.I. multitool that helps users get more done faster together with a.i. shortcuts and collaborative prompting.
+- [Quillbot Paraphraser](https://quillbot.com/) — QuillBot's AI-powered paraphrasing tool helps students and professionals rewrite, edit, and change the tone of their text to improve clarity and comprehension.
+- [Resemble.ai](https://www.resemble.ai/) — AI voice generator with voice cloning for text to speech.
+- [Rythmex](https://rythmex.com/) — Convert Audio to Text with Rythmex Converter Online
+- [Scribe](https://vienna.earth/meta/scribe) — Vienna Scribe is a next generation transcription app. It delivers accurate transcripts to your phone in seconds.
+- [Scribebuddy](https://secure.scribebuddy.com/) — Convert Any Audio, Video, Live Speech into Text, Subtitles, Articles, Blog Posts & More
+- [ScribeBuddy](https://scribebuddy.com/) — Automatically Transcribe Any Audio, Video, Zoom Call, Google Meet, Podcast, Live Speech & More in Minutes using A.I.
+- [Speech Studio](https://speech.microsoft.com/portal) — Speech Studio — Microsoft Azure
+- [Speech-to-Speech](https://www.resemble.ai/speech-to-speech/) — Resemble AI - AI voice generator for real-time speech-to-speech voice conversion. Transform your voice into another within seconds.
+- [SpeechEasy](https://www.speecheasyapp.com/) — High quality voices for easy listening. Harnessing the power of AI and Machine learning we have created a simple and easy to use solution to convert text into audio. SpeechEasy™ lets you generate studio grade synthetic voices that make listening easy to understand and consume for on the go, at home or office.
+- [Speechelo](https://speechelo.com/text-to-speech/) — Transform Any Text to speech that sounds 100% real!
+- [SpeechGen](https://speechgen.io/) — Generate realistic Voiceovers online! Insert text to generate speech and download audio mp3/wav. Speak a text with AI-powered voices.
+- [Speechify](https://speechify.com/) — The leading text to speech app with millions of downloads on Chrome, iOS, & Android. Hear the Internet on any device. Try Speechify for free today.
+- [SuenaGringo AI](https://suenagringo.com/) — Esribe contenido en ingles para las redes sociales, articulos, eslogans, esquemas, textos, emails, poemas, publicidad, y mucho mas! Nuestro servicio utiliza inteligencia artificial de ultimo modelo para generar traducciones naturales, con diferentes formatos y tonos.
+- [TTSLabs](https://ttslabs.ai/home) — Custom Text to Speech service for streamers!
+- [TTSMaker](https://ttsmaker.com/) — TTSMaker is a completely free online text-to-speech tool that supports unlimited usage, including commercial use. With over 200 AI voices and support for multiple languages including English, French, German, Spanish, Arabic, Chinese, Japanese, Korean, Vietnamese, and more, you can choose from a variety of voice styles to read your text and e-books aloud. You can also download the synthesized audio files. No registration or payment is required, you can use it directly online for free forever.
+- [Uberduck](https://uberduck.ai/) — Voice automation, text-to-speech, synthetic media.
+- [VERBATIK](https://verbatik.com/) — AI Voice Generator with 300+ AI voices. Generate realistic Text to Speech voice over online with AI. Convert text to audio ad background sound and download as MP3 & WAV files.
+- [Voicemaker](https://voicemaker.in/) — Voicemaker® - Text to Speech Converter
+- [Voicera](https://www.voicera.co/) — Voicera | Give voice to your articles and blogs
+- [Voicetapp](https://voicetapp.com/) — Voicetapp | Speech to Text Transcription
+- [WeelSaid Labs](https://wellsaidlabs.com/) — Beautiful voices at your fingertips with text-to-speech that captivates. Reduce costs and streamline the voice production process.
+- [Whisper](https://huggingface.co/spaces/openai/whisper) — Discover amazing ML apps made by the community
+- [Whisper Memos](https://whispermemos.com/) — Whisper Memos is an app that records your voice and sends you an email with the transcription a few minutes later. It is based on OpenAI's new Whisper technology. The outcome is simply very accurate.
+- [WhisperAPI](https://whisperapi.com/) — Whisper API is a Transcription API Powered By OpenAI Whisper's Base Model priced at $0.15/hr of audio!
+- [Word Spinner](https://word-spinner.com/) — Word Spinner is the most advanced ai-based Article Rewriter and Paraphrase Tool online, capable of rewriting any words, phrases and sentences!
+- [Writefull Academizer](https://x.writefull.com/academizer) — Change your text from informal to formal and academic with Writefull's Academizer. Enter informal text and Writefull's AI makes it academic.
+- [Vocova](https://vocova.app) — AI transcription tool supporting 100+ languages with speaker diarization, URL import from 1000+ platforms, and bilingual side-by-side export.
+
+<a id="category-9"></a>
+## 💬 Chatbots
+
+- [Albert Einstein](https://www.messengerx.io/albert-einstein) — Hallo! I am Albert Einstein a German Born Physicist. I am known for my warm smile & hearty handshake
+- [Ansy](https://ansy.ai/) — Automate your community FAQs under 5 mins with Ansy, a GPT3 powered AI discord bot that answers community's questions based on chat history. Try Ansy for free!
+- [Anya by Astria](https://anya.withastria.com/) — Get Ayna - the ultimate personal assistant for busy professionals. Available 24/7 and more affordable than ever. Try it out now and experience the power of advanced AI technology!
+- [Ask Poppy](https://www.poppylist.com/askpoppy) — If Google search & your OB-GYN had a baby, you’d get me! Ask me anything — I always text back!
+- [Ask RBG](https://ask-rbg.ai/) — An AI experiment: Ask Justice Ruth Bader Ginsburg to make a decision about any question your heart desires. The first AI Drop from AI21 Labs.
+- [Askrobi](https://www.askrobi.com/) — Robi is a powerful AI companion that lives in your contact list and can be talked to through WhatsApp, he can help you write an essay or generate original images!
+- [Bahasa](https://www.bahasa.ai/) — Automation that helps your business serves millions of happy customers fastly—powered by AI specially built for Bahasa Indonesia.
+- [BFF](https://www.bffapp.me/) — AI friend that's always there for you in your iMessages
+- [Botify](https://botif.ai/) — Fun chat with your favorite characters
+- [Chai](https://chai.ml/) — Chai is a THE destination for compelling conversations with AI. On Chai, you can build and deploy AI chatbots to thousands of users.
+- [ChatBCG](https://www.chatbcg.com/) — Instantly create slide decks using ChatBA
+- [ChatFAI](https://chatfai.com/) — An AI powered experience that allows you to chat with your favorite characters from movies, TV shows, books, history, and more.
+- [ChatGPT](https://chat.openai.com/chat) — Please turn JavaScript on and reload the page.
+- [ChatGPT Chrome Extension](https://chrome.google.com/webstore/detail/chatgpt-chrome-extension/cdjifpfganmhoojfclednjdnnpooaojb) — Use ChatGPT via Chrome Extension
+- [ChatGPT for Google](https://chatgpt4google.com/) — A browser extension to display ChatGPT response alongside search engine results
+- [Chatty Cat](https://chattycat.ju.mp/) — Ask any questions, chat with voice messages or request images. Go crazy with your virtual kitten!
+- [ChatWithGPt](https://www.buymeacoffee.com/chatswithcs/e/112532) — Talk to GPT3 directly from your Iphone, Ipad, Mac or Other apple device
+- [ConversAI](https://conversai.co/) — The personal AI chat assistant that helps you respond to anything with just one click.
+- [Dewey](https://www.withdewey.com/) — Dewey: Your new accountability buddy
+- [Gandhiji](https://www.messengerx.io/gandhiji) — Chat with AI Gandhiji
+- [Goatchat](https://goatchat.ai/chat/elmo) — Elon Mars. How are we going to colonize Mars?
+- [God In A Box](https://godinabox.co/) — Use ChatGPT/GPT-3 on Whatsapp with our friendly bot. Always updated to the latest model and priced affordably. We are the first ever paid ChatGPT on Whatsapp service.
+- [GPT ChatBot](https://chatbotgpt3.bubbleapps.io/version-test) — Build stuff without code and launch a startup without a tech-cofounder! Bubble is a visual programing language. Instead of typing code, use a visual editor to build applications.
+- [GPT Hotline](https://www.gpthotline.com/) — Connect with the world's smartest AI on WhatsApp.
+- [Hello History](https://www.hellohistory.ai/) — With the help of modern AI & machine learning, we’ve brought historical figures back to life. Now is your chance to ask the questions you’ve always wanted to ask.
+- [Historical Figures Chat (iOS)](https://apps.apple.com/us/app/historical-figures-chat/id6444197650) — Our app, "Historical Figures," uses advanced A.I. technology to allow users to have conversations with over 20,000 historical figures from the past.
+- [Infiniteconversation](https://infiniteconversation.com/) — An AI generated, never-ending discussion between Werner Herzog and Slavoj Žižek.
+- [Justlearn](https://www.justlearn.com/) — Chat with AI friends. Talk about your life with chatbots.
+- [Kanye Tweet Generator](https://www.kanyegenerator.com/) — Generate Kanye Tweets using AI. Built by Ryan Doyle.
+- [Magic Mate](https://www.getmagicmate.com/) — Smart AI assistant for WhatsApp - Chat GPT, Dalle, Instruct Pix2Pix and more
+- [MightyGPT](https://www.mightygpt.com/) — Now enjoy the Most Powerful chatbot directly on WhatsApp
+- [MyAnima AI Companion](https://myanima.ai/) — AI companion that cares. Have a friendly chat, roleplay, grow your communication and relationship skills.
+- [NOLU](https://noluai.com/) — A simple interface for interacting with the GPT-3 AI.
+- [Oracle](https://askoracle.app/) — Get instant answers to all your burning questions with Oracle. Simply ask on Slack and let our AI generate an answer for you. Connect Oracle to Slack, Google Docs, and Confluence with just one click and maximize your productivity.
+- [PeopleAI](https://chatbotkit.com/apps/peopleai) — Boost your personal brand with your very own digital twin. Engage with your audience like never before through personalized conversations. Enhance your online presence and create an unforgettable experience for your followers with the power of DigitalTwin technology.
+- [Pheon](https://apps.apple.com/app/pheon-digital-twins/id1630784346) — Pheon is an app where you can chat with digital twins of real people — their smart realistic digital avatars. Behind every digital twin there is someone who created it.
+- [Prodigy AI](https://ai.prodi.gg/) — Prodigy Menu Hire a Prodigy Join Waitlist Using AI to improve the Careers of Software Engineers We’re on a mission to use the latest AI to build tools that help software engineers build better careers. Our AI tools are 100% free.
+- [Promptheus](https://chrome.google.com/webstore/detail/promptheus-converse-with/eipjdkbchadnamipponehljdnflolfki) — Use your voice to talk to ChatGPT with the spacebar! ????
+- [PromptPal](https://promptpal.net/) — Share and discover the best AI prompts for ChatGPT and other AI tools
+- [Replika](https://replika.com/) — Always here to listen and talk. Always on your side. Join the millions growing with their AI friends now!
+- [Speakingclubai](https://speakingclubai.com/) — Improve your language speaking skills by talking to an AI language companion
+- [Stars App](https://apps.apple.com/us/app/hello-text-someone-you-miss/id6444165923) — Star allows you to create a chat with someone you miss. First, upload a photo and then start chatting with them.
+- [Talk to AI Human](https://www.talktoaihuman.com/) — Web site created using create-react-app
+- [Text GPT](https://textgpt.net/) — Tap into the power of OpenAI's GPT and Dall-E through text messages
+- [Texti](https://texti.app/) — An AI copyright helper, in your browser. Always by your side! Helps your content strategy to grow for you! Just makes it for you!
+- [Think like James Altucher](https://notepd.com/write_with_james) — Unleash your inner creativity with our AI-powered idea generator trained on James Altucher's extensive idea lists. Simply add a title and details, and let AI generate unique and innovative ideas for you. Think like James Altucher and bring your ideas to life. Try it now!
+- [Uminal](https://www.uminal.com/) — An AI assistant that can surf the web and be extended to use other apps without code.
+- [Unschooler](https://unschooler.me/) — Save hours searching for an answer, watching videos, and long reads. An AI-mentor will help you learn everything you are interested in minutes 24/7, find your interests on Youtube, suggest the best possible career paths, and help close blind spots in your skills.
+- [Vee](https://vee.ai/en/) — Vee – Smart consultant you enjoy talking to
+- [Webapi.ai 2.0](https://webapi.ai/) — WebApi.ai - Next-Generation Chatbot builder
+- [Zenen AI](https://zenen.ai/) — Zenen is a creative AI that you can have a meaningful conversation with like you would with a friend. It uses human-like interactions through voice control. It can help you write stories, brainstorm ideas, come up with marketing plans, play games or entertain you with jokes.
+- [MyGPT](https://mygpt.thesamur.ai/) — A free and fast ChatGPT powered by ChatGPT API with prompts support with 100% uptime
+- [Anthropic](https://www.anthropic.com/) — AI research and products that put safety at the frontier
+- [HuggingChat](https://huggingface.co/chat/) — Making the best open source AI chat models available to everyone.
+- [Whismer](https://whismer.com/) — Build custom AI chatbot with your own data.
+- [PurpleBuddy-AI](https://purplebuddy-ai.com/) — We help entrepreneurs and marketers elevate user experience and streamline customer support on their websites using PurpleBuddy AI's intelligent chatbot technology.
+- [Dialoq AI](https://dialoqai.com/) — Build AI powered chatbot with your own data. Customize the chatbot's appearance and embed it on your website.
+- [TeamSmart AI](https://www.teamsmart.ai/) — The Chrome extension that takes your ChatGPT experience to the next level.
+- [AutoResponder.ai](https://www.autoresponder.ai/) — AutoResponder.ai automatically replies to messages from your favorite messengers using AI. There are many settings to customize the app to your liking.
+- [YourSearch AI](https://yoursearch.ai/) — An AI-powered search engine designed to facilitate personalized internet research directly in your favorite messenger
+- [Odin AI](https://getodin.ai/) — An Advanced ChatGPT Alternative With Constant Access To Real-Time Factual Information.
+- [CapeChat](https://capeprivacy.com/) — Keep sensitive data private while still using ChatGPT.
+- [ChatGPT for iOS](https://apps.apple.com/app/openai-chatgpt/id6448311069) — Free app that brings ChatGPT to iOS devices
+- [PrivateGPT](https://privategpt.thesamur.ai/) — Your offline personal AI Assistant. 100% Privacy and Secure.
+- [Opera Aria](https://blogs.opera.com/desktop/2023/05/opera-unveils-integrated-browser-ai-aria/) — Aria is an AI chatbot developed by Opera, integrated directly into their web browser sidebar. It acts as a virtual assistant, providing users with various features and capabilities.
+- [RemoteOpenClaw](https://remoteopenclaw.com) — Open marketplace for AI skills and personas built on OpenClaw. Discover, share, and sell AI agent skills and personas.
+- [Keiki](https://onkeiki.com) — Build or connect an AI agent that customers can text over iMessage, with a shared inbox for human takeover.
+- [Quock](https://github.com/matteocelani/quock) — Native iOS client for Ollama Cloud. Sign in with an ollama.com account to chat with cloud-hosted models; chat history stays on the device.
+
+<a id="category-10"></a>
+## 📚 Research & Education
+
+- [Andi](https://andisearch.com/) — Instead of just links, Andi gives you answers - like talking with a smart friend.
+- [Bookclub](https://www.bookclub.ai/) — Bookclub.ai | Meet your next book
+- [ChatMind](https://www.chatmind.tech/) — Generating and Modifying Mind Maps through AI Dialogue
+- [Compar](https://compar.ai/) — AI Powered Content Analyses.
+- [Consensus](https://consensus.app/) — A search engine that uses AI to instantly extract, aggregate, and distill findings directly from scientific research.
+- [Edaly](https://edaly.co/) — Edaly - Revolutionizing Remote Education Using AI
+- [Elicit](https://elicit.org/) — Elicit uses machine learning to help you with your research: find papers, extract key claims, summarize, brainstorm ideas, and more.
+- [ExamCram](https://apps.apple.com/us/app/examcram-ai-for-students/id1595934993) — ExamCram is an innovative app that uses artificial intelligence to help students study more efficiently.
+- [Explain Like I'm Five](https://explainlikeimfive.io/) — Ready to make sense of the world? ELI5 can help explain tough concepts in an easy-to-understand way.
+- [Explainpaper](https://www.explainpaper.com/) — A better way to read academic papers.
+- [Galactica](https://galactica.org/) — AI trained on humanity's scientific knowledge.
+- [GapScout](https://gapscout.com/) — Analyze every review written about your business (and your competitors), and find the most profitable gaps in the market.
+- [Genei](https://www.genei.io/) — Automatically summarise background reading and produce blogs, articles, and reports faster.
+- [Glean](https://www.glean.com/) — Search across all your company's apps to help you find exactly what you need and discover the things you should know.
+- [Goodlookup](https://www.goodlookup.com/) — Smart function for spreadsheet users. It delivers the benefits of AI language models to regular people.
+- [GPT-Prompter](https://gptprompter.com/) — Chrome extension to get fast explanation of the selected text.
+- [Heyday](https://heyday.xyz/) — Heyday resurfaces content you forgot about with enhanced search results, article overlays, and a knowledge base that fills itself.
+- [jotted](https://jotted.page/public/) — AI study tool that generates flashcards for a given passage of text.
+- [Langotalk](https://www.langotalk.org/) — Have confident conversations in weeks instead of years.
+- [LanguagePro](https://bot.petit.today/) — Your AI Language Assistant
+- [Legalese Decoder](https://legalesedecoder.com/) — Simplify Everyday Jargons & Legalese Instantly
+- [Lingobo](https://lingobo.com/) — Practice English, French, Spanish, Portuguese, Japanese, Chinese, Korean, Hindi, Indonesian, Polish, German, and many other languages.
+- [Lookup](https://www.uselookup.com/) — Import your data, ask questions in plain english, and get answers instantly with the power of AI.
+- [Lorro](https://lorro.io/) — Practice speaking English with our GPT-powerd AI bot
+- [Mental Models with AI](https://learnmentalmodels.co/) — Easily understand mental models with AI Navigate the complexities of life with greater clarity and purpose. Upgrade your understanding with mental models.
+- [MindSmith](https://www.mindsmith.ai/) — Experience the future of learning with our generative AI microlearning tool. Our cutting-edge technology creates beautiful lessons to help you train and teach more efficiently. Try it now and see the difference.
+- [Paperade Startup Idea Generator](https://www.paperade.co/) — Insights on academic papers to help you find your next big idea.
+- [PrepAI](https://www.prepai.in/us/) — PrepAI is a one stop solution for all your assessment needs and question papers with it’s most advanced AI capabilities.
+- [Scholarcy](https://www.scholarcy.com/) — Scholarcy™ is an online summarizing tool that generates and converts long articles into summary flashcards. Sign up free & start summarizing
+- [Scispace](https://typeset.io/) — Your platform to explore and explain papers. Search for 270M+ papers, understand them in simple language, and find connected papers, authors, topics.
+- [Seek](https://www.seek.ai/) — The intelligent data layer. Ask your data anything and get answers, instantly
+- [Socratic](https://socratic.org/) — Take a photo of your homework question and get answers, math solvers, explanations, and videos. Works for Math, Science, History, English, and more.
+- [Sona](https://www.readthistwice.com/sona) — Hey there! I'm Sona, your book-loving AI assistant. I'm here to help you find your next literary adventure. Just tell me what you're in the mood for, and I'll use my book smarts to recommend the perfect read for you.
+- [StudyWand](https://saasaitools.com/StudyWand.com) — Turn youtube videos into educational quizzes
+- [SumlyAI](http://www.sumly.ai/) — AI-generated podcast summaries delivered straight to your inbox.
+- [SummerEyes](https://summereyes.ai/) — Summarize any text on the internet in one click. Get to the point in a fraction of the time.
+- [Teach anything](https://www.teach-anything.com/) — Teach you anything in seconds
+- [Teacherbot](https://teacherbot.io/) — We have developed the most powerful tool a teacher can have access to. You can create tasks and activities for all levels as well as topic plans, forward plans, lesson plans and much more.
+- [Titan](https://www.compliancequarter.com.au/titan) — Word Titan: a GPT-3 Word Add In The GPT-3 add-in for Microsoft Word allows you to use the power of GPT-3 to transform your writing with just a few clicks. Access the power of GPT-3 from Word.
+- [To Teach](https://to-teach.ai/) — Unlock the power of AI in your classroom. Get access to AI-generated, personalized teaching materials tailored to your students' interests and needs.
+- [To Teach AI](https://www.to-teach.ai/) — Unlock the power of AI in your classroom with to-teach.ai. Get access to free, personalized teaching materials tailored to your students' interests and needs.
+- [tute.ai](https://www.tute.ai/) — Say goodbye to bad grades; learn anything, anywhere, 24/7.
+- [TutorAI](https://www.tutorai.me/) — Learn about anything, instantly
+- [Tutorly](https://tutorly.ai/) — Homework? We've got this.
+- [Unschool AI](https://unschoolai.com/) — AI assisted inspiration for interest-based learning for homeschooling
+- [VEG3](https://veg3.ai/) — Join the beta test for the world's first vegan artificial intelligence marketing assistant.
+- [YouTube Summary with ChatGPT](https://glasp.co/youtube-summary) — Social web highlighter that people can highlight and organize quotes and thoughts from the web, and access other like-minded people’s learning.
+- [Wilco Sierra](https://trywilco.com/sierra) — A platform that generates engineering challenges for software engineers using AI.
+- [CiteMe](https://www.citeme.ai/) — AI-powered academic citation generator that searches 11+ databases (OpenAlex, PubMed, Semantic Scholar, CrossRef) and formats in 40+ CSL styles (APA, MLA, Chicago, ABNT). Available as browser extension, Google Docs add-on, and Word add-in.
+- [BGPT MCP](https://github.com/connerlambden/bgpt-mcp) — 搜索科学论文，从全文研究中提取结构化实验数据。支持 SSE 和 Streamable HTTP。
+- [Slashspace](https://www.slashspace.ai/) — Local-first desktop AI canvas for research: branch chats, add PDFs and web pages as context, and compare models side by side.
+- [Acadwrite](https://acadwrite.cn/en) — Evidence-grounded AI research workspace combining verifiable DOI literature search, citation-backed reviews, SCI English manuscript polishing, academic slides, and NSFC grant proposal scoping.
+- [PaperFlow](https://paperflow.one/) — Turn research PDFs with selectable text into a translated reading view, method and limitation summaries, and Markdown notes for source checking.
+- [Frank AI Researcher](https://www.hifrank.ai) — AI-moderated voice interviews with your own customers in 50+ languages: create studies, run them, and read the transcripts.
+
+<a id="category-11"></a>
+## 🧑 Avatars & Profile Pics
+
+- [AI Photos](https://aiphotos.ai/) — Get 150+ AI generated photos in 50+ styles for her, him, and couples.
+- [AI Profile Pic - Avatar Maker](https://apps.apple.com/app/id6444115082) — Create stunning avatars completely made by A.I.; The results are guaranteed to blow your mind! Get 100+ avatars of you in different, stunning styles.
+- [AI Time Machine](https://www.myheritage.ro/ai-time-machine) — AI Time Machine™: creați avatare uimitoare generate de inteligența artificială, imaginându-vă în diferite epoci istorice cu această funcție fantastică de la MyHeritage. Încercați acum!
+- [AiPetAvatar](https://aipetavatar.com/) — Creating unique AI avatars of your pets is easy with AiPetAvatar.com. Use predefined or your own custom style to transform your pet today!
+- [AIprofilepic](https://aiprofilepic.art/) — An impressive and flawless site template that includes various UI elements and countless features, attractive ready-made blocks and rich pages, basically everything you need to create a unique and professional website.
+- [Alter Ego AI](https://alterego-ai.com/) — Welcome - AlterEgo
+- [AnimalAI](https://animalai.co/) — Protect our planet's wildlife with custom AI-generated animal portraits of yourself
+- [Anime AI](https://animeai.app/) — Create your perfect anime picture with AI. Choose between One Piece, Naruto, Webtoon styles and others!
+- [Aragon](https://www.aragon.ai/) — Get hired faster with AI-generated professional headshots!
+- [ARTI.PICS](https://www.arti.pics/) — Arti.Pics allows you to upload a few photos of yourself and generates more than 200 cool-looking avatars in different styles.
+- [Autoportrait](https://autoportrait.co/) — Generate unique portraits of yourself using artificial intelligence. Browse millions of styles or create your own. Unlimited generations.
+- [Avatarify](https://avatarify.art/) — Create awesome AI avatars
+- [Avtrs](https://www.avtrs.ai/) — Your AI avatars in 5 minutes for FREE! Share avtrs.ai with a friend and get your free avatars now and become the hero of your own epic story!
+- [Beb AI](https://beb.ai/) — The possibilities are limitless, beb
+- [Character.io](https://characterio.neeltron.repl.co/) — Free tool to generate fresh cartoon characters
+- [Doggo Booth](https://apps.apple.com/us/app/doggo-booth-ai-dog-avatars/id6444934002) — Your dog's photo is the perfect way to capture the personality and charm of your four-legged friend. Generate amazing visualizations of your dog with AI!
+- [DrawAnyone](https://drawanyone.ai/) — Draw anyone, any way you want.
+- [Dreamlook](https://dreamlook.ai/) — Create epic pictures of yourself ????
+- [DreamPic](https://dreampic.ai/) — AI Generated Pictures Starring You
+- [EpicAvatar](https://epic-avatar.com/) — Make your own state-of-the-art AI avatar profile pictures
+- [Face-generator](https://generated.photos/face-generator) — Create a face using our AI face generator. Choose age, head pose, skin tone, emotion, sex and generate a baby or adult face online.
+- [imagetocartoon](https://imagetocartoon.com/) — Turning your images into cartoons can be a fun and creative way to express yourself. It can also be a great way to add some personality and humour to your social media posts. Feel free to use imagetocartoon to create unique and eye-catching cartoon avatars for your business or personal brand.
+- [Imagine Me](https://imagineme.app/) — Imagine Me is an AI Art platform that lets you generate stunning AI art of yourself, from a text description.
+- [IMGN - Image Engine](https://imagine-ai.net/) — Imagine AI – Advanced tech made easy to use
+- [Kotemi Avatars](https://avatars.kotemi.com/) — From first-time founders to experienced engineers, Bubble allows users to build, design, and launch apps in record speed – no code required.
+- [Lensa AI](https://apps.apple.com/app/lensa-photo-video-editor/id1436732536) — Everything that makes Lensa iOS app great, but with intuitive macOS design and capabilities. Lensa is a brand new way of making your selfies look better, than you could have ever imagined.
+- [Magic Avatars](https://land.prisma-ai.com/magic-avatars/) — Lensa is a brand new way of making your selfies look better, than you could have ever imagined. Forget about conventional filters and photo editing tools. We bring you the simplest, yet the most practical mobile app to date for perfecting your selfies on the go. So, if there’s anything you think should be corrected in your selfie, you now have this amazing, simple app to help you.
 - [MusePDF](https://musepdf.app/) - 76 PDF tools that run entirely in your browser; no upload, no sign-in, Apache-2.0.
-- [TensorFlow](https://www.tensorflow.org/) - Machine Learning Library
-- [Hugging Face](https://huggingface.co/) - NLP and Transformer Models
-- [IBM Watson](https://www.ibm.com/watson) - AI for Business Solutions
-- [Azure AI](https://azure.microsoft.com/en-us/overview/ai-platform/) - Microsoft's AI Platform
-- [Google AI](https://ai.google/) - Google's AI Research and Tools
-- [Kaggle](https://www.kaggle.com/) - Data Science and ML Platform
-- [DataRobot](https://www.datarobot.com/) - Automated Machine Learning
-- [OpenAI](https://openai.com/) - AI Research and Applications
-- [Algorithmia](https://algorithmia.com/) - AI Model Deployment
-- [MonkeyLearn](https://monkeylearn.com/) - Text Analysis with AI
-- [Rasa](https://rasa.com/) - Open Source Chatbot Framework
-- [Dialogflow](https://cloud.google.com/dialogflow) - Google's Chatbot Platform
-- [Otter.ai](https://otter.ai/) - AI-Powered Note Taking
-- [Monday.com](https://monday.com/) - Work Operating System
-- [RescueTime](https://www.rescuetime.com/) - Time Management
-- [Kitmul](https://kitmul.com) - 100+ Free AI-Powered Browser Tools (PDF, Image, Video, Text, Developer utilities). Privacy-first, no signup required.
-- [Todoist](https://todoist.com/) - Task Management
-- [WritBase](https://github.com/Writbase/writbase) - AI Agent Task Management
-- [Grammarly](https://www.grammarly.com/) - Writing Assistant
-- [Canva](https://www.canva.com/) - Easy Graphic Design
-- [MindMap AI](https://mindmapai.app/text-summarizer) - AI-powered visual mind mapping
-- [aimatchpro](https://aimatch.pro/) - Platform to search for Aitools
-- [Instafill.ai](https://instafill.ai) – AI PDF Form Filler
-- [UnSoloMind.com](https://unsolomind.com) – Knowledge base AI assistant
-- [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time
-- [SummaryTube.com](https://summarytube.com) – AI Youtube Video Summarizer
-- [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time
-- [helloandy.net AI Tools](https://helloandy.net) – Free AI writing and agent tools: Text Auditor, Humanizer, CLAUDE.md Writer, SKILL.md Generator, AI Writing Coach, and more. No account required.
-- [AI Text Auditor](https://helloandy.net/ai-text-auditor/) – Free tool that scores text against 28 AI writing patterns and returns a risk score
-- [Lynote AI Humanize Text](https://github.com/lynote-ai/humanize-text) - Open-source AI text humanization toolkit for rewriting AI drafts into natural, human-like writing. Full free web version: https://lynote.ai/ai-humanizer
-- [CLAUDE.md Writer](https://helloandy.net/claude-md-writer/) – AI-powered generator for Claude agent system prompts using a 3-step OpenRouter pipeline
-- [SocialBu](https://socialbu.com/) – AI-powered social media management platform for scheduling, publishing, monitoring, and automating across X, Instagram, LinkedIn, Facebook, TikTok, and more
-- [AI for Database](https://aifordatabase.com) – Connect to any database and interact with it in plain English. No SQL needed — get instant insights, build self-refreshing dashboards, and trigger automated workflows based on database changes.
-
-- [LocalePack](https://localepack.app/) - AI-powered locale file translator for browser extensions, Next.js, i18next, and vue-i18n. Translates into 52 languages with placeholders and nested structure preserved. Pay once, no subscription.
-- [AgentDesk](https://agentdesk-inky.vercel.app) - Pre-built AI agents for professional services firms. Automates client intake, proposal generation, and executive reports using Claude.
-- [LearnClash](https://learnclash.com) - AI-powered 1v1 quiz duels on any topic with ELO rankings and spaced repetition. Free, no ads.
-- [DishRoll](https://dishroll.netlify.app/) - AI-powered weekly meal planner that generates personalised 7-day menus based on dietary needs, cuisine preferences, and grocery budget.
-- [StoryRoute](https://storyroute.netlify.app) - AI-powered GPS audio tour guide that generates real-time location-aware travel narratives as you explore cities. Free to use.
-- [Resumemind](https://resumemind.com) - An AI-powered resume builder and visual analyzer specifically tailored for software engineers.
-- [MindMap AI](https://mindmapai.app/text-summarizer) - AI-powered tool for transforming text, documents, and research into structured visual mind maps for idea organization, content planning, and knowledge management.
-- [AI Dictation](https://aidictation.com/) - macOS speech-to-text app with auto-switching offline/online recognition and AI-based grammar and filler-word cleanup.
-- [KDP Readiness Score](https://publishing.co.uk/audit/kdp-readiness/) - Free 60-second pre-flight audit for indie authors. Runs the 30+ technical checks Amazon's KDP review system uses (margins, bleed, font embedding, image DPI, ToC integrity, ISBN match, EPUB validity) and returns a score plus remediation PDF. No signup. Disclosure: submitted by the maker.
-- [Soda](https://getsoda.app) – Knowledge layer for customer-facing teams. A living memory built from every call, app and conversation.
-- [Aurcue](https://www.aurcue.com) - AI personal aesthetic assistant that turns one photo into practical guidance for colors, outfits, hairstyles, glasses, and daily style decisions.
-
-- [Letterfork](https://letterfork.com) - AI rewrites a newsletter into 7 platform-native social posts (LinkedIn, X, Bluesky, Substack Notes, Threads, Instagram, Reddit) in your own writing voice. Voice cloning learns from your past writing; no auto-publishing.
-
-
-
----
-
-# 💾 GPU Rental Services for Large Language Models
-
-The following are online platforms where you can rent GPU resources, ideal for running computationally intensive Large Language Models (LLMs). These services provide the necessary computational power to handle large-scale AI processing tasks.
-
-1. **[AWS EC2](https://aws.amazon.com/ec2/)** - Amazon Web Services offers scalable cloud computing with GPU instances.
-
-2. **[Google Cloud Compute Engine](https://cloud.google.com/compute)** - Google's infrastructure with high-performance GPUs suitable for machine learning.
-
-3. **[Microsoft Azure GPUs](https://azure.microsoft.com/en-us/services/virtual-machines/gpu/)** - Azure's GPU virtual machines for AI and deep learning.
-
-4. **[NVIDIA GPU Cloud](https://www.nvidia.com/en-us/gpu-cloud/)** - Cloud-based GPU solutions tailored for AI and deep learning by NVIDIA.
-
-5. **[Paperspace](https://www.paperspace.com/)** - Cloud computing platform offering GPU accelerated virtual machines.
-
-6. **[Vast.ai](https://vast.ai/)** - A marketplace for renting affordable AI compute, including GPUs.
-
-7. **[Lambda Cloud](https://lambdalabs.com/cloud)** - Provides GPU cloud instances specifically designed for deep learning.
-
-8. **[Kaggle Kernels](https://www.kaggle.com/kernels)** - Provides free limited GPU access for machine learning projects and competitions.
-
-9. **[FloydHub](https://www.floydhub.com/)** - A platform for training and deploying deep learning models, offering GPU rentals.
-
-10. **[CoreWeave](https://www.coreweave.com/)** - Specialized cloud provider with a focus on GPU-accelerated workloads.
-
----
-
-# 🌐 List of Google Chrome Extensions
-
-[🔝 Back to Top](#top)
-
-## AI-Focused Extensions
-
-1. **Grammarly** - AI-powered writing assistant.
-2. **Reverso** - Contextual translation and language learning.
-3. **VoiceIn Voice Typing** - Voice-to-text input in any text field.
-4. **Adblock AI** - Intelligent ad blocking.
-5. **Otter.ai** - Real-time transcription service.
-6. **Liner** - AI-powered web page highlighting and annotation.
-7. **Scribens** - AI grammar and spell checker.
-8. **Mailtrack** - AI-based email tracking.
-9. **Chatbot** - AI-powered chatbot for website interaction.
-10. **Cortex** - AI-powered content marketing tool.
-11. **Cite This For Me** - Automated bibliography and citation creator.
-12. **SEOquake** - SEO analysis with AI insights.
-13. **Keyword Surfer** - Content research and AI-powered SEO.
-14. **Panda 5** - News reader with AI-curated content.
-15. **Clever Ads** - AI-driven advertising insights.
-16. **Gorgias Templates** - Automated email templates.
-
-
----
-
-# Learning AI and ML
-
-[🔝 Back to Top](#top)
-
-## Online Courses & Platforms
-
-1. **[Coursera - Machine Learning by Andrew Ng](https://www.coursera.org/learn/machine-learning)**
-2. **[edX - MicroMasters Program in Artificial Intelligence](https://www.edx.org/micromasters/artificial-intelligence)**
-3. **[Udacity - AI Nanodegree](https://www.udacity.com/course/ai-artificial-intelligence-nanodegree--nd898)**
-4. **[Fast.ai](https://www.fast.ai/)**
-5. **[DataCamp - Machine Learning Scientist with Python](https://www.datacamp.com/tracks/machine-learning-scientist-with-python)**
-6. **[Google AI Education](https://ai.google/education/)**
-7. **[DeepLearning.AI](https://www.deeplearning.ai/)**
-8. **[Stanford Online - Machine Learning](https://online.stanford.edu/courses/soe-ycsmachinelearning)**
-9. **[MIT OpenCourseWare - Artificial Intelligence](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-034-artificial-intelligence-fall-2010/)**
-10. **[Khan Academy - Computer Science and Artificial Intelligence](https://www.khanacademy.org/computing/computer-science)**
-11. **[Learn Agentic Patterns](https://learnagenticpatterns.com/)** - Free interactive curriculum covering 21 agentic AI design patterns with code examples, architecture diagrams, and interactive decision-making games.
-
----
-
-## Free Educational Websites
-
-[🔝 Back to Top](#top)
-
-11. **[Machine Learning Mastery](https://machinelearningmastery.com/)**
-12. **[AI Google Blog](https://ai.googleblog.com/)**
-13. **[Towards Data Science on Medium](https://towardsdatascience.com/)**
-14. **[Analytics Vidhya](https://www.analyticsvidhya.com/)**
-15. **[Distill - Latest Research in ML](https://distill.pub/)**
-16. **[KDnuggets](https://www.kdnuggets.com/)**
-17. **[ArXiv - Cornell University](https://arxiv.org/)**
-18. **[Data Science Central](https://www.datasciencecentral.com/)**
-19. **[The AI Blog by Microsoft](https://blogs.microsoft.com/ai/)**
-20. **[DeepMind Blog](https://deepmind.com/blog)**
-
----
-
-## YouTube Channels
-
-[🔝 Back to Top](#top)
-
-- [3Blue1Brown](https://www.youtube.com/c/3blue1brown)
-- [Two Minute Papers](https://www.youtube.com/user/keeroyz)
-- [Lex Fridman](https://www.youtube.com/user/lexfridman)
-- [Siraj Raval](https://www.youtube.com/c/SirajRaval)
-- [StatQuest with Josh Starmer](https://www.youtube.com/user/joshstarmer)
-- [The AI Podcast by NVIDIA](https://www.youtube.com/playlist?list=PL5B692fm6--sgm4RUV7FHS1b6bhk9cf4j)
-- [Sentdex](https://www.youtube.com/user/sentdex)
-- [AI4ALL Open Learning](https://www.youtube.com/c/AI4ALL)
-- [Corey Schafer (Python Programming)](https://www.youtube.com/user/schafer5)
-- [Kaggle](https://www.youtube.com/user/kaggledotcom)
-- [Data School](https://www.youtube.com/user/dataschool) - Practical data science and machine learning tutorials.
-- [Luis Serrano](https://www.youtube.com/c/LuisSerrano) - Simplifying machine learning and artificial intelligence concepts.
-- [Arxiv Insights](https://www.youtube.com/c/ArxivInsights) - Explaining complex AI and machine learning papers.
-- [AI Coffee Break with Letitia](https://www.youtube.com/c/AICoffeeBreak) - Brief and informative sessions on AI topics.
-- [Yannic Kilcher](https://www.youtube.com/c/YannicKilcher) - Deep dive into AI research papers.
-- [Deeplizard](https://www.youtube.com/c/deeplizard) - Advanced tutorials on deep learning and neural networks.
-- [Henry AI Labs](https://www.youtube.com/c/HenryAILabs) - Insights into the latest AI research and developments.
-- [AI Engineering](https://www.youtube.com/c/AIEngineeringLife) - In-depth AI engineering and data science topics.
-- [Hadelin de Ponteves](https://www.youtube.com/c/HadelinDePonteves) - Courses and tutorials on AI and machine learning.
-- [CodeEmporium](https://www.youtube.com/c/CodeEmporium) - Demystifying AI concepts through coding.
-- [Python Programmer](https://www.youtube.com/c/PythonProgrammer) - Focus on Python programming for AI and data science.
-- [School of AI](https://www.youtube.com/c/SchoolofAI) - Dedicated to teaching AI to a global community.
-- [AI Sciences](https://www.youtube.com/c/AISciences) - AI and ML tutorials and courses.
-- [Python Engineer](https://www.youtube.com/c/PythonEngineer) - Python programming with a focus on AI applications.
-- [sentdex](https://www.youtube.com/user/sentdex) - Python programming tutorials with AI and ML focus.
-- [Brandon Rohrer](https://www.youtube.com/c/BrandonRohrer) - Simplifying machine learning concepts.
-- [Data Professor](https://www.youtube.com/c/DataProfessor) - Data science, bioinformatics, and AI content.
-- [Daniel Bourke](https://www.youtube.com/c/Mrdbourke) - Machine learning and AI tutorials.
-- [Giant Neural Network](https://www.youtube.com/c/GiantNeuralNetwork) - Exploring the world of neural networks.
-- [Krish Naik](https://www.youtube.com/user/krishnaik06) - Data science, machine learning, and AI tutorials.
-- [Machine Learning Street Talk](https://www.youtube.com/c/MachineLearningStreetTalk) - In-depth discussions on machine learning topics.
-- [MIT OpenCourseWare](https://www.youtube.com/user/MIT) - Educational content from MIT, including AI lectures.
-- [Paul G. Allen School](https://www.youtube.com/user/UWCSE) - AI and computer science lectures from the University of Washington.
-- [The AI University](https://www.youtube.com/c/TheAIUniversity) - Learning and development in AI and data science.
-- [The Sound of AI](https://www.youtube.com/c/TheSoundofAI) - The intersection of AI and music technology.
-- [Welch Labs](https://www.youtube.com/user/Taylorns34) - Focusing on AI, neural networks, and deep learning.
-- [What's AI](https://www.youtube.com/c/WhatsAI) - Breaking down AI concepts and news.
-- [Machine Learning TV](https://www.youtube.com/c/MachineLearningTV) - Machine learning tutorials and explanations.
-- [Robert Brunhage](https://www.youtube.com/c/RobertBrunhage) - Flutter, Dart, and AI programming tutorials.
-- [The AI Epiphany](https://www.youtube.com/c/TheAIEpiphany) - Exploring AI technologies and concepts.
-
----
-
-## Books and Academic Journals
-
-[🔝 Back to Top](#top)
-
-- [Deep Learning Book by Ian Goodfellow, Yoshua Bengio, and Aaron Courville](https://www.deeplearningbook.org/)
-- [Pattern Recognition and Machine Learning by Christopher M. Bishop](https://www.springer.com/gp/book/9780387310732)
-- [The Hundred-Page Machine Learning Book by Andriy Burkov](http://themlbook.com/wiki/doku.php)
-- [Journal of Artificial Intelligence Research](https://www.jair.org/index.php/jair)
-- [International Journal of Machine Learning and Cybernetics](https://www.springer.com/journal/13042)
-- [Artificial Intelligence: A Modern Approach by Stuart Russell and Peter Norvig](https://www.amazon.com/Artificial-Intelligence-Modern-Approach-4th/dp/0134610997/)
-- [Machine Learning: A Probabilistic Perspective by Kevin P. Murphy](https://mitpress.mit.edu/books/machine-learning-1)
-- [Reinforcement Learning: An Introduction by Richard S. Sutton and Andrew G. Barto](https://mitpress.mit.edu/books/reinforcement-learning-second-edition)
-- [The Elements of Statistical Learning by Trevor Hastie, Robert Tibshirani, and Jerome Friedman](https://web.stanford.edu/~hastie/ElemStatLearn/)
-- [Python Machine Learning by Sebastian Raschka and Vahid Mirjalili](https://www.packtpub.com/product/python-machine-learning-third-edition/9781789955750)
-- [Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow by Aurélien Géron](https://www.oreilly.com/library/view/hands-on-machine-learning/9781492032632/)
-- [Deep Learning for Computer Vision by Rajalingappaa Shanmugamani](https://www.packtpub.com/product/deep-learning-for-computer-vision/9781788295628)
-- [Natural Language Processing in Python by Steven Bird, Ewan Klein, and Edward Loper](https://www.nltk.org/book/)
-- [Building Machine Learning Powered Applications by Emmanuel Ameisen](https://www.oreilly.com/library/view/building-machine-learning/9781492045106/)
-- [Practical Statistics for Data Scientists by Peter Bruce and Andrew Bruce](https://www.oreilly.com/library/view/practical-statistics-for/9781491952955/)
-- [Deep Learning with Python by François Chollet](https://www.manning.com/books/deep-learning-with-python)
-- [Understanding Machine Learning: From Theory to Algorithms by Shai Shalev-Shwartz and Shai Ben-David](https://www.cambridge.org/core/books/understanding-machine-learning/7D30FE3BDF3FCFC6C3C9C6A9AFD67F43)
-- [Bayesian Reasoning and Machine Learning by David Barber](http://web4.cs.ucl.ac.uk/staff/D.Barber/publications/BRML.pdf)
-- [Neural Networks and Deep Learning by Michael Nielsen](http://neuralnetworksanddeeplearning.com/)
-- [Advanced Analytics with Spark by Sandy Ryza, Uri Laserson, Sean Owen, and Josh Wills](https://www.oreilly.com/library/view/advanced-analytics-with/9781491972946/)
-- [Data Science from Scratch by Joel Grus](https://www.oreilly.com/library/view/data-science-from/9781492041122/)
-- [Python Data Science Handbook by Jake VanderPlas](https://jakevdp.github.io/PythonDataScienceHandbook/)
-- [Learning Python for Data Analysis and Visualization by Jose Portilla](https://www.udemy.com/course/learning-python-for-data-analysis-and-visualization/)
-- [Introduction to Machine Learning with Python by Andreas C. Müller and Sarah Guido](https://www.oreilly.com/library/view/introduction-to-machine/9781449369880/)
-- [Probabilistic Graphical Models: Principles and Techniques by Daphne Koller and Nir Friedman](https://mitpress.mit.edu/books/probabilistic-graphical-models)
-- [Data Mining: Concepts and Techniques by Jiawei Han, Micheline Kamber, and Jian Pei](https://www.elsevier.com/books/data-mining/han/978-0-12-381479-1)
-- [Big Data: Principles and best practices of scalable realtime data systems by Nathan Marz and James Warren](https://www.manning.com/books/big-data)
-- [Predictive Analytics: The Power to Predict Who Will Click, Buy, Lie, or Die by Eric Siegel](https://www.wiley.com/en-us/Predictive+Analytics%3A+The+Power+to+Predict+Who+Will+Click%2C+Buy%2C+Lie%2C+or+Die%2C+2nd+Edition-p-9781119145677)
-- [Data Science for Business by Foster Provost and Tom Fawcett](https://www.oreilly.com/library/view/data-science-for/9781449374273/)
-- [Machine Learning Yearning by Andrew Ng](https://www.deeplearning.ai/machine-learning-yearning/)
-- [Feature Engineering for Machine Learning by Alice Zheng and Amanda Casari](https://www.oreilly.com/library/view/feature-engineering-for/9781491953235/)
-- [Evaluating Machine Learning Models by Alice Zheng](https://www.oreilly.com/library/view/evaluating-machine-learning/9781492048756/)
-- [Fundamentals of Machine Learning for Predictive Data Analytics by John D. Kelleher, Brian Mac Namee, and Aoife D'Arcy](https://mitpress.mit.edu/books/fundamentals-machine-learning-predictive-data-analytics)
-- [Python for Data Analysis by Wes McKinney](https://www.oreilly.com/library/view/python-for-data/9781491957653/)
-- [Text Mining with R by Julia Silge and David Robinson](https://www.tidytextmining.com/)
-- [Data Visualization: A Practical Introduction by Kieran Healy](https://socviz.co/)
-- [An Introduction to Statistical Learning with Applications in R by Gareth James, Daniela Witten, Trevor Hastie, and Robert Tibshirani](https://www.statlearning.com/)
-- [Think Bayes: Bayesian Statistics in Python by Allen B. Downey](https://greenteapress.com/wp/think-bayes/)
-- [Think Stats: Exploratory Data Analysis in Python by Allen B. Downey](https://greenteapress.com/wp/think-stats-2e/)
-- [Machine Learning in Action by Peter Harrington](https://www.manning.com/books/machine-learning-in-action)
-- [Information Theory, Inference, and Learning Algorithms by David J.C. MacKay](http://www.inference.org.uk/mackay/itila/)
-- [Fundamentals of Deep Learning by Nikhil Buduma and Nicholas Locascio](https://www.oreilly.com/library/view/fundamentals-of-deep/9781491925607/)
-- [R for Data Science by Hadley Wickham and Garrett Grolemund](https://r4ds.had.co.nz/)
-- [Applied Predictive Modeling by Max Kuhn and Kjell Johnson](https://www.appliedpredictivemodeling.com/)
-- [Advanced R by Hadley Wickham](https://adv-r.hadley.nz/)
-- [R Graphics Cookbook by Winston Chang](https://r-graphics.org/)
-- [Python Crash Course by Eric Matthes](https://nostarch.com/pythoncrashcourse2e)
-- [Automate the Boring Stuff with Python by Al Sweigart](https://automatetheboringstuff.com/)
-- [Fluent Python by Luciano Ramalho](https://www.oreilly.com/library/view/fluent-python/9781491946237/)
-- [Effective Python: 90 Specific Ways to Write Better Python by Brett Slatkin](https://effectivepython.com/)
-- [Python Cookbook by David Beazley and Brian K. Jones](https://www.oreilly.com/library/view/python-cookbook-3rd/9781449357337/)
-- [Learning Python by Mark Lutz](https://www.oreilly.com/library/view/learning-python-5th/9781449355722/)
-- [Python Programming: An Introduction to Computer Science by John Zelle](https://mcsp.wartburg.edu/zelle/python/)
-- [Python for Everybody: Exploring Data in Python 3 by Charles Severance](https://www.py4e.com/book)
-- [Practical Deep Learning for Cloud, Mobile, and Edge by Anirudh Koul, Siddha Ganju, and Meher Kasam](https://www.oreilly.com/library/view/practical-deep-learning/9781492034858/)
-- [Deep Learning: A Practitioner's Approach by Adam Gibson and Josh Patterson](https://www.oreilly.com/library/view/deep-learning-a/9781491914250/)
-- [Building Intelligent Systems: A Guide to Machine Learning Engineering by Geoff Hulten](https://www.springer.com/gp/book/9783319739500)
-- [Programming Collective Intelligence by Toby Segaran](https://www.oreilly.com/library/view/programming-collective-intelligence/9780596529321/)
-- [Algorithms of Oppression by Safiya Umoja Noble](https://nyupress.org/9781479837243/algorithms-of-oppression/)
-
----
-
-## Interactive Learning & Tools
-
-[🔝 Back to Top](#top)
-
-36. **[Kaggle Competitions](https://www.kaggle.com/competitions)**
-37. **[Google Colab](https://colab.research.google.com/)**
-38. **[TensorFlow Playground](https://playground.tensorflow.org/)**
-39. **[Scikit-Learn Documentation](https://scikit-learn.org/stable/documentation.html)**
-40. **[AI Experiments with Google](https://experiments.withgoogle.com/collection/ai)**
-
----
-
-# Image Generation Tools
-
-[🔝 Back to Top](#top)
-
-<p align="center">
-  <img src="https://images.unsplash.com/photo-1527430253228-e93688616381?q=80&w=1334&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&width=960" alt="AI Image" width="200"/>
-</p>
-
-This list highlights a selection of image generation tools, featuring advanced AI technologies such as Stable Diffusion, MidJourney, and DALL-E 3, among others. These tools offer a range of functionalities, from creating artistic visuals to generating realistic images.
-
-- [Stable Diffusion](https://stablediffusion.com) - AI model for stable and high-quality image generation.
-- [MidJourney](https://midjourney.com) - Advanced tool for AI-driven artistic image creation.
-- [DALL-E 3](https://openai.com/dall-e-3) - Latest iteration of OpenAI's powerful image generation model.
-- [CivitAI](https://civitai.com/models) - Platform offering various AI models including image generators. Works very well with midjourney
-- [DeepArt](https://deepart.io) - Turns your photos into artworks using AI.
-- [Deep Dream Generator](https://deepdreamgenerator.com) - AI-based deep learning tool for artistic image transformation.
-- [Artbreeder](https://artbreeder.com) - Collaborative AI tool for creating and editing images.
-- [RunwayML](https://runwayml.com) - Creative toolkit powered by machine learning.
-- [VQGAN+CLIP](https://vqgan-clip.com) - Text-to-image synthesis with AI.
-- [NightCafe Studio](https://nightcafe.studio) - AI Art Generator using multiple techniques.
-- [DeepAI](https://deepai.org) - AI-driven image synthesis and editing.
-- [Woopicx](https://woopicx.com) - AI-powered image search engine with 100,000+ free icons, illustrations, and 3D assets across 80+ categories.
-- [This Person Does Not Exist](https://thispersondoesnotexist.com) - Generates realistic human faces using AI.
-- [Big Sleep](https://github.com/lucidrains/big-sleep) - AI model for generating images from text descriptions.
-- [GANPaint Studio](https://ganpaint.io) - Interactive tool for semantic photo manipulation.
-- [AI Gahaku](https://ai-art.tokyo/en) - AI artist generating paintings from photos.
-- [Deep Dream](https://deepdreamgenerator.com) - Google's AI tool for dream-like image alterations.
-- [Zyro AI Image Generator](https://zyro.com/ai/image-generator) - Business-oriented image generation.
-- [Deep Angel](https://deepangel.media.mit.edu) - AI-driven tool for removing objects from images.
-- [PaintsChainer](https://paintschainer.preferred.tech) - AI painting tool with various styles.
-- [Fotor AI Photo Editor](https://www.fotor.com) - AI-enhanced photo editing and image generation.
-- [Hotpot.ai](https://hotpot.ai) - AI services for design, art, and image editing.
-- [AI Picasso](https://ai-picasso.com) - Generates Picasso-style artworks using AI.
-- [Imagined by AI](https://imagined.ai) - Text-to-image generation platform.
-- [GANBreeder](https://ganbreeder.app) - Breed two images to create novel new ones using GANs.
-- [Prisma](https://prisma-ai.com) - Turns photos into artworks using AI filters.
-- [Patternica](https://patternica.ai) - AI-powered pattern design tool.
-- [Punch Needle Generator](https://www.punchneedle.co.il/en) - AI-powered punch needle embroidery pattern generator with color-coded yarn maps. Generates patterns from text prompts or image uploads, exports PDF/PNG/SVG.
-- [Playform](https://playform.io) - AI tool for artists and creators.
-- [Deep Nostalgia](https://www.myheritage.com/deep-nostalgia) - Animates old photos using AI.
-- [Wombo Dream](https://www.wombo.art) - AI-powered art generator app.
-- [Pixray](https://pixray.com) - Text-to-image generation using AI.
-- [NeuralBlender](https://neuralblender.com) - Uses AI to blend images and concepts creatively.
-- [GANSpace](https://github.com/harskish/ganspace) - Discovering interpretable GAN controls.
-- [AI Logo Generator](https://www.ailogogenerator.org) - Free online AI logo creator that generates professional company, business, and brand logos.
-- [Caricature Maker](https://caricaturemaker.net/) - photo to caricature using AI.
-- [how pretty am I(https://howattractiveami.app/) - How Attractive am I - AI Beauty Score Test
-- [AI Virtual Staging](https://www.aivirtualstaging.net/) - AI powered virtual staging for real estate listings
-- [MyPicNow](https://www.mypicnow.com) - Generate studio-quality AI headshots of yourself. Perfect for LinkedIn, dating apps, and professional use.
-- [Nsketch AI](https://nsketch.ai) - AI image and video generation platform with 20+ models and ready-made templates for creators.
-- [Eye Type Detector](https://eyeshapedetector.app/) - Eye Shape Detector with AI|Finder eye shape
-- [Shortodella](https://shortodella.com) - AI graphics platform with a canvas editor for image generation, video creation, chat-based editing, and background removal. Free tier available.
-- [prompt-to-asset](https://github.com/MohamedAbdallah-14/prompt-to-asset) - MCP server that routes image generation prompts across 30+ models (Flux, DALL-E, Stable Diffusion, etc). Zero API key required for first run via free tiers. `npm install -g prompt-to-asset`.
-
-
----
-
-# Custom GPT Sites
-
-[🔝 Back to Top](#top)
-
-- [Twig](https://www.twig.so/) - Twig is an AI assistant that resolves customer issues instantly, supporting both users and support agents 24/7.
-- [AssistantHunt](https://assistanthunt.com) - Platform for finding AI-powered assistants.
-
----
-
-# AI Communities
-
-[🔝 Back to Top](#top)
-
-- [Build Club](https://www.buildclub.ai) - Global AI community and education platform
-
----
-
-# AI Comic & Storytelling
-
-[🔝 Back to Top](#top)
-
-- [Comicory](https://www.comicory.com) - AI comic generator that produces multi-panel stories with character consistency across frames.
-
----
-
-# Video Generation Tools
-
-[🔝 Back to Top](#top)
-
-This list includes a range of tools for AI-powered video generation, offering capabilities from video editing to creating entirely new video content with AI.
-
-
-- **[Seedance 2.0 (ByteDance)](https://seed.bytedance.com/en/seedance)** — Multimodal AI video generation model (text, image, video, audio)
-  - Supports **multi-shot cinematic video generation with native audio and scene control**
-  - Designed for **high-quality, controllable video workflows (Sora / Veo competitor)**  
-
-  - **Access / Platforms**:
-    - **ByteDance ecosystem**:
-      - CapCut (video editing integration)
-      - Doubao (AI assistant)
-      - Dreamina (creative tools)
-    - **API / Hosted access**:
-      - [FAL.ai (Seedance 2.0)](https://fal.ai/seedance-2.0)
-      - Enterprise / cloud deployments (limited availability)
-    - **Third-party integrations**:
-      - Artlist AI Toolkit
-      - Selected AI platforms (varies, often wrapped)
-
-  - **Notes**:
-    - Not fully open globally (limited rollout / controlled access)
-    - Many public “Seedance” sites are wrappers, not official endpoints
-
-- [Sora](https://www.sora.com) - AI video generation platform from OpenAI. RIP
-- [Synthesia](https://www.synthesia.io) - AI video generation platform.
-- [RunwayML](https://runwayml.com) - AI toolkit for artists and creators.
-- [Deep Video Portraits](https://www.graphics.stanford.edu/projects/deepvideo) - AI-driven facial reenactment in videos.
-- [Pictory](https://pictory.ai) - AI-powered video editing and creation.
-- [Lumen5](https://lumen5.com) - AI-driven video maker for businesses.
-- [Descript](https://www.descript.com) - Video editing and transcription.
-- [Rephrase.ai](https://www.rephrase.ai) - Create AI-generated videos.
-- [Deep Art Effects](https://www.deeparteffects.com) - AI video art generator.
-- [Elai.io](https://elai.io) - AI video builder with custom avatars.
-- [AI Video Enhancer](https://topazlabs.com/video-enhance-ai) - Enhance video quality using AI.
-- [GlitchAI](https://glitchai.com) - AI for video glitch effects.
-- [Kapwing AI Video Editor](https://www.kapwing.com) - Online AI video editor.
-- [Video Background Remover](https://videobackgroundremover.org) - Dedicated tool to remove video backgrounds without a green screen, with free no-watermark exports.
-- [Veed.io](https://www.veed.io) - AI video editing and subtitles.
-- [Fliki](https://fliki.ai) - Turn text to speech videos.
-- [Hour One](https://www.hourone.ai) - AI characters for video generation.
-- [InVideo](https://invideo.io) - Online video creator with AI.
-- [Rosebud AI](https://rosebud.ai) - Vibe coding platform for creating 3D games and interactive web apps with AI.
-- [AI Video Maker](https://www.animaker.com/ai-video-maker) - Animaker’s AI video maker.
-- [Vimeo Create](https://vimeo.com/create) - AI-driven video creation.
-- [Murf](https://murf.ai) - AI Voiceover & text to speech for videos.
-- [FlexClip](https://www.flexclip.com) - Easy-to-use AI video maker.
-- [Wisecut](https://www.wisecutvideo.com) - AI video editing with auto subtitles.
-- [Neural Love](https://neural.love) - AI for video restoration and enhancement.
-- [RendrFX](https://www.rendrfx.com) - AI-based online video maker.
-- [D-ID](https://www.d-id.com) - AI-driven video face animation.
-- [Wave.video](https://wave.video) - Video marketing platform.
-- [Nsketch AI](https://nsketch.ai) - AI video and image generation platform with 20+ models and ready-made templates for creators.
-- [AI Video Creator](https://www.aivideocreator.com) - Create videos with AI.
-- [Firework](https://firework.com) - Short video platform with AI.
-- [Videobolt](https://www.videobolt.net) - AI-assisted video maker.
-- [Promo.com](https://promo.com) - AI-driven video creation tool.
-- [ShortsKit.ai](https://shortskit.ai) - AI-powered platform for creating short-form videos
-- [MaxVideoAI](https://maxvideoai.com) - Multi-engine AI video generation hub (Sora, Veo, Wan, Kling, LTX…).
-- [TubePrompter](https://tubeprompter.com) - Free AI tool that converts YouTube, TikTok, and Instagram videos into optimized prompts for Sora, Veo, Midjourney, Runway Gen-3, Stable Diffusion, and other AI generators.
-- [ClipSpeedAI](https://clipspeed.ai) - AI-powered video clipping that automatically finds and extracts the best highlight moments from long-form videos for streamers and content creators.
-- [Shortodella](https://shortodella.com) - AI graphics platform with a canvas editor for image generation, video creation, chat-based editing, and background removal. Free tier available.
-- [HeyVid](https://heyvid.ai) - All-in-one AI video and image generator.
-- [UGCFast](https://ugcfast.ai) - AI UGC video ad generator with 300+ AI actors and 35+ languages, built for performance marketers shipping TikTok, Reels, and Meta ads.
-
----
-
-# Sound Generation Tools
-
-[🔝 Back to Top](#top)
-
-Explore AI in the realm of sound with these innovative tools designed for sound generation, editing, and manipulation.
-
-- [AIVA](https://www.aiva.ai) - AI music composition.
-- [Amper Music](https://www.ampermusic.com) - AI music creator.
-- [Landr](https://www.landr.com) - AI mastering and music creation.
-- [Mubert](https://mubert.com) - AI-driven generative music.
-- [Boomy](https://boomy.com) - Instantly create music with AI.
-- [Endel](https://endel.io) - AI for personalized soundscapes.
-- [Jukedeck](https://www.jukedeck.com) - Create unique music for videos.
-- [Melodrive](https://melodrive.com) - AI music composition software.
-- [Sonic Pi](https://sonic-pi.net) - The live coding music synth.
-- [Google Magenta](https://magenta.tensorflow.org) - AI and music research project.
-- [Ecrett Music](https://ecrettmusic.com) - AI music generator.
-- [Soundraw.io](https://soundraw.io) - AI music composer.
-- [NSynth Super](https://nsynthsuper.withgoogle.com) - AI experiment in sound.
-- [Humtap](https://www.humtap.com) - Make music with AI.
-- [Bronze](https://bronze.ai) - AI-driven music platform.
-- [Orb Composer](https://www.orb-composer.com) - AI-powered music composition.
-- [Soundful](https://www.soundful.com) - AI-driven sound and music generation.
-- [Amadeus Code](https://www.amadeuscode.com) - AI songwriting assistant.
-- [Bespoke Sounds](https://bespokesound.co) - Custom AI music solutions.
-- [Riffusion](https://riffusion.com) - AI-generated riffs and soundscapes.
-- [SoundAI](https://sound.ai) - AI for sound recognition and analysis.
-- [WaveAI](https://www.wave-ai.net) - AI-powered music creation.
-- [AI Music](https://aimusic.co.uk) - AI-driven adaptive music technology.
-- [Infinite Music](https://infinitemusic.io) - AI for generating endless music.
-- [Dadabots](https://dadabots.com) - AI for generating music.
-- [AI Mastering](https://aimastering.com) - AI-powered audio mastering.
-- [Loudly](https://loudly.com) - AI music studio and sound library.
-- [Audiolabs](https://audiolabs-erlangen.de) - AI and sound research lab.
-- [AI Music Generator](https://www.aimusicgenerator.com) - Generate music tracks with AI.
-- [SOUNDRAW](https://soundraw.io) - AI music composition for creators.
-
----
-
-# ♫ Music Generation Tools
-
-[🔝 Back to Top](#top)
-
-Discover the power of AI in music with these tools designed for generating, composing, and transforming music.
-
-- [AIVA](https://www.aiva.ai) - AI music composition platform.
-- [Amper Music](https://www.ampermusic.com) - Create music with AI.
-- [Jukedeck](https://www.jukedeck.com) - AI for creating unique music tracks.
-- [Mubert](https://mubert.com) - Generative music streaming.
-- [Boomy](https://boomy.com) - Instant music creation with AI.
-- [Ecrett Music](https://ecrettmusic.com) - AI music generator for videos.
-- [Humtap](https://www.humtap.com) - AI-driven music making.
-- [Sonic Pi](https://sonic-pi.net) - Live coding for music.
-- [Endel](https://endel.io) - Personalized sound environments.
-- [Melodrive](https://melodrive.com) - AI for interactive music.
-- [Google Magenta](https://magenta.tensorflow.org) - AI experiments in music.
-- [Soundraw.io](https://soundraw.io) - AI composer for creators.
-- [NSynth Super](https://nsynthsuper.withgoogle.com) - Experiment with sounds.
-- [Orb Composer](https://www.orb-composer.com) - AI for music composition.
-- [Bronze](https://bronze.ai) - Music platform powered by AI.
-- [Amadeus Code](https://www.amadeuscode.com) - AI songwriting tool.
-- [Infinite Music](https://infinitemusic.io) - AI for endless music streams.
-- [Bespoke Sounds](https://bespokesound.co) - Custom music solutions.
-- [AI Music Generator](https://www.aimusicgenerator.com) - Generate music with AI.
-- [WaveAI](https://www.wave-ai.net) - AI-assisted music creation.
-- [Landr](https://www.landr.com) - AI mastering and music services.
-- [Riffusion](https://riffusion.com) - AI for music riff generation.
-- [AI Music](https://aimusic.co.uk) - Adaptive music technology.
-- [Soundful](https://www.soundful.com) - AI music generation platform.
-- [Dadabots](https://dadabots.com) - AI-generated music streams.
-- [AI Mastering](https://aimastering.com) - Automated audio mastering.
-- [Loudly](https://loudly.com) - AI music studio.
-- [Boppy](https://boppy.me) - Free AI music generator — describe a song, AI writes lyrics and generates full audio. Any genre, no signup.
-- [Audiolabs](https://audiolabs-erlangen.de) - AI and music research.
-- [SOUNDRAW](https://soundraw.io) - AI music composition for videos.
-- [Lumen5](https://lumen5.com) - AI-driven music video maker.
-- [AceTagGen](https://acetaggen.com) - Free prompt builder for Suno AI. Structured dropdowns for mood, genre, instruments, and SFX that respect Suno's 200-char Style limit. Includes example library and quality score.
-- [HookGenius](https://hookgenius.app) - AI lyrics and style prompt generator for Suno. Produces copy-paste-ready hooks, song structures, and genre-tuned style tags with artist-style references.
-
----
-
-# Voice-Related AI Tools
-
-[🔝 Back to Top](#top)
-
-A selection of AI tools specialized in voice recognition, synthesis, and processing.
-
-1. [Descript](https://www.descript.com) - Advanced audio editing and transcription.
-2. [Murf AI](https://murf.ai) - AI voice generator for realistic voiceovers.
-3. [Resemble AI](https://www.resemble.ai) - Custom AI voice creation.
-4. [Sonantic](https://sonantic.io) - AI voice actors for lifelike performances.
-5. [Voicery](https://www.voicery.com) - Text-to-speech with natural-sounding voices.
-6. [Voctro Labs](https://www.voctrolabs.com) - Cutting-edge voice synthesis.
-7. [Lovo](https://www.lovo.ai) - AI voiceover and cloning platform.
-8. [Play.ht](https://play.ht) - AI voice generators for text-to-speech.
-9. [Speechify](https://www.speechify.com) - Text-to-speech for personal use.
-10. [Modulate](https://modulate.ai) - AI for voice skins and voice chat.
-11. [Replica Studios](https://replicastudios.com) - AI voice actors for games and VR.
-12. [WellSaid Labs](https://wellsaidlabs.com) - Studio-quality AI voice.
-13. [CereProc](https://www.cereproc.com) - Text-to-speech solutions with character.
-14. [Acapela Group](https://www.acapela-group.com) - Personalized digital voices.
-15. [Nuance](https://www.nuance.com) - AI-powered speech recognition.
-16. [ReadSpeaker](https://www.readspeaker.com) - Text-to-speech online.
-17. [iSpeech](https://www.ispeech.org) - High-quality text-to-speech and voice recognition.
-18. [Natural Readers](https://www.naturalreaders.com) - Online text-to-speech reader.
-19. [Balabolka](http://www.cross-plus-a.com/balabolka.htm) - Free text-to-speech software.
-20. [Voice Dream](https://www.voicedream.com) - Text-to-speech app for mobile devices.
-21. [ElevenLabs](https://elevenlabs.io) - State-of-the-art voice synthesis for realistic and customizable speech.
-22. [YobiYoba](https://www.yobiyoba.com/en/) - Yobiyoba.com delivers state-of-the-art automatic transcription with a powerful editor and pricing based solely on speech time.
-23. [CustomPod](https://custompod.io/) - Improve productivity by getting a personalized daily audio briefing on updates from your favorite sites/apps.
-24. [EKHOS AI](https://ekhos.ai/) - A powerful speech-to-text software that transcribes audio and video files, supports real-time recording and transcription, and includes a built-in proofreading editor.
-25. [Vocova](https://vocova.app) - AI-powered transcription supporting 100+ languages with speaker diarization and bilingual export.
-26. [voicetoinstrument.com](https://voicetoinstrument.com) - Convert voice to instrument tracks using AI for music production and audio content creation.
-27. [AnveVoice](https://anvevoice.app) - Voice AI agent for websites with agentic DOM actions — navigates pages, fills forms, clicks buttons autonomously. 50+ languages, <700ms latency, one-line embed. Free tier.
-28. [OpenQuack](https://github.com/larryxiao/openquack) - On-device voice dictation for macOS — transcribes a 5-minute clip in 2.8 s; noise-robust, paste at cursor. 99 languages, ~8 MB, no telemetry. MIT.
-
----
-
-# Media Enhancement AI Tools
-
-[🔝 Back to Top](#top)
-
-AI tools for enhancing media quality, such as upscaling images or videos, and specialized Adobe tools.
-
-1. [Adobe's Enhance Speech](https://www.adobe.com) - AI-powered tool for improving speech quality.
-2. [Fireflies.ai](https://fireflies.ai) - AI meeting assistant for note-taking and transcribing.
-3. [Topaz Labs](https://www.topazlabs.com) - AI software for image and video enhancement.
-4. [Remini](https://www.remini.ai) - Photo enhancing and restoration.
-5. [LetsEnhance](https://letsenhance.io) - AI-powered image upscaling.
-6. [Deep Art Effects](https://www.deeparteffects.com) - AI photo enhancement and art style application.
-7. [Gigapixel AI](https://www.topazlabs.com/gigapixel-ai) - Upscaling images using AI.
-8. [Pixlr](https://pixlr.com) - AI photo editing.
-9. [VEED.IO](https://www.veed.io) - Video editing and enhancing tools.
-10. [Pictory](https://pictory.ai) - AI-driven video creation and editing.
-11. [Flixier](https://flixier.com) - Improve video quality online.
-12. [Bigjpg](https://bigjpg.com) - AI image upscaling.
-13. [Waifu2x](https://waifu2x.udp.jp) - AI-driven image upscaling for anime-style art.
-14. [ImageUpscaler](https://imageupscaler.com) - Online image upscaling.
-15. [Davinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve/) - Video editing with AI features.
-16. [Deep Image](https://deep-image.ai) - Enhance image resolution with AI.
-17. [PhotoRefiner](https://photorefiner.com) - AI for photo improvement.
-18. [Neural Love](https://neural.love) - AI for video and photo enhancement.
-19. [AVCLabs Video Enhancer AI](https://www.avclabs.com/video-enhancer-ai) - Improve video quality using AI.
-20. [Cre8tiveAI](https://cre8tiveai.com) - AI for image quality enhancement.
-
----
-
-# AI Tools for Photo Editing
-
-[🔝 Back to Top](#top)
-
-A collection of AI-powered tools specifically designed for photo editing and enhancement.
-
-1. [Remove.bg](https://www.remove.bg) - Remove backgrounds from photos using AI.
-2. [Prisma](https://prisma-ai.com) - Turn photos into artworks.
-3. [FaceApp](https://www.faceapp.com) - AI-powered facial editing.
-4. [Lensa](https://lensa.ai) - AI photo editing for portraits.
-5. [Meitu](https://www.meitu.com) - Photo editing with AI beautification.
-6. [Photoleap by Lightricks](https://www.lightricks.com/photoleap) - Creative photo editing.
-7. [Adobe Photoshop Camera](https://www.adobe.com/products/photoshopcamera.html) - AI-driven photography app.
-8. [Fotor](https://www.fotor.com) - AI photo editor and design maker.
-9. [Deep Art Effects](https://www.deeparteffects.com) - Transform photos into art.
-10. [PhotoAI](https://photoai.app) - AI for various photo editing tasks.
-11. [Canva](https://www.canva.com) - AI-enhanced design and photo editing.
-12. [PicsArt](https://picsart.com) - Editing, collage making, and drawing.
-13. [Snapseed](https://snapseed.online) - Advanced photo editing app.
-14. [Polarr](https://www.polarr.com) - AI photo editor for creators.
-15. [BeFunky](https://www.befunky.com) - Photo editing and graphic design.
-16. [VSCO](https://www.vsco.co) - Photography and editing tools.
-17. [YouCam Makeup](https://www.perfectcorp.com/consumer/apps/ymk) - Makeup and beauty editor.
-18. [AirBrush](https://appairbrush.com) - Easy photo editor.
-19. [PhotoDirector](https://www.cyberlink.com/products/photodirector-photo-editing-software-365/overview_en_US.html) - Creative editing with AI style effects.
-20. [TouchRetouch](https://www.adva-soft.com/touchretouch/) - Remove objects from photos.
-21. [Igly](https://igly.ai) - AI image editor for background removal, replacement, upscale, restore, inpaint, and product-photo workflows.
-22. [PhotoRestore.ai](https://photorestore.ai) - AI-powered restoration of old and damaged photos — repairs scratches, fading, tears, and colorizes black-and-white images.
-
----
-
-## Tools for better image prompting
-
-[🔝 Back to Top](#top)
-
-1. [Midlibrary](https://midlibrary.io/) - A comprehensive resource for Midjourney image prompts.
-2. [AI Art ES](https://aiartes.com/reference) - Platform for exploring AI-generated art and references.
-3. [Google Docs Guide 1](https://docs.google.com/document/d/17VPu3U2qXthOpt2zWczFvf-AH6z37hxUbvEe1rJTsEc/edit#) - Detailed guide on image prompting strategies.
-4. [Google Docs Guide 2](https://docs.google.com/document/d/11WlzjBT0xRpQhP9tFMtxzd0q6ANIdHPUBkMV-YB043U/edit) - Additional insights on AI image generation.
-5. [Pro Prompting Tips on Reddit](https://www.reddit.com/r/midjourney/comments/vc9qhx/pro_prompting_tips/) - Community-shared pro tips for Midjourney.
-6. [Google Docs Guide 3](https://docs.google.com/document/d/e/2PACX-1vSIWlr5F6J4yv4jxazaXcZaI-F3MxCsnSq4jwoaO3vaEYC911v2N7JpDgjuhAUVYhq4VmA1SCjF3rdK/pub) - Advanced techniques for AI image generation.
-7. [MidJourney Styles and Keywords on GitHub](https://github.com/willwulfken/MidJourney-Styles-and-Keywords) - A GitHub repository with styles and keywords for Midjourney.
-8. [AI Teapot](https://rexwang8.github.io/resource/ai/teapot) - Resource for AI-related tools and references.
-9. [Google Spreadsheet for Midjourney](https://docs.google.com/spreadsheets/d/10i9Ip8tVSERAuMWbc6-H6BUFCoUGOQ91YzDvX--c4bk/edit#gid=0) - Spreadsheet with extensive Midjourney resources.
-10. [Paintings by Style on WikiArt](https://www.wikiart.org/en/paintings-by-style) - Visual art styles and paintings reference.
-11. [DALL-E Prompt Book](https://pitch.com/v/DALL-E-prompt-book-v1-tmd33y) - A collection of prompts for DALL-E image generation.
-12. [Midjourney Tips on Twitter](https://twitter.com/davidad/status/1551143240065228800) - Twitter thread with useful tips for Midjourney.
-13. [Noonshot for Midjourney](https://app.noonshot.com/midjourney) - Noonshot app with features for Midjourney.
-14. [Google Spreadsheet 2 for Midjourney](https://docs.google.com/spreadsheets/d/e/2PACX-1vQY7A8XI922SZhO0C91QExsjJGpR5la7jA1GoqZlUyLCMkkChTmIH-LzwBtFqB6stpRWZmDgwcahBlm/pubhtml#) - Another comprehensive spreadsheet for Midjourney resources.
-15. [Image-to-Text with Clip Interrogator](https://colab.research.google.com/github/pharmapsychotic/clip-interrogator/blob/main/clip_interrogator.ipynb#scrollTo=YQk0eemUrSC7) - A tool for converting images to descriptive text.
-16. [BLIP on Hugging Face](https://huggingface.co/spaces/Salesforce/BLIP) - Image-to-text conversion tool on Hugging Face.
-17. [OFA Image Caption on Hugging Face](https://huggingface.co/spaces/OFA-Sys/OFA-Image_Caption) - Image captioning tool based on Hugging Face's OFA system.
-18. [Clip Retrieval](https://rom1504.github.io/clip-retrieval/) - Image search and retrieval tool.
-19. [Midjourney Tips on Reddit](https://www.reddit.com/r/midjourney/comments/x5f3f4) - Reddit post with additional tips for Midjourney users.
-20. [Stable Diffusion Prompts on MPost](https://mpost.io/best-100-stable-diffusion-prompts-the-most-beautiful-ai-text-to-image-prompts/) - A list of 100 beautiful prompts for Stable Diffusion.
-21. [Top 50 Text-to-Image Prompts for AI Art Generators](https://mpost.io/top-50-text-to-image-prompts-for-ai-art-generators-midjourney-and-dall-e/) - Curated list of prompts for various AI art generators.
-22. [Stable Diffusion Guide on Reddit](https://www.reddit.com/r/StableDiffusion/comments/xcq819/dreamers_guide_to_getting_started_w_stable/) - A beginner's guide to getting started with Stable Diffusion.
-23. [SDUpdates on Rentry](https://rentry.org/sdupdates) - Updates and information about Stable Diffusion.
-24. [Generrated](https://generrated.com/) - A platform for exploring and creating AI-generated art.
-25. [Artist refference Spreadsheet](https://docs.google.com/spreadsheets/d/1h6H2CqjLdZMbLjlz6EHwemfO4fkIzAfWtjRAMSa2KHE/edit#gid=0) - A comprehensive Google Spreadsheet with refferences of artist styles
-26. [Midjourney Sref](https://sref-midjourney.com/) - A huge collection of 4700+ sref codes for Midjourney.
-
----
-
-# Sites with API Integration
-
-[🔝 Back to Top](#top)
-
-A selection of platforms offering API integration for various AI applications and functionalities.
-
-1. [OpenAI](https://openai.com) - API for accessing GPT-3 and other AI models.
-2. [IBM Watson](https://www.ibm.com/watson) - APIs for AI services in different domains.
-3. [Google Cloud AI](https://cloud.google.com/products/ai) - APIs for Google's AI services.
-4. [Microsoft Azure Cognitive Services](https://azure.microsoft.com/en-us/services/cognitive-services/) - AI APIs for speech, vision, and language.
-5. [Amazon Web Services AI](https://aws.amazon.com/machine-learning/ai-services/) - APIs for AWS's AI and machine learning services.
-6. [DeepAI](https://deepai.org) - APIs for various AI capabilities.
-7. [Algorithmia](https://algorithmia.com) - Marketplace for algorithms, including AI and ML.
-8. [Wit.ai](https://wit.ai) - Natural language processing API.
-9. [Clarifai](https://www.clarifai.com) - AI platform for computer vision and NLP.
-10. [TextRazor](https://www.textrazor.com) - Text analysis API using AI.
-
-- [Misread](https://misread.io) - AI communication scanner that detects gaslighting, manipulation, and 40+ toxic patterns in text messages and emails.
-11. [Aito.ai](https://aito.ai) - AI database and predictive APIs.
-12. [MonkeyLearn](https://monkeylearn.com) - Text analysis with AI API.
-13. [Rev.ai](https://www.rev.ai) - Speech recognition and transcription API.
-14. [Dialogflow](https://cloud.google.com/dialogflow) - Google's conversational AI API.
-15. [Rasa](https://rasa.com) - Open-source conversational AI API.
-16. [Sightengine](https://sightengine.com) - AI-driven image and video analysis API.
-17. [Repustate](https://www.repustate.com) - Sentiment analysis and text analytics API.
-18. [Nexmo API](https://www.vonage.com/communications-apis/) - APIs for messaging, voice, and phone verification.
-19. [Lobe](https://lobe.ai) - Build, train, and ship custom machine learning models using an easy visual interface.
-20. [ChatterOn](https://chatteron.io) - AI chatbot building platform with API.
-21. [YobiYoba](https://www.yobiyoba.com/en/) - The Yobiyoba API provides automatic transcription, real-time processing, audio-text alignment, and lexicon enhancement to enrich your audio transcriptions.
-22. [SkillBoss](https://skillboss.co) - Unified API gateway for 100+ AI models (Claude, GPT, Gemini, DeepSeek) plus image/video generation, payments, and infrastructure services. OpenAI-compatible.
-23. Many others support API integration too
-
----
-
-## AI-Powered Compilers and Code Assistants
-
-[🔝 Back to Top](#top)
-
-- [GitHub Copilot](https://copilot.github.com/) - AI pair programmer which suggests code snippets and entire functions in real-time.
-- [GoCodeo](https://www.gocodeo.com/) - AI agent for building full-stack apps in minutes.
-- [JetBrains Compose Multiplatform](https://www.jetbrains.com/lp/compose-multiplatform/) - AI-assisted code completion for Kotlin multiplatform development.
-- [MyVibe](https://www.myvibe.so) - Instant deployment for AI-coded projects via Claude Code.
-- [AppDeploy](https://appdeploy.ai) - Describe what you want to build to your favorite AI assistant, such as ChatGPT, Claude, or any other MCP client. AppDeploy deploys it, handles the frontend and backend services, and gives you a live URL.
-- [Tabnine](https://www.tabnine.com/) - AI code completion assistant for software developers, supporting multiple languages and IDEs.
-- [Kite](https://www.kite.com/) - AI coding assistant offering line-of-code completions and documentation.
-- [Codota](https://www.codota.com/) - AI tool for developers that predicts your next code segment.
-- [Intellicode](https://visualstudio.microsoft.com/services/intellicode/) - AI-assisted coding from Microsoft, available in Visual Studio.
-- [SourceAI](https://sourceai.dev/) - An AI-powered code generator that helps you write code faster.
-- [Steel Browser](https://github.com/steel-dev/steel-browser) - Open-source browser sandbox and automation infrastructure for AI agents and apps with session-backed workflows, screenshots, PDFs, proxies, and anti-bot tooling.
-- [unpkg.ai](https://unpkg.ai/) - AI-powered service that generates JavaScript modules with TypeScript signatures via URL for rapid prototyping.
-- [Poirot](https://github.com/LeonardoCardoso/Poirot) - A macOS app for browsing Claude Code sessions, exploring diffs, and re-running commands. Reads local transcripts, runs offline, open source.
-- [poorcoder](https://github.com/vgrichina/poorcoder) - Lightweight Bash scripts that enhance your terminal coding workflow with web-based AI assistants like Claude or Grok.
-- [AI Code Completion by DeepCode](https://www.deepcode.ai/) - AI-powered code review tool that learns from your codebase.
-- [Replit's Ghostwriter](https://replit.com/ghostwriter) - AI coding assistant that helps you write and debug code faster.
-- [Roundtable](https://github.com/askbudi/roundtable) - Zero-configuration MCP server that unifies multiple AI coding assistants (Claude Code, Cursor, Codex) through intelligent auto-discovery.
-- [Facebook's Aroma](https://research.fb.com/publications/aroma-code-to-code-search-and-recommendation/) - AI-based code-to-code search and recommendation tool.
-- [Codex by OpenAI](https://openai.com/blog/openai-codex/) - AI system that translates natural language to code, powered by GPT-3.
-- [Deep TabNine Local](https://www.tabnine.com/local) - Deep learning model running locally for code completion.
-- [Berrry](https://berrry.app) - AI-powered platform that transforms Twitter posts and Reddit content into functional web applications using code generation.
-- [Havoptic](https://havoptic.com/) - Free, open-source release tracker for AI coding tools. Aggregates changelogs from Cursor, Codex CLI, Gemini CLI, and more.
-- [BurnRate](https://getburnrate.io) - Local-first AI coding cost analytics. Tracks Claude Code, Cursor, Codex, Copilot, Windsurf, Cline, and Aider. Cost breakdowns, 23 optimization rules, rate limit monitoring, provider comparison, and PDF reports.
-- [Dorothy](https://github.com/Charlie85270/Dorothy) - Open-source desktop app to orchestrate multiple AI coding agents (Claude Code, Codex, Gemini) simultaneously with automations, Kanban management, and remote control.
-- [onUI](https://github.com/onllm-dev/onUI) - Open-source browser extension and MCP server for annotation-first UI pair programming with AI agents. Works with Claude Code, Cursor, Windsurf, Copilot. Chrome, Edge, Firefox. Free, GPL-3.0.
-- [Antigravity Link](https://github.com/cafeTechne/antigravity-link-extension) - VS Code extension that bridges mobile devices to Google's Antigravity IDE (a Claude-powered VS Code fork). Mirror active AI chat sessions on your phone, send messages, upload files, stop AI generation, and automate workflows via a local HTTP API or 9 MCP tools. Listed in the official MCP Registry.
-- [HeyTensor](https://heytensor.com) - Free browser-based PyTorch tensor shape calculator with 22 tools. Computes shapes through Conv, Linear, LSTM, and Transformer layers without running code. Includes architecture presets (LeNet, ResNet block, Transformer encoder) and a "paste error" mode for parsing PyTorch RuntimeErrors.
-- [OpenRabbit](https://github.com/aryanbrite/openrabbit) - Free, open-source, self-hosted AI GitHub PR reviewer that runs entirely in GitHub Actions.
-
----
-
-## LLM Ops
-
-[🔝 Back to Top](#top)
-
-- [Keywords AI](https://www.keywordsai.co/) - The enterprise-grade software to build, monitor, and improve your AI application. Keywords AI is a full-stack LLM engineering platform for developers and PMs.
-- [Helicone AI](https://www.helicone.ai/) - The open-source LLM observability for developers.
-- [LlamaIndex](https://github.com/run-llama/llama_index) - LlamaIndex is a data framework for your LLM applications
-- [Mem0](https://github.com/mem0ai/mem0) - The memory layer for Personalized AI
-- [Inferable](https://github.com/inferablehq/inferable) - Open-source managed agent runtime for distributed AI agents
-- [Gestell](https://gestell.ai) - Gestell takes your messy, unstructured data and turns it into organized, searchable databases so your AI can find answers quickly and accurately at any scale.
-- [Price Per Token](https://pricepertoken.com/) - Compare LLM API pricing across 300+ models from all major providers with token counters, cost calculators, and benchmark data.
-- [OmniRoute](https://github.com/diegosouzapw/OmniRoute) - Self-hostable AI gateway with 4-tier cascading fallback and multi-provider load balancing. Supports 200+ models across OpenAI, Anthropic, Google, and local providers.
-- [BlackVault](https://github.com/venkat22022202/black-vault) - Open-source proxy gateway for AI API keys. Generate proxy tokens for agents — BlackVault injects the real key server-side and forwards to OpenAI, Anthropic, Google AI, and Nebius AI. Kill a token for instant revocation.
-- [LochBot](https://lochbot.com) - Free browser-based prompt injection vulnerability checker. Analyzes LLM system prompts against 31 attack patterns (jailbreaks, role override, data exfiltration) and returns a security score with remediation guidance. No signup, runs client-side.
-- [PostMTA](https://postmta.com) - Enterprise email delivery platform built on KumoMTA. AI-powered deployment, 71+ REST APIs, DKIM/DMARC/BIMI, IP warmup automation. 10B+ emails/month.
-- [agenttrace](https://github.com/luoyuctl/agenttrace) - Open-source local TUI observability for AI coding agents. Tracks cost, tokens, latency, failures, health, anomalies, reports, and CI gates across Claude Code, Codex CLI, Gemini CLI, Aider, Cursor exports, and more.
-- [WhereMyTokens](https://github.com/jeongwookie/WhereMyTokens) - Open-source Windows tray app for real-time Claude Code usage monitoring. Tracks per-session tokens, cost, context window, and 5h/1w rate limits from local JSONL session files and Claude Code's statusLine hook.
-- [AIWatch](https://ai-watch.dev) - Open-source real-time status dashboard for 30 AI services (Claude, OpenAI, Gemini, Mistral, Groq, and more). AI-powered incident analysis via hybrid Gemma 4 + Claude Sonnet, early detection vs official status pages, reliability scoring, Discord/Slack webhooks. Stack: Cloudflare Workers + KV + Workers AI.
-- [Embedding Similarity Calculator](https://uatgpt.com/tools/embedding-similarity/) - Compute cosine, dot, Euclidean, Manhattan, and Hamming similarity between two vectors, with ANN algorithm recommendation (FLAT / HNSW / IVF+PQ) matched to corpus scale and recall targets.
-- [Credyt](https://credyt.ai) - Real-time monetization infrastructure for AI-native products. Credyt combines cost and profitability observabilty with usage-based monetization and a managed customer billing UX.
-- [KubeStellar Console](https://github.com/kubestellar/console) - Open-source multi-cluster Kubernetes dashboard with an MCP server (kc-agent) that enables AI coding agents to query and manage clusters via natural language. Integrates with 20+ CNCF projects for AI-assisted operations across edge and cloud.
-- [traceAI](https://github.com/future-agi/traceAI) - Open-source OpenTelemetry-native tracing framework for LLM and AI agent applications. Auto-instruments 20+ frameworks (OpenAI, Anthropic, LangChain, LlamaIndex, CrewAI, Bedrock).
-- [ai-evaluation](https://github.com/future-agi/ai-evaluation) - Open-source LLM evaluation framework with 50+ metrics, LLM-as-Judge, guardrail scanners (jailbreak, PII, injection), and AutoEval pipelines with CI/CD support.
-- [Future AGI](https://github.com/future-agi/future-agi) - Open-source self-hostable end-to-end LLMOps platform unifying tracing, evals, simulations, datasets, gateway, and guardrails.
----
-
-## 🛠️ GITHUB REPOS
-
----
-
-## Consumer AI Hardware
-
-[🔝 Back to Top](#top)
-
-**Make you're own research as some hardware on this list has recieved very mixed reviews**
-
-- **NVIDIA GPUs** - Consumer-grade GPUs such as the GeForce series, suitable for AI research, gaming, and deep learning projects, widely available for personal purchase.
-- **Google Coral USB Accelerator** - Designed for edge AI applications, this device brings Google's TPU technology to the USB form factor, making it compatible with Raspberry Pi and other single-board computers for fast, local inference.
-- **Intel Neural Compute Stick 2** - A plug-and-play USB device that accelerates deep learning inference on edge devices, compatible with a wide range of development kits and platforms.
-- **Raspberry Pi (with AI extensions like Google Coral)** - The Raspberry Pi itself, when combined with AI extensions such as the Google Coral USB Accelerator, becomes a powerful tool for AI projects at the edge.
-- **Jetson Nano Developer Kit** - NVIDIA's compact but powerful board designed for educators, hobbyists, and embedded developers to bring AI to the edge.
-- **Movidius Myriad X VPU** - The vision processing unit (VPU) by Intel, aimed at providing AI capabilities to edge devices, including drones, smart cameras, and more.
-- **AIY Projects by Google** - Do-it-yourself AI kits provided by Google, including the Voice Kit and Vision Kit, designed to introduce developers and hobbyists to AI concepts with Raspberry Pi.
-- **OpenMV Cam H7** - A small, low-power microcontroller board optimized for machine vision applications, making it suitable for a wide range of automation projects that require visual data processing.
-- **Luxonis DepthAI** - A platform combining depth sensing with AI capabilities, designed for real-time edge AI applications and available in various form factors including USB-connected devices.
-- **Humane AI Device** - An innovative wearable device integrating AI for real-time interaction and assistance, targeting consumer applications with a focus on human-computer interaction.
-- **Rabbit AI Accelerator** - Though specific details may vary, if available, this could refer to a compact, efficient AI accelerator designed for enhancing computational capabilities on consumer devices for AI tasks.
-- **Odroid-N2 with AI Core** - A powerful single-board computer that, when equipped with an AI Core module, can handle AI tasks and deep learning applications at the edge.
-- **Khadas VIM3** - A single-board computer that comes with an NPU (Neural Processing Unit) for AI and deep learning applications, suitable for developers and hobbyists interested in edge AI projects.
-- **Friend Mini AI Assistant by Friend.com** - A compact AI companion designed to sit on your desk or be used on the go. This device focuses on delivering real-time conversational AI, providing reminders, managing schedules, and acting as a "virtual friend."
-  - **Key Features**: Compact design, voice-activated interactions, friendly conversational AI, and integration with smart home devices. Pricing and availability vary.
-
-- **Jetson Orin Nano Developer Kit** - NVIDIA’s latest addition to the Jetson lineup, designed for AI and robotics projects that need more power than the Jetson Nano but remain in a small, compact form factor.
-  - **Key Features**: Supports AI model deployment, 8-core ARM CPU, 1024-core GPU, 32 TOPS AI performance, and compatible with popular machine learning frameworks. Priced around $199.
-
-- **Arduino Nicla Vision** - A small, vision-enabled AI board from Arduino, equipped with a powerful image sensor and edge AI capabilities. Designed for computer vision projects that require image detection and processing at the edge.
-  - **Key Features**: 2MP camera, motion sensor, environmental sensors, machine vision with Edge Impulse, and low power consumption. Priced around $115.
-
-- **Edge Impulse EON Tuner** - A software and hardware toolkit designed to help optimize machine learning models for low-power microcontrollers and edge devices. It integrates with compatible hardware to fine-tune models for specific IoT applications.
-  - **Key Features**: Model optimization for low-power use, compatibility with popular microcontrollers, and Edge Impulse integration for easy model deployment. Pricing varies by subscription.
-
-- **Xnor.ai AI2GO Module** - A highly efficient AI accelerator that can plug into Raspberry Pi and other SBCs, designed for low-power AI tasks like face recognition, object detection, and anomaly detection in IoT applications.
-  - **Key Features**: On-device inference for lightweight AI models, ultra-low power consumption, compatible with Raspberry Pi and similar devices. Pricing around $50.
-
-- **ESP32-S3 AI Module** - A new variant of the popular ESP32 series by Espressif, featuring improved AI and ML capabilities. Ideal for edge AI projects that need reliable, small-scale computing, such as image and voice recognition.
-  - **Key Features**: Dual-core processor, integrated AI instructions for machine learning, supports TinyML, and optimized for energy efficiency. Priced around $8–$10.
-
-- **Luxonis OAK-1 Pro** - An updated version of the OAK-1 with improved depth perception and AI processing, designed for projects that require high-performance machine vision and spatial analysis.
-  - **Key Features**: Onboard AI inference, 3D depth perception, color camera, Intel Myriad X VPU, and open-source SDK. Priced around $199.
-
-- **Himax WE-I Plus** - A tiny AI development board that includes a low-power AI processor for applications like face detection, wake word recognition, and gesture control.
-  - **Key Features**: Ultra-low power, image and audio processing, AI inference on-device, and suitable for always-on applications. Priced around $20.
-
-- **Kendryte K210 RISC-V AI Module** - A low-cost, RISC-V-based AI accelerator suitable for lightweight AI applications on the edge, like facial recognition, audio analysis, and gesture detection.
-  - **Key Features**: Dual-core RISC-V CPU, 0.5 TOPS of AI performance, neural network support, and ideal for IoT and wearable AI applications. Priced around $15–$25.
-
-- **Seeed Studio XIAO ESP32-S3 Sense** - A tiny microcontroller that integrates both image and audio processing capabilities in a form factor perfect for IoT applications.
-  - **Key Features**: Compact design, built-in microphone and camera, supports TinyML, and suitable for on-device machine learning applications. Priced around $13.
-
----
-
-## 💻 Software for Large Language Models
-
-[🔝 Back to Top](#top)
-
-This section covers some of the most advanced software platforms for working with large language models (LLMs), from popular web-based AI tools like ChatGPT and Claude to software that allows you to run LLMs locally on your machine. These tools are widely used for applications in content generation, programming assistance, and enterprise AI solutions.
-
-- **[ChatGPT](https://chat.openai.com/)** - Developed by OpenAI, ChatGPT is a powerful, cloud-based language model (GPT-4) known for its versatility in text generation, coding support, and conversational AI. It is available through OpenAI's web interface and API, making it accessible for both casual and professional users.
-
-- **[Claude](https://claude.ai/)** - Created by Anthropic, Claude is an advanced conversational AI that competes with ChatGPT in natural language understanding and can handle complex queries. Known for its ethical AI framework, Claude offers nuanced, safe, and reliable responses across a wide range of applications.
-
-- **[LM Studio](https://lmstudio.ai/)** - LM Studio provides a versatile environment for fine-tuning, deploying, and using language models. Ideal for developers and researchers, it supports running large language models on local hardware, making it a strong choice for custom model training and deployment without relying on cloud-based solutions.
-
-- **[LLaMA 2](https://ai.facebook.com/llama/)** - Meta’s open-source language model that can be run locally on powerful hardware setups. LLaMA 2 is designed for researchers and developers who need a customizable, open-source solution for tasks like natural language processing, content generation, and research.
-
-- **[Alpaca](https://crfm.stanford.edu/2023/03/13/alpaca.html)** - Developed by Stanford, Alpaca is an instruction-following model based on LLaMA, fine-tuned for improved performance on specific tasks. Alpaca can be deployed locally, allowing researchers to work with large language models offline for greater privacy and control.
-
-- **[Mistral](https://mistral.ai/)** - An open-weight model that competes with LLaMA, offering a balance between performance and efficiency. Mistral can run on local servers or personal hardware for high-performance, private deployment of language models.
-
-- **[GPT4All](https://gpt4all.io/)** - GPT4All offers a range of locally deployable language models that are specifically optimized to run on consumer-grade hardware. Ideal for users who want to run a high-quality LLM without relying on cloud services, GPT4All supports tasks like chatbots, content generation, and code assistance.
-
-- **[Vicuna](https://lmsys.org/blog/2023-03-30-vicuna/)** - A powerful open-source model fine-tuned from LLaMA, designed to be conversational and responsive, similar to ChatGPT. Vicuna is available for local deployment, allowing developers to create customized AI applications with private and secure local execution.
-
-- **[WizardLM](https://github.com/nlpxucan/WizardLM)** - WizardLM is a family of fine-tuned models based on open-source language models, optimized for instruction-following tasks. Known for its high-quality performance in natural language understanding and generation, WizardLM can be run on local servers.
-
-- **[OpenAssistant](https://open-assistant.io/)** - A community-driven project that provides open-source LLMs for various conversational tasks, similar to ChatGPT. OpenAssistant models can be deployed locally, giving developers full control over AI deployment and customization.
-
-- **[Text Generation Web UI](https://github.com/oobabooga/text-generation-webui)** - An open-source web-based interface for running and managing language models locally, with support for a range of models, including LLaMA, GPT-J, and others. This tool is popular for experimentation and customization of LLMs without relying on cloud infrastructure.
-
-- **[Dolly 2.0](https://www.databricks.com/blog/2023/04/12/dolly-v2-first-open-instruction-tuned-llm.html)** - Developed by Databricks, Dolly 2.0 is an open-source, instruction-tuned LLM that can be run locally, offering a cost-effective alternative for businesses looking for tailored solutions without recurring cloud costs.
-
-- **[Flan-T5](https://github.com/google-research/t5x)** - A variant of Google’s T5 model, fine-tuned with instruction-based learning (Flan). Flan-T5 is popular in the open-source community for various natural language processing tasks, and it can be deployed on local hardware for private usage.
-
-- **[Cerebras-GPT](https://www.cerebras.net/)** - Cerebras Systems provides open-source GPT models optimized for their AI-specific hardware. While designed for large-scale deployment, Cerebras-GPT models can also be run on specific compatible local setups, making it suitable for research or enterprise applications.
-
-
-## AI Tool Resources & Directories
-
-- **[StackBuilt](https://stackbuilt.co)** - Curated AI tool stacks and honest reviews for solopreneurs. No sponsored content, just tools that work.
-- **[AI Models Catalog](https://github.com/i-need-token/ai-models)** - Structured YAML catalog of 4,587+ AI models across 95 providers with pricing, context windows, modalities, and capabilities. First-party data with TypeScript types, Zod validation, interactive comparison tool, and 17 SEO pages for model discovery.
-- **[FastChat](https://github.com/lm-sys/FastChat)** - An open-source chat framework that supports running and fine-tuning large language models, including LLaMA, Vicuna, and other popular options. FastChat can be deployed locally for private, controlled conversational AI applications.
-- **[Slate](https://slateup.ai)** – AI-powered interactive learning platform. Generate a course on any topic and learn with AI classmates who ask questions, test your understanding, and adapt to your pace.
-- **[BestAIFor.com](https://bestaifor.com)** - A curated directory of the best AI tools and apps.
-- **[Awesome AI Startups](https://github.com/nowork-studio/awesome-ai-startups)** - A curated list of bootstrapped, pre-seed, and angel-funded AI products built by independent founders.
-
-- **[Gemini Omni Prompts](https://geminiomniprompts.org/)** - Source-cited prompt library for Google's Gemini Omni video model. Free, no signup.
-
----
-## SEO related tools
-- If your tool is related to SEO feel free to insert it here
-- **[Parse](https://parse.gl/)** - AI visibility analytics for tracking brand mentions, competitors, and cited sources across ChatGPT and Google AI Overviews.
-- **[PromptEden](https://www.prompteden.com)** - AEO (Answer Engine Optimization) monitoring. Tracks how ChatGPT, Claude, Gemini, Perplexity, Copilot, and Grok describe your brand and which competitors they recommend instead, across 9+ AI platforms refreshed daily.
-
-- [AI Visibility Monitor](https://github.com/WorkSmartAI-alt/ai-visibility-monitor) - Open-source Python toolkit that tracks whether ChatGPT, Claude, and Perplexity cite your site. MIT license, runs locally on your credentials.
-
----
-## Unsorted category
-This section introduces the latest AI tools that are gaining popularity and have not yet been widely featured in existing lists. Some of them very new
-
-- **[Figure AI](https://www.figure.ai/)** - (USA) A robotics company building general-purpose humanoid robots. Backed by major tech players like OpenAI and Microsoft, they are at the forefront of AI embodiment.
-- **[Cognition Labs](https://www.cognition-labs.com/)** - (USA) Creators of **Devin**, the first AI software engineer agent, designed to autonomously handle complex coding tasks from start to finish.
-- **[Luma Labs](https://lumalabs.ai/dream-machine)** - (USA) Creator of **Dream Machine**, a publicly accessible and highly popular text-to-video model that generates high-quality, coherent video clips.
-- **[Pika](https://pika.art/)** - (USA) A creative AI video platform that allows users to generate and edit videos in various styles from text and images. A direct competitor to Runway and Luma Labs.
-- **[ThreeDee AI 3D Generator](https://www.threedee.design/products/ai-3d-generator/)** - (EU) Generate 3D models from text prompts or a single image, with downloadable 3D output for creative and production workflows.
-- **[ThreeDee AI 3D Bust Maker](https://www.threedee.design/products/3d-bust-maker/)** - (EU) Generate printable 3D bust models from a single portrait photo in a browser-based workflow.
-- **[ElevenLabs](https://elevenlabs.io/)** - (UK/USA) The market leader in realistic AI voice generation, speech synthesis, and voice cloning. Their technology is known for its incredible quality and emotional range.
-- **[Leonardo Ai](https://leonardo.ai/)** - (UK) A full-stack platform for generating game assets, concept art, and other artistic visuals, offering fine-tuned models and a suite of creative tools.
-- **[Phind](https://www.phind.com/)** - (USA) An AI search engine specifically for developers that provides direct answers with code examples and context from across the web.
-- **[Ideogram](https://ideogram.ai/)** - (USA/Canada) A powerful AI image generator that excels at rendering coherent and creative text within the images it creates, often surpassing other models in typography.
-- **[AssemblyAI](https://www.assemblyai.com/)** - (USA) A leading API company for advanced Speech-to-Text, offering highly accurate transcription, summarization, and audio intelligence.
-- **[Ollama](https://ollama.com/)** - (USA) While an open-source project, it has become the standard for running and managing open-source LLMs like Llama 4 and Mistral locally on your own machine.
-- **[Haiper](https://haiper.ai/)** - (UK) An AI video generation tool focused on creating high-quality, engaging content with ease, quickly emerging as a strong competitor in the space.
-- **[CAJAL / PaperClaw](https://github.com/Agnuxo1/CAJAL)** - (Spain/International) Local AI for scientific paper generation with specialized 4B and 9B models. Features GGUF quantization, Ollama compatibility, and ranked #3 on scientific writing benchmarks. Open-source and designed for offline academic writing workflows.
-- **[Magic.dev](https://magic.dev/)** - (USA) A startup building an AI "coworker" for software engineers, designed to handle complex coding and engineering tasks.
-- **[Adapt or Die](https://adaptordie.io)** - (UK) Independent editorial covering agentic commerce, AI agents in ecommerce, and digital transformation. Sharp analysis, no AI slop.
-- **[AI Dev Toolkit](https://github.com/dohko04/awesome-ai-prompts-for-devs)** - 196 production-ready frameworks for AI engineering: multi-agent orchestration, MCP server configs, vibe coding workflows, RAG pipelines, and agentic deployment guides. 97 free samples available.
-- **[Overloop CLI](https://github.com/sortlist/overloop-cli)** - AI-powered outbound engine. Source 450M+ contacts, launch email + LinkedIn campaigns, manage conversations. JSON output, agent-native. `npm i -g overloop-cli`
-- **[Signals CLI](https://github.com/sortlist/signals-cli)** - Intent signal monitoring. Track LinkedIn engagers, keyword posters, job changers, funding events. JSON output for agent pipelines. `npm i -g signals-sortlist-cli`
-- **[Le Chat](https://chat.mistral.ai/)** - Mistral AI’s chatbot powered by **Mixtral-8x7B** and **Mistral 7B**, offering multilingual support and **coding capabilities**. Le Chat is optimized for **code generation, completion, and reasoning**, making it a strong competitor in AI-assisted development.
-- **[DeepSeek](https://deepseek.com/)** - A powerful AI platform offering **open-source LLMs** such as **DeepSeek-V3 (671B)** and **DeepSeek R1 (660B)**, along with **smaller models (1.5B, 7B, 14B)** for local deployment. It also features a **paid API** compatible with OpenAI's format, supporting **streaming and enterprise solutions**.
-- **[Qwen](https://chat.qwenlm.ai/)** - Alibaba’s **LLM series**, featuring **Qwen-72B**, **Qwen-14B**, and smaller variants optimized for **local inference**. Supports **multi-turn chat, code generation, and reasoning**, with API access for enterprise applications.
-- **[Replit](https://replit.com/)** - An AI-enhanced online **coding environment** with **Ghostwriter**, an **AI-powered coding assistant** for real-time **code suggestions, debugging, and completion**. Supports **multi-language development** in an interactive web-based IDE.
-- **[Cursor](https://www.cursor.com/)** - A **VS Code-inspired** AI-powered code editor that provides **real-time code suggestions, error detection, debugging assistance, and AI-generated explanations**. Built for **AI-first software development**.
-- **[Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam)** - A repository that offers tools to create deepfake videos using live camera input, providing real-time face-swapping capabilities.
-- **[Meta LLaMA 3.1 Models](https://github.com/meta-llama/llama-models)** - Official repository to use and implement LLaMA 3.1 models, Meta's state-of-the-art large language models.
-- **[Agent Zero](https://github.com/frdel/agent-zero)** - A repository for creating and managing autonomous AI agents with customizable goals and tasks.
-- **[Text Generation Web UI](https://github.com/oobabooga/text-generation-webui)** - A user-friendly web interface for running and interacting with text generation models, supporting a variety of models and configurations.
-- **[LM Studio](https://lmstudio.ai/)** - An AI platform providing a range of tools for language model fine-tuning, deployment, and usage.
-- **[Deforum Stable Diffusion](https://github.com/deforum-art/deforum-stable-diffusion)** - A repository for generating animations and high-quality visuals using stable diffusion models.
-- **[Stability AI](https://stability.ai/)** - The official website and hub for Stability AI, which offers a variety of AI-driven tools and models, particularly in image generation.
-- **[Stable Diffusion Web UI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)** - A popular web-based interface for running Stable Diffusion models, offering extensive features and customization options.
-- **[new.website](https://new.website)** - AI-powered website creation platform that builds beautiful websites in minutes with built-in forms, analytics, SEO optimization, and scalable hosting.
-- **[Perplexity AI](https://www.perplexity.ai/)** - A powerful AI tool for question answering and information retrieval, offering interactive and accurate results.
-- **[Dream Machine](https://lumalabs.ai/dream-machine)** – Free and public **text-to-video model** from Luma AI. Create high-quality, coherent video clips from simple text or image prompts.
-- **[Metorial](https://metorial.com)** - Connect AI agents to 600+ integrations with a single interface - OAuth, scaling, and monitoring included
-- **[RegexAI](https://regexai-six.vercel.app/)** - An AI-powered regex pattern generator that creates regular expressions from plain English descriptions with instant testing.
-- **[CronAI](https://cronai-nu.vercel.app/)** - An AI-powered cron expression generator that converts natural language scheduling descriptions into valid cron syntax instantly.
-- **[MidJourney](https://midjourney.com/)** – One of the most advanced tools for **AI-generated artistic images**, accessible via their site and Discord. Known for its unique stylization and creativity.
-- [FontVibe](https://fontvibe.ai) - AI text effect generator with 100+ styles (neon, glitch, 3D bold, Viking, cyberpunk, and more). Outputs high-resolution PNG with optional transparent background.
-- **[Perplexity AI](https://www.perplexity.ai/)** – AI-powered **search and research assistant** offering accurate answers with cited sources. Ideal for knowledge exploration, technical lookups, and learning.
-  - Features include: real-time web access, custom threads, file + URL analysis, and pro-level citation support.
-  - **Pro plan** offers Claude 4, GPT-5, and other premium model access.
-
-- **[Runway ML](https://runwayml.com/)** - A creative suite for generating, editing, and manipulating media using AI, popular for video and content creation.
-- **[Deep Dream Generator](https://deepdreamgenerator.com/)** - An online tool for creating surreal images using deep neural networks, allowing for unique and artistic effects.
-- **[Synthesia](https://www.synthesia.io/)** - AI video creation platform that allows you to create professional videos with AI avatars, perfect for business presentations.
-- **[Tome AI](https://beta.tome.app/)** - AI-powered storytelling tool that helps in creating dynamic narratives with text, images, and video integrations.
-- **[Pictory](https://pictory.ai/)** - AI tool that converts long-form content, like blog posts, into engaging short-form videos.
-- **[Descript](https://www.descript.com/)** - An AI-driven tool for audio and video editing, known for its powerful transcription and editing capabilities.
-- **[Rephrase.ai](https://www.rephrase.ai/)** - AI-powered platform for creating hyper-personalized videos using deepfake technology, primarily used in marketing.
-- **[Lumen5](https://lumen5.com/)** - A video creation tool that uses AI to transform blog posts and articles into engaging videos automatically.
-- **[Murph AI](https://www.murph.ai/)** - An AI-powered voiceover tool that provides realistic voices for videos, podcasts, and presentations.
-- **[Beautiful.ai](https://www.beautiful.ai/)** - An AI-powered presentation tool that automates the design process, helping you create beautiful slides effortlessly.
-- **[CopySmith](https://www.copysmith.ai/)** - An AI tool focused on generating high-quality marketing copy, ad campaigns, and product descriptions.
-- **[Notion AI](https://www.notion.so/product/ai)** - AI-powered writing assistant integrated into Notion, enhancing productivity by helping with content creation and organization.
-- **[Deep Nostalgia](https://www.myheritage.com/deep-nostalgia)** - AI tool by MyHeritage that animates old photos, bringing historical family images to life.
-- **[Scribe AI](https://scribehow.com/)** - An AI tool that automatically generates process documentation, making it easier to create SOPs and training materials.
-- **[D-ID](https://www.d-id.com/)** - A creative AI tool specializing in creating animated videos and images from still photos using advanced deep learning techniques.
-- **[Regie.ai](https://www.regie.ai/)** - AI writing tool specifically designed for sales teams to automate and enhance email campaigns and sales communications.
-- **[Pixray](https://pixray.github.io/)** - A text-to-image AI generator that offers customization and unique art styles, perfect for artists and creators.
-- **[Scenario GG](https://www.scenario.gg/)** - AI platform tailored for game developers to create custom assets and environments using generative models.
-- **[Durable](https://durable.co/)** - AI-powered website builder that can create a functional website in under a minute, focusing on simplicity and speed.
-- **[Typeface](https://typeface.ai/)** - An AI-driven branding and design tool that helps create unique fonts and typographic designs.
-- **[BrightBot](https://brightbot.com/)** - AI chatbot builder for customer support and engagement, offering deep customization and integration options.
-- **[Beautifulsoup](https://www.crummy.com/software/BeautifulSoup/)** - While not new, it's a powerful Python library for web scraping that has gained renewed interest due to AI-driven data processing needs.
-- **[Riverside.fm](https://riverside.fm/)** - AI-powered platform for recording studio-quality podcasts and videos remotely, with features like real-time transcriptions and easy editing.
-- **[Suno](https://suno.com/)** - A cutting-edge AI tool focused on transforming music creation with advanced deep learning models for audio generation and enhancement.
-- **[AI or Not](https://www.aiornot.com/)** - An AI-driven tool that helps users determine whether a given piece of content was created by a human or an AI, enhancing transparency in content creation.
-- - **[Onranko](https://www.onranko.com/)** - 400+ free AL tools and AI SEO Agents for digital marketing.
-- **[Udio](https://www.udio.com/)** - An AI-powered platform designed to simplify and innovate audio editing and production, making high-quality audio accessible to everyone.
-- **[Taskade](https://github.com/taskade/taskade)** - Open-source AI-native workspace to build apps, deploy AI agents, and automate workflows.
-- **[AI Boost](https://boost.pictures/)** - All-in-one service for creating and editing images with AI: upscale images, swap faces, generate new visuals and avatars, try on outfits, reshape body contours, change backgrounds, retouch faces, and even test out tattoos.
-- **[Serplux](https://serplux.com/)** - 400+ free AL tools and AI SEO Agents for digital marketing.
-- **[Waldium](https://waldium.com)** - AI-powered blogs to help ChatGPT/Claude/Perplexity cite your product.
-- **[RankingRider](https://www.rankingrider.com)** - AI-powered bulk SEO optimization for Shopify products via CSV.
-- **[LLM Optimizer](https://llmopt.metavert.io)** - AI brand visibility tool (like SEO for LLMs, or GEO). Measures how ChatGPT, Claude, Gemini, and Perplexity cite and recommend your brand with composite AI Visibility Scores, per-dimension analysis, and prioritized optimization recommendations.
-- **[GEOScore](https://geoscoreai.com)** - AI search visibility scanner that checks how your website performs in AI search engines (ChatGPT, Perplexity, Gemini). Runs 11 technical checks for generative engine optimization (GEO).
-- **[AuditZap](https://auditzap.io/)** - AI-powered website audit tool that runs 24 automated checks across SEO, performance, and site health, then generates code-level fix instructions ranked by revenue impact.
-- Cited By AI® - Block-level AI citation auditing platform using the Citation Probability Score® (CPS®) framework. Scores content across 5 pillars to predict citation probability in ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews. Free CPS® Lite checker via MCP. - [citedbyai.info](https://citedbyai.info)
-- **[Evaligo](https://www.evaligo.com)** - Visual no-code AI workflow builder for SEO, marketing, and sales teams. Drag-and-drop agentic AI workflows with 100+ templates, prompt testing across GPT/Claude/Gemini, and one-click deployment as APIs or embeddable apps. Free tier available.
-- **[DoaCam](https://doacam.com)** - AI video companion with a 3D avatar that sees you through your camera, talks in real time, and remembers every conversation. Runs in browser.
-- **[AgentReady](https://agentready.site)** - AI readiness scanner that scores any website on 8 factors (llms.txt, ai.txt, schema markup, MCP protocol, bot accessibility, and more). Provides actionable recommendations, industry benchmarks, and a free public API for AI agent compatibility scoring.
-- **[KeepRule](https://keeprule.com)** - AI-powered investment discipline platform that tracks principles from 26 legendary investors including Buffett, Munger, and Dalio. Features scenario analysis, psychological tests, and personalized investment coaching.
-- **[toprank](https://github.com/nowork-studio/toprank)** - Open-source (MIT) Claude Code plugin with 9 SEO and Google Ads skills. Pulls real Google Search Console, PageSpeed Insights, and Google Ads API data, audits traffic and wasted ad spend, rewrites meta tags, generates JSON-LD schema markup, and ships the fixes directly to source or CMS (WordPress, Strapi, Contentful, Ghost).
-- **[HandyAI](https://handyai.tools)** – Free single-purpose tools for LLM developers: a token counter and an API cost calculator across Claude, GPT, and Gemini. Runs client-side, no signup.
-- **[AnySlide](https://anyslide.app)** - AI slide deck generator with two engines: HTML inline-editable web slides and gpt-image-2 full-image rendering with native Chinese, Japanese, and Korean text support. 38 templates, 8 niche presets, 60 free credits at signup.
-
-
----
-<p align="center">
-  <a href="https://www.star-history.com/?repos=eudk/awesome-ai-tools&type=date&legend=top-left">
-    <img src="https://api.star-history.com/chart?repos=eudk/awesome-ai-tools&type=date&legend=top-left" alt="Star History Chart" />
-  </a>
-</p>
+- [MyFaceWhen](https://apps.apple.com/app/apple-store/id6443700946) — Create a spectacular selfie with a simple text description! Just snap a selfie, select your face, write a text description of the image you want to get, and the app will take care of the rest!
+- [Not Me Netlify](https://not-me.netlify.app/) — Generate unique portraits of yourself using artificial intelligence. Browse millions of styles or create your own. Unlimited generations.
+- [Omniverse Audio2Face](https://www.nvidia.com/en-us/omniverse/apps/audio2face/) — AI-powered application that generates expressive facial animation from just an audio source.
+- [Pandora Avatars](https://socialbook.io/ai-avatar) — Unleash your creativity with the power of Pandora Aavatars
+- [Partly](https://www.partly.ai/) — Transform your photos into works of art with the help of AI magic!
+- [Pfpmaker](https://pfpmaker.com/) — Create a perfect profile picture for all your social media profiles and instantly get more likes and interactions. Remove the background and edit for free
+- [PhotoLeaf](https://photoleaf.ai/) — Create your AI-generated social media pictures
+- [Pictureperfect](https://pictureperfect.ai/) — Get creative and design your own personalized avatar with the help of AI technology. Simply upload a photo and our system will generate a unique avatar that represents you. Share your picture perfect avatar with friends and family on social media and let your creativity shine!
+- [pixificial](https://www.pixificial.com/) — machine generated art and stock photos
+- [Portrait by Vana](https://portrait.vana.com/) — “Portrait” by Vana is a generative art studio that can create self-portraits of you in infinite styles.
+- [Posed](https://posed.ai/) — Upload your pictures and let our AI create stunning high-quality portraits in a wide range of styles that look just like you.
+- [Proface](https://avatarize.club/proface) — Create High Quality AI-Generated Professional photos
+- [Profile Picture](https://profilepicture.me/) — Profile Picture Art
+- [ProPix](https://apps.apple.com/us/app/profileprofile/id1636884362) — Want a stunning profile photo that makes you stand out from the crowd, with unique, trendy, stylish, awesome designs.
+- [ReflectMe](https://reflectme.art/) — See yourself in a way you never have before! Generate your AI avatars, AI photos, AI photographies, profile pictures, LinkedIn professional profile photos, using artificial intelligence! Built on Stable Diffusion and Dreambooth.
+- [Roast Dating](https://roast.dating/photoshoot) — Get professional photos for Tinder, Bumble, Hinge. Directly from your couch, without paying hundreds in photoshoots.
+- [SnapshotAI](https://snapshotai.com/) — Create your own AI-generated images
+- [Tryitonai](https://www.tryitonai.com/) — Get professional studio quality headshots generated in less than 24hrs! Perfect for LinkedIn, social, team and dating photos.
+
+<a id="category-12"></a>
+## 🎙 Audio & Voice
+
+- [Adobe Podcast](https://www.magictools.online/audio/adobepodcast) — AI-powered audio recording and editing, all in the web
+- [Adobe Speech Enhancer](https://podcast.adobe.com/enhance) — This AI audio filter improves spoken audio to make it sound like it was recorded in a soundproofed studio.
+- [Aiva](https://www.aiva.ai/) — AIVA, the Artificial Intelligence music composer that creates original & personalized music for your projects.
+- [Altered](https://www.altered.ai/) — Altered Studio's unique technology allows you to change your voice to any of its carefully curated AI voices to create compelling professional voice-driven performances.
+- [Audio Strip](https://www.audiostrip.co.uk/) — Remove or isolate vocals from any song for free using AI and Deep Learning
+- [audyo.ai](https://www.audyo.ai/) — Create audio like writing a doc. Edit words not waveforms, switch speakers, and tweak pronunciations with phonetics. No mic, no studio, just human-quality audio in minutes that's ready to download, upload, and share anywhere and everywhere. Get started today for free.
+- [Boomy](https://boomy.com/) — Create original songs in seconds, even if you've never made music before.
+- [Cleanvoice AI](https://cleanvoice.ai/) — Removes filler sounds (uh’s, um’s), mouth sounds (Ex. Lip-smacking) and stuttering from your podcast or audio recording.
+- [Clip](https://www.clip.audio/) — AI audio search engine
+- [Coqui](https://coqui.ai/) — Coqui, Freeing Speech.
+- [Descript](https://www.descript.com/) — Create a text to speech model of your voice. Try a live demo.
+- [echowin](https://echo.win/) — Automate Incoming Calls With AI.
+- [Emergent Drums](https://audialab.com/) — Generate unique drum samples using artificial intelligence.
+- [Endel](https://endel.io/) — Personalized soundscapes to help you focus, relax, and sleep. Backed by neuroscience.
+- [GetSound.ai](https://www.getsound.ai/) — Create infinite and non-repeating ambient & soundscape music in real-time based on your surroundings, weather, location, and time of day help you Improve your wellness and relaxation, focus, or set a tone for any space.
+- [Harmonai](https://www.harmonai.org/) — Open-source generative audio tools to make music production more accessible and fun for everyone
+- [Melville](https://usemelville.com/) — Save time and money by letting Melville write everything you need for your podcast episodes.
+- [MetaVoice Studio](https://studio.themetavoice.xyz/) — Studio quality voice overs with AI in one-click. Create multiple characters & enhance your videos with voices optimised for maximum engagement.
+- [Mubert](https://mubert.com/) — Royalty-free music ecosystem for content creators, brands and developers.
+- [Nonoisy](https://www.nonoisy.com/) — AI for podcast audio editing
+- [Podcast.ai](https://podcast.ai/) — The AI-generated podcast.
+- [Podcastle](https://podcastle.ai/) — Podcastle is the simplest way to create professional-quality podcasts. Record, edit, transcribe, and export your content with the power of AI, in an intuitive web-based platform.
+- [Podsqueeze](https://podsqueeze.com/) — Podsqueeze is an AI-powered tool that enables you to effortlessly repurpose your podcast content. With just a single click, it generates shownotes, newsletter, catchy titles, engaging tweets, social media posts and more.
+- [Replica](https://replicastudios.com/) — Synthesize AI voice for your creative projects. Create naturally expressive voice performances with a Replica Voice.
+- [Replicastudios](https://www.replicastudios.com/) — Create naturally expressive voice performances with a Replica Voice.
+- [Snipd Podcast Summaries](https://www.snipd.com/ai-podcast-summaries) — Read or listen to key insights from a podcast episode with AI-generated summaries in audio and text form, created by the Snipd app.
+- [Soundful](https://www.soundful.com/) — Generative AI-solution for music offering royalty-free music for content producers.
+- [Splashmusic](https://www.splashmusic.com/) — Bringing the joy of music making to everyone
+- [Steno](https://steno.ai/) — Discover, reference, and read along as you listen.
+- [Stork: ChatGPT for Teams](https://www.stork.ai/) — ChatGPT AI Assisted Work Collaboration Platform for Teams. Stork helps teams improve communications and productivity. It is a Business Messenger for Hybrid & Remote Teams that Records and Transcribes All Meetings and Calls automatically. Made for asynchronous post pandemic world and assisted by artificial intelligence.
+- [Tapesearch](https://www.tapesearch.com/) — Tapesearch is a search engine to quickly search podcast transcripts generated by AI. Download transcripts for your favourite podcasts today.
+- [Verb Art](https://verb.art/) — World first voice-to-art AI generator
+- [Vocads Survey](https://www.vocads.com/) — Survey reinvented by voice Companies lack responses & engagement on their surveys. Vocads reinvents survey experience, through VOICE conversation with an AI. GET STARTED TRY A LIVE DEMO Customer voice survey Get real, honest and complete answers from your customers. Quick to fill surveys collecting richer data. Better adjust your strategy. Retain clients with this
+- [Voice AI](https://voice.ai/) — Download our A.I driven Voice Changer Software to use with Phone Calls, Video or Streaming. Voice filter Synthesizes your Voice in Real Time. Choose Voice Universe Voices, effects or Clone any Voice.
+- [Voicemod](https://www.voicemod.net/) — A voice transformer and modifier with effects that makes you sound like a girl or a robot.
+- [Whisper](https://github.com/openai/whisper/) — General-purpose speech recognition model.
+- [Whisper to Stable Diffusion](https://huggingface.co/spaces/fffiloni/whisper-to-stable-diffusion) — Discover amazing ML apps made by the community
+- [Wzrd.ai](https://wzrd.ai/) — WZRD is an AI music visualizer. It augments your audio with immersive video powered by artificial intelligence.
+- [AI Creator Circle](https://saasaitools.com/go/aicreatorcircleweb) — A community for AI & ChatGPT creatives with 95,000+ members
+- [Beatoven](https://www.beatoven.ai/) — Create AI-generated music for videos & podcasts based on mood.
+- [HeyGen](https://app.heygen.com/guest/home) — HeyGen's AI technology enables you to create engaging and personalized videos at scale, using 100+ realistic avatars in 40+ languages
+- [Freepik](https://www.freepik.com/) — Unlock boundless creativity at Freepik! Explore a wealth of top-notch photos, vectors, videos, and mockups all in one place. Find
+- [Visla](https://www.visla.us/) — Visla is your video storytelling companion, an AI-powered platform that simplifies recording, editing, and sharing high-quality videos for teams and
+- [Kreado AI](https://kreadoai.com/) — Kreado AI, an extraordinary multilingual AI video creator, enables you to effortlessly transform text or keywords into captivating oral videos
+- [Soul Machines](https://www.soulmachines.com/) — Embark on a mesmerizing journey where Soul Machines merges AI, metaverse, and digital celebrities. Witness the extraordinary infusion of GPT
+- [voicetoinstrument.com](https://voicetoinstrument.com) — Convert voice to instrumental tracks using AI
+- [AnveVoice](https://anvevoice.app) — Voice AI agent for websites with agentic DOM actions, MCP support, 50+ languages, <700ms latency. Free tier available.
+
+<a id="category-13"></a>
+## 🤝 Team & Work
+
+- [AI Lawyer](https://ailawyer.pro/) — Say goodbye to expensive consultations, long waits for appointments, and confusing legal texts. With the AI-lawyer platform, you can get expert legal advice and document creation/summarizing/comparison tools anytime, anywhere. Our user-friendly interface speaks plain language, so you don't have to be a legal expert to understand your rights and obligations.
+- [Anya (law) by Astria](https://law.withastria.com/) — Discover Anya, the advanced AI designed for law practices by Astria AI. Improve efficiency, reduce costs, & make better decisions with legal document analysis & expert advice.
+- [Athena](https://www.apac.ai/) — Advancing Humanity.
+- [AutoRegex](https://www.autoregex.xyz/) — Converting plain english to RegEx with Natural Language Processing
+- [Bardeen](https://www.bardeen.ai/) — Bardeen is an automation app to replace your repetitive tasks with a single shortcut and control your web apps from anywhere. Explore our integrations with your favorite apps and hundreds of pre-built playbooks that help you stay in the flow.
+- [Botsheets](https://www.botsheets.com/) — Automatically turn chats into spreadsheets with AI. Let AI automatically find actionable data in your customer conversations and write it to a Google Sheet for you.
+- [Cogram](https://www.cogram.com/) — Cogram uses artificial intelligence to create high-quality meeting minutes and propose action items
+- [DeepL](https://www.deepl.com/) — Translate texts & full document files instantly. Accurate translations for individuals and Teams. Millions translate with DeepL every day.
+- [Elephas](https://elephas.app/) — Save hours on tedious writing, tailored for busy professionals and marketers.
+- [Excelformularizer](https://excelformularizer.com/) — Just type in your instructions and receive the generated functions from us in seconds for free
+- [Fireflies](https://fireflies.ai/) — Fireflies.ai helps your team record, transcribe, search, and analyze voice conversations.
+- [Formula Dog](https://formula.dog/) — Transform your text instructions into Excel formulas or VBA Code in seconds with the help of AI.
+- [Formulagod](https://www.formulagod.ai/) — Formula God: Talk to Google Sheets with AI
+- [GPTChat](https://gptchat.carrd.co/) — Slack app for quickly asking Open AI to do anything
+- [Hints](https://hints.so/) — Focus on work, not data input
+- [Ipso AI](https://ipso.ai/) — AI-powered calendar management
+- [Jamie](https://www.meetjamie.ai/) — jamie is an AI assistant that creates summaries of meetings in business-writing quality within seconds. Try now and convince yourself of the magic experience.
+- [Levity](https://levity.ai/) — Train your own AI on documents, images, or text data to perform daily, repetitive tasks so your team can reach the next level of productivity. No code required.
+- [Mem](https://get.mem.ai/) — Let AI organize your team’s work—from meeting notes, projects, to knowledge bases. All instantly searchable and readily discoverable.
+- [Neural Formula](https://www.neuralformula.com/) — Spreadsheet formula AI generator for Excel and Google Sheets. Generate excel sheet formulas in seconds with the help of AI.
+- [Relayed](https://relayed.ai/) — Relayed helps teams conquer remote work, busy schedules and meeting fatigue.
+- [ReleaseNote](https://releasenote.ai/) — Releasenote.ai makes it super easy to create engaging release notes - list down your features, and let our GPT-3-powered tool write your first draft.
+- [Sheet+](https://sheetplus.ai/) — Generate Google Sheets & Excel formulas from text, convert formulas into simple explanations, debug formulas, and more.
+- [SheetGod](https://www.boloforms.com/sheetgod/) — If you need help with Excel formulas, our free Excel Formulas Generator can help. With just a few clicks, you can create custom formulas for any situation.
+- [Sheriff](https://heysheriff.com/) — Sheriff - the Slack bot that help you save time with rotating rosters and AI language understanding
+- [Suki](https://www.suki.ai/) — Suki is an AI-powered voice assistant that lifts the administrative burden from clinicians, so they have time to focus on what matters - patient care.
+- [Superflows](https://www.superflows.ai/) — Organise your gmail inbox and reply with intelligently written emails in one click.
+- [Tactiq](https://tactiq.io/) — Tactiq is the Chrome extension that automatically transcribes Google Meet, Zoom, and MS Teams meetings in real-time and use GPT-3 Open AI to generate meeting summary, action items and the next meeting agenda. Over 300'000 downloads and hundreds of reviews. Try it now. Install the Chrome extension for free!
+- [Taskade](https://taskade.com/) — AI-native workspace platform to build apps, deploy AI agents, and automate workflows with 100+ integrations. Features real-time collaboration, project management, and an open API for developers.
+- [Traq.ai](https://www.traq.ai/) — AI that records and transcribes sales calls and takes notes. Informs what buyers care about, the competitors, and obstacles in the way. It helps you win more business.
+- [Versational](https://www.versational.ai/) — Turn conversations into actions with Conversation Intelligence! Compress 1-hour meetings into 6 minutes of insights. Auto-export tasks to CRM, 1-click AI writes emails and summaries in any template. Make coaching easier with the latest behavioral science metrics.
+- [Vowel](https://www.vowel.com/features/automated-meeting-summaries) — Try automated meeting summaries (powered by AI) in Vowel! Cut down on admin time, catch up on missed meetings, and keep everyone on the same page.
+
+<a id="category-14"></a>
+## 📱 Social Media
+
+- [AdCreative](https://www.adcreative.ai/) — Artificial Intelligence powered ad creative and banner generator for better conversion rates.
+- [AI Content Generator](https://yep.so/p/ai-content-generator) — Generate social media posts in seconds using the AI
+- [AI Writer by Picsart](https://tools.picsart.com/text/ai-writer/) — AI Writer generates premium quality written content for social media, marketing, advertising, and more. All for free.
+- [Altera AI](https://www.altera.ai/) — Engage LinkedIn leads with AI comments, inMails and posts
+- [BrandBastion Lite](https://www.brandbastion.com/lite/) — Easily monitor and manage all your social media conversations with BrandBastion Lite. Our AI simplifies comment management by analyzing sentiment, detecting spam and hate speech, and identifying the messages that require a response from your brand.
+- [Camira](https://www.camira.ai/) — CAMIRA is an all-in-one AI-powered platform designed specifically for content creators, photographers, and videographers. With a wide range of features, including AI-generated ideas, AI chat assistance, AI image generators, AI location scout, and much more, CAMIRA streamlines the content creation process and elevates the end result. Whether you're looking to generate unique ideas, save time on marketing materials, or produce professional-grade content, CAMIRA is the perfect solution. Try it for free today.
+- [Caption-spark](https://www.buildai.space/app/caption-spark) — Find the next inspirational captions for your next insta post and amaze the world! Submit post topic (e.g life)
+- [ContentIn](https://contentin.io/) — Beat the blank page every time and build your personal brand with ease to finally become the thought leader in your niche.
+- [Contlo.ai](https://contlo.ai/) — Contlo.ai is a first of its kind AI marketer. With a conversational UI, you can manage all your marketing needs through a single chat interface. This innovative tool offers end-to-end campaign management, customer segmentation in plain English, predictive analytics, social media management, and SEO-optimized content creation.
+- [DigiMarkAI](https://www.digimarkai.com/) — DigiMarkAI provided an effective and powerful way to generate social media post through AI
+- [Engage AI](https://filtpod.com/) — Engage AI creates comments for you to engage prospects on LinkedIn at scale. Save hours writing comments to attract your prospects and achieve faster conversions with every added touchpoint.
+- [Extractify](https://extractify.co/) — Extractify lets Youtubers generate Twitter and LinkedIn content from their youtube videos so they can grow on these platforms and find new audience for their content.
+- [FederAI - Twitter Growth Tool for Small Accounts](https://federai.co/) — Get more Twitter audience, clients, visibility you want in half the time.
+- [Generator XYZ](https://www.generatorxyz.com/) — AI Generator platfom for bloggers and marketeers
+- [Gigopost](https://www.gigopost.com/home) — Push AI-powered social content to your teams to re-share & leverage their authentic voice to create new opportunities with 1-click.
+- [Graham AI](https://www.grahamai.co/) — Graham.AI - Tech Tweet Generator
+- [Linkedin Posts Generator](https://sid.black/tools/linkedin-post-generator) — Generate Linkedin Posts With Hashtags From An Article, From What Happened Today Or From Random Thoughts
+- [Ocoya](https://www.ocoya.com/) — A platform to create, auto-generate and schedule content quicker.
+- [Post Parrot](https://postparrot.xyz/) — Looking to generate reddit post titles that drive engagement? Checkout out our free digital marketing tool to enhance your post titles for targeted subreddits.
+- [Postwise](https://postwise.ai/) — World's smartest Twitter AI tool. Write tweets, schedule posts and grow your following using AI.
+- [Predis](https://predis.ai/) — Create Amazing Social Media Posts with AI Social Media Post Generator - Predis.ai AI Content Generator
+- [Replai.so](https://replai.so/) — Rocketship your Twitter audience with AI-autosuggest ???? comment and respond to 10x more people in 2 minutes.
+- [Stride](https://stride.la/) — Stride's AI technology scans social media platforms daily to identify new followers and find their email addresses. It implements advanced monitoring algorithms to analyze social media accounts and extract the email addresses of the newest followers, thereby enabling efficient and relevant email leads, also by using a combination of methods, including behavioral analysis, IP address analysis, social network analysis, and content analysis, to accurately identify and filter out bot accounts. This helps to ensure the accuracy and trustworthiness of your data.
+- [Tribescaler](https://tribescaler.com/) — Get more impressions, grow a better network and earn more money. It’s that simple. Get started for free.
+- [TweePT3](https://tweept3.com/) — TweePT3 is the first Twitter-integrated, GPT3 powered tweet writer! Generate engaging, exciting tweets in seconds with the click of a button.
+- [TweetAI](https://tweetai.com/) — Stuck what to tweet? No more. We will help you get inspired and super charge your tweets.
+- [TweetEmote](https://www.tweetemote.com/) — The AI-Powered Tweet Assistant - Write Expressive Tweets With Tweet Emote And Get The Engagement That Your Content Deserves!
+- [Tweetfox](https://tweetfox.io/) — Scale the Bird App with the Smartest Twitter Automation Platform.
+- [Tweethunter](https://tweethunter.io/generate-tweets) — Generate tweets with AI with the same style than anyone on Twitter
+- [TweetMe](https://no-code-ai-model-builder.com/tweet-me) — Build a, No Code, AI Tweet writer that tweets like you, no generic bullsh\*t.
+- [Tweetsift](https://tweetsift.com/) — A.I. Chat Bot Tweetsift | Unlock Financial Success
+- [Tweetspear](https://www.tweetspear.com/) — Generate personalized and accurate replies with our powered tool, Tweetspear helps you get the most out of your Twitter presence.
+- [Tweetstorm](https://www.tweetstorm.ai/) — Maximize Twitter impact with TweetStorm.ai. AI-generated professional tweets for businesses, marketers & social media managers. Try now!
+- [Twitter Bio Generator](https://www.twitterbio.com/) — Generate your next Twitter bio in seconds.
+- [Viral Post Generator](https://viralpostgenerator.taplio.com/) — Go mega-viral on Linkedin | Generate a successful post with the power of AI
+- [Postnod](https://usepostnod.com) — AI agent that plans and schedules posts across Instagram, TikTok, YouTube, X, LinkedIn, Facebook and Threads.
+
+<a id="category-15"></a>
+## 🤹‍♀️ Fun, Gifts & Cards
+
+- [AI Holiday Cards](https://designstripe.com/ai-cards/) — Celebrate the almighty imperfection of AI by sharing a truly unique (and just a little awkward) holiday card
+- [AI Holiday Cards](https://aiholiday.cards/) — AI engine to create AI Holiday photorealistic Cards for couples
+- [AI movie Club](https://www.ai-movie.club/) — AI-MOVIE CLUB is a social network that create movies with artificial intelligence!
+- [AI Pickup Lines](https://www.aipickuplines.com/) — Never miss out on any chance of flirting, enter the catchwords and always have something to lead on!
+- [AI-Painted Romantic Printed Portraits](https://imajinn.ai/portrait) — Create an amazing romantic couple portrait canvas or framed poster for your Valentine with AI.
+- [AIchristmascards](https://aichristmascards.com/) — Create & mail unique holiday greetings in minutes - from just $1.99
+- [Ask My Book](https://askmybook.com/) — Use Ask My Book to ask a question and get an answer in Sahil's voice.
+- [CoolGiftIdeas](https://www.coolgiftideas.io/) — Find the perfect gift for your loved ones with Cool Gift Ideas! Our AI-powered gift suggestion tool helps you discover personalized and unique gift ideas for any occasion.
+- [Deepfakesweb](https://deepfakesweb.com/) — Our easy to use deepfake app uses AI and Deep Learning to generate amazing face swap videos. Make your own deepfake video today.
+- [Designed With AI](https://www.designedwithai.com/) — Design with the power of AI to create one of a kind puzzle and more delivered to your door step
+- [Elf Help](https://www.elfhelp.ai/) — Need some inspo for your holiday gifting? Elf help is your ultimate gift-giving assistant, offering creative and personalized suggestions for everyone on your list.
+- [Face Swapper](https://faceswapper.ai/) — FaceSwapper | Swap photo video face online free
+- [Free Sneaker Generator by Imajinn AI](https://imajinn.ai/sneakers) — Sneakerheads rejoice! Imajinn AI is here to help you design your next pair of kicks in seconds, limited only by your imagination. Design, share, and vote on your favorite AI-generated sneakers with our amazing tool, for FREE!
+- [Gift Box](https://www.giftbox.co/) — The Perfect Gift Idea
+- [Gift Genie](https://www.giftgenie.ai/) — Gift Genie AI is an AI-powered that allows you to find the perfect gift in seconds with AI for free. Jot down a brief description of your recipient, and get a list of gifts our AI genie believes will delight them.
+- [Giftastic AI](https://giftastic.ai/) — Personalised gift ideas for every occasion!
+- [GiftBot](https://www.getgift.help/) — Struggling to figure out what gift to get someone?
+- [Gifts Genie](https://gen.gifts/) — Genie - AI Gifts Generator
+- [Hairstyle AI](https://www.hairstyleai.com/) — Upload you photos and let artificial intelligence technology generate new hairstyles for you
+- [HowToReplyTo](https://howtoreplyto.com/) — Finding a creative and unique replies to any messages
+- [Inworld](https://www.inworld.ai/) — Lifelike AI characters that can carry on open-ended conversations.
+- [Langame card game](https://cards.langa.me/) — AI-generated conversation card game to enjoy with your friends & family
+- [Movietoemoji](https://movietoemoji.netlify.app/#/) — Convert Movie or Tv series names into emojis.
+- [Outdone V2](https://www.outdone.io/) — Outdone's Ai-powered gift recommender makes it easy to shop for special occasions. Tell us a bit about who you’re shopping for and we’ll handle the rest!
+- [Postedby](https://postedby.ai/) — Postcards by AI, delivered!
+- [StarByFace](https://starbyface.com/) — What celebrity do I look like? Try to find out! Celebrity look alike face-recognition system. Find your doppelganger.
+- [Suggest Gift](https://suggest.gift/) — Artificial Intelligence based tool to help you get amazing gift suggestions for any occasion.
+- [Supermeme.ai](https://www.supermeme.ai/) — Generate original AI memes in 110+ language by entering any text input and turning that into a shareable memes. Powered by GPT-3 and a custom built meme database
+- [Swapper](https://icons8.com/swapper) — Swap multiple faces online without reducing image quality. Change faces and create new models for your project using AI technology for free.
+- [Text2present](https://text2present.com/) — Your friend loves otters and the 19th century, basketball and space, or ...? text2present.com allows you to create creative customized presents using artificial intelligence for your friends, family and acquaintances without taking your precious time. Simply enter a text description of what you want to gift and let our artificial intelligence do the rest.
+- [WatchNow AI](https://www.watchnowai.com/) — Let AI find your next movie or show
+- [We Write Cards](https://wewritecards.com/) — Personalized messages, lovingly crafted. Custom written messages for any occasion delivered in 30 seconds! Get Started. It's FREE! Occasions Birthdays The perfect words for that special someone on their birthday. Holidays Share the magic of Christmas and other special days. Life Events Lifes
+- [Yoodli](https://app.yoodli.ai/) — Improve your confidence with personalized communication coaching from Yoodli.
+- [Cantarte](https://finzi.me/en) — Turn someone's name and story into a personalized gift song in English or Spanish. Read full lyrics free and preview two 45s clips in ~2 minutes; $9.99 one-time unlocks full MP3, karaoke gift page, and printable QR code.
+
+<a id="category-16"></a>
+## 🔎 SEO & Searching
+
+- [Ai Note - Ai Writing Tool](https://ainote.com.au/) — AiNote is a remarkable AI writing platform that stands out as the finest worldwide. It excels at crafting content that is not only pleasing to the eye but also optimised for search engines like Google.
+- [Swiftbrief](https://www.swiftbrief.com/) — Our tool combines Keyword Clustering, Keyword Data and AI to help your writers create articles that rank. Your writers don't need to know SEO, just follow instructions from your AI-generated briefs!
+- [SEOBox.ai](https://www.seobox.ai/) — SEOBox monitors the internet to find backlink & digital PR opportunities & sends you personalized relevant ones as per the keywords you give or what the AI thinks could be relevant to you. Save your time in daily email checks for free marketing.
+- [EtsyGenerator](https://etsygenerator.com/) — Skyrocket your etsy sales by leveraging machine learning to create product listings.This AI tool helps you find the right keywords to rank your etsy contents and automatically inserts them in your shop listing.
+- [Topicfinder](https://www.topicfinder.com/) — Topicfinder helps businesses find proven content opportunities in their industry. It works by finding content topics that have strong traffic, reasonable competition, and that are already ranking by similar competitors in your weight class.
+- [Threads Bio](https://www.threads-bio.com/) — Create engaging Threads bios with Threads-bio.com AI-Powered, generate unique, catchy profiles tailored to your persona. Optimized for SEO, grow your Threads presence in a snap! Threads, an app by Instagram
+- [AI Web Page Analyzer (AI WPA)](https://www.aiwebpageanalyzer.com/) — Simple, 100% free and open source web page analyzer using AI to drop quick technical SEO, recommendations, resume, generate content and more on any web page.
+- [RankRaven](https://rankraven.io/) — Millions of people are now using ChatGPT/Bing/Bard for product research, but brands don't have any insight into the results. RankRaven is similar to SERP tracking apps but for AI - track if/where keywords appear in model answers and visualize changes over time
+- [GREMI](https://gremi.app/) — GREMI uses AI to find search trends related to your product or service and then instantly builds creates the content needed to rank for them, in a single click.
+- [Keyword Faq](https://keywordfaq.com/) — Upload your keyword list into KeywordFaq and we'll analyze the search engine result pages to group any keywords together where the ranking URLs are the same or similar.
+- [AI Speeder](https://ai-speeder.com/) — AI Speeder is an AI-powered writing assistant that can help YouTube creators, Markerers, Copywriters, SEO Experts to create compelling and convertive content with more than 60 tools.
+- [SEOs.ai](https://seos.ai/) — Embrace the changing shape of SEO with SEOs.ai - the #1 AI SEO tool directory and AI SEO knowledge base.
+- [WriteAI.tech](https://writeai.tech/) — Effortlessly generate SEO-optimized, plagiarism-free content for your blogs, ads, emails, and website with unparalleled speed—20 times faster.
+- [BlogSEO AI](https://www.blogseo.ai/) — BlogSEO AI is an AI writer & content generator that helps you create high-quality, user-first, and search-engine-friendly blog articles in just minutes.
+- [docswrite.com](https://docswrite.com/) — Docswrite is a game changer for publishers that want to automate getting their content from Google Docs to WordPress. In 1 click, you can export content along with compressed images, Slug, featured images, Tags, Categories, Yoast, Newspack, Rankmath, and more.
+- [Writery AI: AI writing generator](https://aiwritery.com/) — Our AI writer has optimized for the best SEO practices and can produce high-quality, original content with our tools, including AI article generator, AI summarizer, AI paraphraser, AI rewriter etc. And free of charge during our beta release.
+- [ContGPT](https://contgpt.com/) — Using the #ContGPT desktop programme, you can create any amount of articles quickly and easily. In about an hour, it is possible to create an article of about 250,000 words from the desired content. We are growing with new features coming every day! #SEO
+- [Easy Save AI](https://easysaveai.com/) — Easy Save AI helps you boost your creativity and business with 100+ AI tools in our growing directory of AI solutions in the Digital Marketing Industry. Get reviewed AI tools for free and discover new tools every day
+- [Writechamp.io](https://writechamp.io/) — Create content for your blogs, ads, emails, and website 10X faster while ensuring it is original and SEO-optimized.
+- [Learn Prompting Pro](https://learnprompting.pro/) — Unlock AI superpowers with Learn Prompting Pro! Supercharge content creation, SEO, and marketing.
+- [InstantChapters](https://www.instantchapters.com/) — Instant Chapters uses AI to automatically generate high quality timestamped chapters for YouTube Videos. High quality chapters increases viewer engagement, retention, and improves SEO discoverability.
+- [JasperSEO](https://jasperseo.net/) — With JasperSEO, ranking is now simple. To rank, use Content Editor by JasperSEO, which includes cutting-edge algorithms that help you rank more easily without paying money.
+- [SellerGPT](https://sellergpt.app/) — A cutting-edge AI-driven platform that is tailored specifically to assist Amazon sellers in generating compelling listing content, and is built upon a deep understanding of how Amazon's ranking algorithms operate.
+- [GetGenie Ai](https://getgenie.ai/?rui=1177) — Generate content in one click, optimize for SEO with Head-to-Head Competitor Analysis and NLP keywords, and rank 20x faster! GetGenie is your Ai-powered Content & SEO assistant — available both as a WordPress plugin and a SaaS solution for your web browser.
+- [Byword AI](https://byword.ai/) — Generate high quality,AI-written articles at scale.Upload thousands of keywords or titles, and generate SEO-optimised articles in just a few clicks.
+- [TechOctave](https://www.techoctave.com/?tracking_id=7LIM36PV) — Discover the all-in-one automated solution for professional blog writing & SEO. By harnessing the power of AI it researches, writes, optimizes, and posts blog posts on your behalf, catapulting your Google rankings.
+- [Cluc.io](https://cluc.io/) — Cluc.io is a website that helps you create SEO-optimized and unique content for your blogs, ads, emails, and website in a faster and more efficient way. With Cluc.io, you can save hours of work and 10X your content creation process.
+- [Trolly.ai - Beta Launch](https://trolly.ai/) — 🚀 Meet Trolly! Supercharge your SEO game with AI-generated, optimized content, twice as fast. Trolly: your secret weapon for top rankings and increased organic traffic. Dominate the SEO game! 🎯💥 GRAB LIFETIME DEAL NOW - LIMITED SPOTS ONLY
+- [SEOLL-E](https://seoll-e.ai/) — Automated generation and publishing of SEO content for busy entrepreneurs, webmasters, and SEO professionals. - specify the topic and keywords - enter the number of articles - authorize you WordPress or another website - relax
+- [Bolty](https://app.bolty.ai/) — Bolty started off as a side-project to scan no-code sites for common SEO blockers, but it developed a sense of humor by ROASTING your landing page using ChatGPT. The results are a fun(ny) yet informative way to get feedback while getting SEO scanned.
+- [SEOfor.AI](https://seofor.ai/) — Search is swithing from Google to chatbots and AI's. Track what all the Large Language Models are saying about your product, company or brand and get notified when the answers change. Prepare for the changing landscape of search by doing SEO for AI.
+- [Cuppa](https://www.cuppa.sh/?via=toolify) — Create SEO-optimized blog posts with AI in the time it takes to drink your morning brew.
+- [Productify.ai](https://productify.ai/) — With as little as only a product name, Productify.ai will generate detailed marketing descriptions, Features and Benefits, SEO keywords and more. API and imports enable scale. Summarise and rewrite existing content or extract key data from product packaging.
+- [Longform AI by SurgeGraph](https://surgegraph.io/) — Longform AI by SurgeGraph helps you quickly grow your organic traffic and achieve the Surge Effect. Improve and accelerate your content velocity by easily publishing a 5K long in-depth and SEO-optimized article in just a few clicks.
+- [Wryter AI](https://wryter.co/) — Transform the way you create content with Wryter AI's multi-functional platform - designed to unlock limitless creativity and productivity.
+- [Wordspilot](https://codewp.ai/?cwpref=151) — Wordspilot is the ultimate tool for creating SEO-friendly marketing content such as blogs post, social media post, ad copy, email copy and generating premium-quality images, art and avatars in second.
+- [Shakespeare AI Writing Toolbar](https://www.shakespearetoolbar.com/) — Shakespeare - the powerful AI writing toolbar improves your writing and saves you time by enabling you to quickly summarize, explain, rephrase, and more. Stop going to ChatGPT for your writing tasks and start using AI anywhere.
+- [Jeeves.Ai](https://jeeves.ai/) — Meet jeeves.ai🤖—your AI writing assistant on-the-go! With 150+ templates (and counting), jeeves.ai crafts content for any occasion. No credits, no limits—just one flat fee for unlimited writing magic✨. Unleash your creativity with jeeves.ai on mobile📱!
+- [LinkedIn Summary Generator](https://summaryin.com/) — Transform your LinkedIn profile with AI-powered LinkedIn Summary Generator. Write winning summaries for free to stand out to potential employers and clients.
+- [Profile Crafter](https://profilecrafter.com/) — ProfileCrafter is a cutting-edge online service that uses the power of AI to generate impeccable online profiles for various platforms, guaranteeing an exceptional online presence.
+- [Post Genius](https://www.postgeniusapp.com/) — Are you tired of spending hours brainstorming ideas for your content? Introducing Post Genius 🚀. Simply take a link and generate a post to your style and make it sound like your favorite blog/site (e.g., WSJ, NYTimes, or even your personal blog).
+- [QuickPenAI](https://quickpenai.com/?ref=ekcu764981c6467593) — Create unique, high-quality content with QuickPenAI’s 60+ templates. Plagiarism-free and optimized for search rankings and Amazon product descriptions.
+- [Junia.ai](https://www.junia.ai/?via=toolify) — Generate amazing content Google will love! Featuring Junia AI chat, 50+ quality content templates, state of the art image generator, AI powered article editor, bulk mode. Get started for free to end your writer's block and focus on purely business growth now!
+- [Lilybank AI](https://lilybankai.com/) — Single Platform, Infinite Possibilities Let AI create content for blogs, articles, websites, emails, and social media so that you can focus on your business.enerate Amazing Blog Posts Create Original Website Content Write Social Media Posts and a whole lotmore
+- [TreeBrain - AI for Shopify & Amazon FBA](https://treebrain.ai/) — TreeBrain AI generates and optimizes all your needs for eCommerce in seconds. AI helps you rank organically. Our AI algorithms analyze your product data and market trends to generate customized and effective content.
+- [MuqeeAI](https://muqee.ai/) — With MuqeeAI, you can create compelling social media posts, and other types of content that will capture your audience's attention and keep them engaged. Whether you're looking to increase brand awareness, drive website traffic, or boost sales.
+- [Mai](https://www.maiwriter.com/) — Create high-converting FB Ads & Google Ads in seconds. Build high-ranking articles in minutes. Long-form sales letters done in a day. Landing pages? Yes! You can also upload a PDF data source, and a Custom AI Research Specialist will be trained.
+- [Jaeves](https://jaeves.com/) — Looking for a hassle-free way to produce top-notch content that engages and delights your audience? Look no further, generate compelling blog posts, articles, product descriptions, and more - all in mere seconds. Say goodbye to the drudgery of writing.
+- [Instantgen AI](https://instantgen.ai/) — Unleash your creativity with instantgen.ai. An AI-powered tool that generates stunning images and text for marketing campaigns, social media posts, product pages, emails, and more! Save time, effort, and money while boosting engagement and conversion rates.
+- [AI Keywords To Posts](https://aiktp.com/) — aiktp.com generates relevant keywords, creates high-quality blog posts in real-time, and makes it easy to find images from a free source. Additionally, with just one click, users can post their content directly to their WordPress website.
+- [Notey.AI](https://notey.ai/) — AI-powered tools can help you with everything from article writing and blog post creation to social media ad design and YouTube video titles. With 20 languages and 61 content templates available, there's no limit to what you can do with Notey.AI.
+- [ExactScience](https://www.exactscience.io/) — Enhance your SEO with our AI-enabled rank tracking. Gain precise, context-aware SERP tracking, content relevance scoring, and history tracking. Centralize brand management and utilize exportable data. Customize updates and enrich insights with GSC integration.
+- [Cyborg Content](https://www.getcyborgcontent.com/) — Cyborg Content is a revolutionary AI-powered service that delivers SEO-optimized blog posts in minutes. Using advanced ai models, we take the hassle out of content creation, saving you time and money while driving traffic to your website.
+- [Maso Ai](https://masoai.com/) — Maso AI is a content generating tool that is revolutionizing the way we create content. Maso AI can automate the process of content creation, allowing users to quickly generate large volumes of high-quality content without the need for additional manual labor.
+- [YT Copycat](https://ytcopycat.com/xht7u) — YT Copycat is a AI based tool that allows you to quickly and easily convert any YouTube video into high-quality text content in any language. You can create engaging content that drives traffic to your website, all while saving time and effort.
+- [evalmyBRAND](https://evalmybrand.com/) — An AI powered social listening and monitoring platform to analyze and understand brand insights effectively. It helps brands make data driven decisions to drive growth.
+- [Typeboss](https://get.typeboss.com/) — Revolutionize your content creation with our AI-powered copywriting tool. Effortlessly generate high-quality, SEO-optimized content with our cutting-edge 50+ templates! Say goodbye to writer's block and hello to intelligent content creation.
+- [Libraria](https://libraria.dev/) — Make your own ChatGPT-style chatbot by just pointing this tool towards your sitemap.xml file or uploading a bunch of files
+- [Regem AI Platform](https://regemai.com/) — Write Smarter, Not Harder with Regem AI - a Powerful AI Image and Content Writer
+- [ToobSquid.ai](https://ai.toobsquid.com/) — ToobSquid uses a link to your unlisted Youtube video and AI to generate a title, description, hashtags and timestamps (beta) all with SEO in mind. You can add modifiers to consider on your generated title such as keywords, adjectives and a creator emulator.
+- [Podsqueeze](https://podsqueeze.com/?ref=toolify) — Podsqueeze is a user-friendly AI-powered tool that allows podcasters to generate and customize quality Transcripts, Show Notes, Timestamps, Newsletters, Social Posts, Tweets, and other types of content, from podcast audio or video.
+- [Everyday AI Tools](https://everydayaitools.com/) — Everyday AI Tools is a powerful web application that uses AI algorithms to generate content for various purposes. Whether you’re a blogger, marketer, or business owner, Everyday AI Tools can help you save time and generate high-quality content.
+- [trendmate.xyz](https://trendmate.xyz/) — Trendmate.xyz is an AI social media tool for content ideas. Analyzing Facebook, Twitter, Instagram, and TikTok trends, it provides engagement insights. Input keywords, get trending topics and hashtags, and stay ahead in social media.
+- [Modly](https://www.modly.ai/) — Introducing a revolutionary generative text AI tool that generates high-quality and engaging content. With this tool, you can effortlessly create captivate Product documentation, Designer daily Usecases, Testers Acceptance Criteria and more.
+- [Rannkly](https://www.rannkly.com/) — Rannkly is an AI-drive online reputation management and social media management tool which allows businesses to monitor, analyze, and improve their online reputation across multiple channels, including review sites, social media platforms, and search engines.
+- [AI Detector - Text Validator](https://apps.apple.com/us/app/ai-detector-text-validator/id6447053881) — AI-generated text is more and more prominent in our lives. While can help us a lot, Google, Facebook and others have started detecting AI-generated content and downgrading it's rankings. Easily detect whether a text is gonna be flagged or not with AI Detector.
+- [ProSEOAI](https://www.proseoai.com/) — Auto Generate AI SEO articles from youtube video, 100% Bypass AI content detectors.and generate professional SEO articles for you in 30s
+- [You AI Tools](https://www.youai.tools/) — An AI toolbox that provides various ChatGPT-based widgets that can be tried for free, so you don't need to look around for the right widget or spend time thinking up your own cue words
+- [KeyboardAI](https://apps.apple.com/us/app/keyboardai-gpt-powered-board/id1667195476) — KeyboardAI is a custom keyboard with a breakthrough artificial intelligence engine. The app gives users the power to generate meaningful messages with the press of a button.
+- [Freelino](https://freelino.com/) — Freelino is your go-to content generator that writes captivating, SEO-optimized articles, social media posts, and product descriptions in minutes. Streamline your content creation process with this intuitive AI-powered tool.
+- [TalkbackAI](https://www.talkbackai.com/) — Manage your online reputation with ease! Review Response AI is the cutting-edge Chrome Extension powered by AI that lets you create personalized responses to reviews right from your browser. Works with every language!
+- [Creator tools](https://creator-tools.com/en) — Our team suggests increasing the number of video views through SEO optimization: creating localization of metadata and subtitles to 100 languages in 15 minutes automatically. Than your video will start to be promoted in other countries.
+- [KoalaWriter](https://koala.sh/writer) — KoalaWriter is the leading AI writer for SEOs. With just one click, you can create SEO-friendly articles that are optimized for search engines. The articles also work great for social media and newsletter content, too!
+- [aasaan](https://aasaan.app/) — At aasaan,we build powerful storefronts with nocode blocks in minutes that rivals the top 1% of D2C brands.Power up with one-click migration.Our commerce platform converts sales with advanced SEO, FOMO badges, speed, AI features, performance, and integrations.
+- [AI Suggests](https://ai-suggests.com/) — Generate fresh and unlimited content in matter of seconds with AI. An all-in-one plateform for those who build the web.
+- [MoreViews AI](https://moreviews.ai/) — Introducing More Views AI, the ultimate tool for YouTube creators looking to increase views. Automatically A/B test video titles to find the perfect one and watch your views skyrocket!
+- [Bluepear Brand Bidding Detection Tool](https://bluepear.net/) — BluePear monitors your branded search queries 24 hours a day, automatically, across all device types and regions. Prepares a report for you with the publisher IDs and screenshots of their ads displayed for your branded queries.
+- [AdNabu 2.0](https://www.adnabu.com/) — Previously, people manually wrote longer product titles or created rules to optimize their product data feed. We are excited to announce the first Shopify app powered by OpenAI that suggests longer and keyword-rich product titles.
+- [Speedy](https://speedybrand.io/) — Speedy gets traffic for SMBs at affordable prices through content creation that is 10x faster using Generative AI. SMBs across dozen-plus verticals use Speedy’s SEO-optimized blogs and social media content to drive more traffic and get hotter leads.
+- [Adlous AI](https://adlous.tech/) — Introducing Adlous AI – the ultimate content creation solution powered by the advanced ChatGPT API. Transform your content game and create precise, on-point content across a wide range of formats, including articles, Twitter threads, and CTAs.
+- [ContentoBot](https://contentobot.com/) — Best AI Content Writer. Create SEO-optimized and unique content for your blogs, ads, emails, and website 10X faster & save hours of work.
+- [AIFLASH GPT-4](https://chrome.google.com/webstore/detail/ai-flash-gpt-4-chatbot/mcpndckncneckmnbjopgcfifbamiiebg) — AI Flash GPT-4: a groundbreaking GPT chatbot set to revolutionize your online experience. This can interpret input on any site, generating GPT responses for your needs. Interact seamlessly with websites via custom commands, code & tweet-like instructions.
+- [BlogSmith](https://blogsmith.io/) — BlogSmith is the first CMS backed by AI technologies to help you produce better content and become more productive. Use BlogSmith to enhance your writing and overcome creative barriers by always having AI-generated content and images at your fingertips.
+- [mentan.ai](https://mentan.ai/) — Say goodbye to tedious PLR creation - mentan.ai uses AI to generate compelling, keyword-rich content in just a few clicks. Streamline your workflow and save time with the ultimate tool for digital marketers.
+- [WP Wand](https://wpwand.lemonsqueezy.com/?aff=JDW94) — WP Wand is a AI content generation plugin for WordPress that helps your team create high quality content 10X faster and 50x cheaper. Perfect for content marketers, bloggers, or even small business owners looking to quickly generate content and save time.
+- [Good-AI-Writer](https://good-ai-writer.com/) — An inspiring collection of apps designed to elevate your writing, business, marketing, and copywriting skills. Begin your transformative journey today and redefine what's possible in your content creation endeavors.
+- [RankPress.io](https://rankpress.io/) — RankPress.io – ChatGPT/OpenAI Artificial Intelligence Powered – WordPress Google Snippets + PAA & WooCommerce Amazon Affiliate Autoblogging – SaaS AIO Platform.
+- [MagikSystem](https://magiksystem.com/) — Generate high-quality SEO content in a snap with MagikSystem. Simply enter your topic, and our AI-powered generation lead machine will handle the rest, providing you with up to 150 customized articles, images, and SEO tags to help boost your online ranking.
+- [Minodor](https://www.minodor.com/) — Minodor is the AI Content Generator that helps you and your team create original blog post and help you optimize your SEO to rank first on Google.
+- [branchbob.ai](https://www.branchbob.ai/?via=toolify) — The first AI Online Store Builder that creates a fully functional and search engine optimized online store in less than 60 seconds! It allows you to effortlessly create and customize your online store without any technical skills.
+- [AirASO](https://airaso.co/) — AI tool for optimizing an app in the search results of app stores. Auto-generate metadata using the best keywords in different languages. Get started for free!
+- [Linguana](https://www.linguana.io/?via=toolify) — Linguana makes it easy to translate your Webflow site into any language without risking your SEO performance. Take your Webflow site to the next level with market-leading SEO functionality, AI translations and language-specific images.
+- [BloggerAI](https://bloggerai.app/) — BloggerAI is an AI-powered content editor that allows you to write, optimize, and rewrite blog posts quickly and easily. With advanced SEO tools and 10+ languages support, it helps you increase your rankings and unlock your writing potential.
+- [Blog Assistant](https://www.blogassistant.co/?ref=toolify31) — Blog Assistant, AI writer powered by GPT-3! Write quality blogs 20x faster and create long-form SEO articles with ease. It is simple to use with a keyword generation feature, outlines generation, and is non-detectable by AI-content detectors!
+- [Write Like a Pro](https://aicopymastery.com/) — Looking to elevate your copywriting game and streamline your workflow? "Write Like a Pro: The ChatGPT Guide for Crafting Killer Copywriting" is here to help! Learn the ins and outs of using ChatGPT for effective copy, and maximize your potential! Ditch expensive SaaS platforms – or even enhance them!
+- [Neuwo](https://neuwo.ai/) — AI-based intelligent service does tagging content for you in a manner of SEO and monetization. It allows content creators to focus on their actual work of creating quality content and it helps you with that also!
+- [AutoWrite](https://apps.ee/autowrite/?ref=Toolify) — AutoWrite - AI detection tools classify the articles as 'most likely written by human'. Registration/login is not required to use this app. Just visit the link, enter the title, the SEO keywords & tweak the settings to generate a full-length article.
+- [ProductListing.AI](https://www.productlisting.ai/) — Selling Online? Create, Optimize and Enhance all your Product Listings with Artificial Intelligence to Supercharge Your Listings!
+- [Make Content](https://makecontent.net/) — Make Content is a cutting-edge online content creation platform that uses artificial intelligence (AI) to create unique and high-quality content automatically.
+- [autoblogger.ai](https://www.autoblogger.ai/) — Create high-quality blog content in minutes with AutoBlogger.ai! Say goodbye to writer's block and simply enter your topic – we do the rest. Perfect for experienced and new bloggers. Discover how easy blogging can be!
+- [Usable Names](https://www.usablenames.com/) — Give natural keywords for your future website and hopefully you get suggestions that is your future domain name. The produc uses AI (GPT3) and synonym databases to figure out possible domain. Any domain name suggested is available.
+- [Review Bomb Me](https://reviewbomb.me/) — Finding it hard to get positive feedback and testimonials? Engaging and collecting reviews from your audience is painful. We use AI to upgrade every review into a constructive and positive tone. Tell your audience to Review Bomb You! Conveniently add your reviews into your website.
+- [Producks AI](https://producks.ai/) — Producks uses product photos to generate product descriptions. We use state-of-the-art AI models built on top of GPT-3 and generate product descriptions that are not just SEO optimized but also extremely effective
+- [AI SEO Outlines](https://aiseooutlines.com/) — Simply enter your keyword (topic) on which you are going to write a blog post and this tool will output everything you will need to write an SEO-friendly article. This is similar to tools like ChatGPT or Jasper but this tool generates all the content at once.
+- [Adad](https://play.google.com/store/apps/details?id=com.whocodes.adad) — Adad uses generative AI technology to generate product descriptions & ad copies that can be translated into Hindi.
+- [SuperChat.ai](https://www.superchat.ai/) — Create compelling and professional content in minutes with SuperChat.ai. Whether it's blog posts, email campaigns, or social media posts, our AI-powered templates will help you produce high-quality content at lightning speed.
+- [Voilà - ChatGPT browser assistant](https://www.getvoila.ai/) — Voila brings the power of AI to help you with your everyday tasks. It's a powerful tool that can answer any question, explain any concept, write great emails, create marketing, social media, or SEO copy, or even come up with an idea for a blog post.
+- [ClickSEO](https://www.clickseo.io/) — ClickSEO is a traffic generator that generates organic traffic from keywords to targeted websites to increase CTR, dwell time, and user activity, and reduce bounce rate. ClickSEO gives positive signals to Google to help the website get ranked higher in SERP.
+- [Topical authority generator with ai](https://www.carrilagency.com/topical-authority) — Generate content strategies faster with AI-powered topical authority suggestion generator. Get tailored ideas for your blog, website and other content projects in minutes.
+- [Open Text AI](https://opentextai.com/) — Open Text AI is a Shopify plugin designed to revolutionize your online store's performance. Leveraging advanced language models, Open Text AI optimizes product titles, and descriptions, boosting search rankings, visibility, and sales.
+- [GA4 Auditor](https://www.ga4auditor.com/) — The ultimate Google Analytics 4 audit tool. Get a comprehensive GA4 audit report with a customized action plan in minutes. Our tool makes it easy to identify and fix errors in your analytics account, so you can get the most out of your data.
+- [KeyWI - AI Content Marketing Assistant](https://www.keywi.io/) — KeyWIs AI research algorithm eliminates the need for time-consuming keyword research & competitor analysis. A GPT powered content editor guides in producing SEO-optimised content in minutes, and a user-friendly dashboard allows for measuring ROI of content.
+- [Write Panda](https://app.writepanda.io/?via=j7j06s4l4ya0vb9ne2bj) — Write Panda is the ultimate writing assistant for everyone! It helps you create professional content quickly and easily. With Write Panda, you can quickly select any text and rephrase it professionally.
+- [Aquila](https://aquila.conversionspree.com/) — What if you could cut the language barrier crap, and induce emotion into your AI-written content so no one can tell the difference whether it was written by AI or humans? Generate winning content, and save hours of writing time.
+- [Writero](https://www.writero.art/) — Writero is an artificial intelligence-trained assistant to write and creates unique, original, and creative content and images 10X faster
+- [AI Ghostwriter](https://ai-ghostwriter.com/) — Unleash the power of AI in content creation with AI Ghostwriter - the intelligent WordPress plugin that generates high-quality content, powered by ChatGPT.
+- [AI Product Tools](https://www.aiproducttools.com/) — Elevate your e-commerce with our AI-powered product tools. Generate captivating product descriptions, titles, and tags with ease. Boost your online sales and achieve success with our cutting-edge technology.
+- [Pipedata AI](http://ai.pipedata.co/) — Pipedata AI is a game-changing service for businesses looking to increase their website conversions. Our cutting-edge AI technology personalizes the website experience for every visitor, using information about their Google search ad keyword.
+- [AI Wrytr](https://aiwrytr.com/) — Create unique and engaging content that will increase conversions and drive sales.
+- [A.I Framewerks](https://aiframewerks.com/) — Turn Your Words into Masterpieces With Frase.io AI Framewerks - custom AI templates that elevate your content game. Say goodbye to writer's block and hello to high-quality, SEO-optimized, and unique content.
+- [SpaceSerp - Powerful SERP API](https://spaceserp.com/) — Collect real-time search results, and monitor your brand or product mentions. SpaceSerp will help you gather results from any location and device. System powered by cutting-edge AI models.
+- [Linkz.ai 2.0](https://linkz.ai/?via=toolify) — Linkz.ai script allows you keep visitors on your website & blog with live link previews. Linkz.ai automatically extracts & shows linked content, e.g. videos, presentations, articles, blog posts & 1000+ web embeds within your website.
+- [Superflow Rewrite (powered by ChatGPT)](https://usesuperflow.com/rewrite-chatgpt) — Excited to announce Superflow Rewrite. Improve website copy in seconds to boost conversion rates, SEO and user engagement. With Superflow, design iteration and collaboration just got a whole lot faster!
+- [Writepaw.com](https://writepaw.com/) — What can Writepaw do for you? ✍️ Generate engaging and high-quality content in seconds 🔥 Boost your creativity and overcome writer's block 📚 Cater to a variety of writing needs: blogs, articles, social media, and more ⏰ Save time and increase productivity
+- [Oliver AI](https://play.google.com/store/apps/details?id=com.appcrunch.chatgpt) — Oliver AI is an AI-powered text generation technology that helps you to create high-quality content in less time. It can generate text on different use cases such as social media posts, emails, advertising, articles and website content.
+- [Smart Story Ai](https://smartstory.ai/) — We are the co-pilot for content creators and publishers. We use AI to to help content creators make stories that works. Turn insights into action.
+- [aysa.ai](https://www.aysa.ai/) — Aysa.AI it's a SaaS SEO automation software for the e-commerce industry. It is fully integrated with top e-commerce platforms like Magento.
+- [AI Content Labs](https://www.aicontentlabs.com/) — Need content fast, cheap, and easy? AI Content Labs is your solution. We offer a platform that allows you to integrate the best AI providers on the market (such as OpenAI) to create high-quality content easier, faster, and cheaper than ever before.
+- [ZeitPub](https://zeitpub.com/) — Zeitpub uses AI to generate SEO-optimized and plagiarism-free content using results from a Google Search or articles from a Google News story/search page so that you can easily draft your next content in minutes. Supports several languages.
+- [Robo Bloks](https://www.roboblok.com/) — Build workflows on top of ChatGPT to do things like: - Analyze top performing blog posts to create new content - Create funny tweets based off news headlines - Create content to position your company against competitors
+- [Upstream](https://beta.upstreamapi.com/) — Tired of looking at ads and SEO instead of information? Upstream is a Chrome extension that lets users run GPT with their Chrome tabs as context. Instead of scrolling through the noisy web, fire up an Upstream instruction to only get what you need.
+- [AIPRM for SEO](https://chrome.google.com/webstore/detail/aiprm-for-seo/ojnbohmppadfgpejeebfnmnknjdlckgj) — This extension adds a list of curated prompt templates for SEOs to ChatGPT. You get one-click access to: ✔️ Competitor Article Rewrite ✔️ Keyword intent ✔️ Clustering ✔️ Link Building ✔️ Content generation ✔️ FAQs & more!
+- [Roboto - Générateur de contenu](https://roboto.fr/) — Roboto is an artificial intelligence-based text and image generator that allows you to quickly and easily create high-quality content. With Roboto, you can generate text on any topic simply by using a few keywords.
+- [Proust](https://proust.app/) — Transcribe, translate, and edit YouTube video transcripts with ease with Proust. Unlock the power of video content and transform transcripts into actionable insights. Your go-to tool for transcript analysis.
+- [Ultimate GPToolkit](https://play.google.com/store/apps/details?id=com.neuralminds.ultimategptoolkit) — 🚀Meet Ultimate GPToolkit🤖: A new app containing 100+ GPT-4-powered AI tools🧰 to supercharge your content! Generate🔥social media posts, blogs, marketing copy & more. Boost🚀creativity, productivity, and success!🏆
+- [Mango SEO AI](https://mangoseo.io/) — Get rankings on the first page on search and grow your organic traffic with Mango. Mango SEO AI is the ultimate tool for small business and entrepreneurs, generate content at scale with built in programmatic SEO for every keyword/keyphrase. Try it today!
+- [cretorial AI](https://www.cretorial.ai/) — cretorial.ai is the ideal AI platform to help you effortlessly create extraordinary content. It's specifically designed to accommodate short and long-form text
+- [Starsky AI](https://starsky.pro/) — Take you content game to the next level with Starsky a Free AI Content Creator 🤖 Easy, Visually Engaging, Targeted Business Material + Our interface makes it easy to customize your content to suit your brand's tone and style ✅. Simplify Your Workflow Today!
+- [Brandsnap.ai](https://brandsnap.ai/) — BrandSnap.ai simplifies the challenge of finding the perfect brand name by seamlessly generating ideal domains, verifying trademark availability, and securing corresponding social media handles, saving you time and effort in your branding journey.
+- [AI Content Writer](https://contentrobot.io/) — Experience the future of content creation with our AI Writer. It's fast, efficient, & customizable, transforming your ideas into engaging content in seconds.
+- [Sentencefy](https://app.sentencefy.com/?ref=toolify) — Turn your ideas into blog posts in a flash with Sentencefy! Publish them in one click and boost your SEO in no time. All in multiple languages for a global audience. 🚀
+- [ContextAI](https://chrome.google.com/webstore/detail/contextai/hkhajfdbimpdgollnljpaokdiklfcmpm) — Get contextually intelligent AI replies instantly. This powerful extension leverages AI to generate content while utilizing page information for more accurate and relevant answers. Simply type "ai;" to unlock its potential.
+- [Precedent.io](https://precedent.io/) — Precedent is an analytics platform that helps SaaS companies track organic marketing ROI, then create high-converting content with our unique blend of data, AI, and in-house expertise.
+- [Raregenie](https://raregenie.com/) — Automatically generate blog articles, website copy, landing pages & digital ads for your business in seconds. Unleash the most advanced AI writer to boost your traffic and productivity.
+- [Autoblog GPT Blogging AI Blog](https://play.google.com/store/apps/details?id=com.securityinfinity.autoblogai) — Auto-generate Blog Posts: Say goodbye to writer's block! Autoblog GPT uses state-of-the-art language models to generate engaging and well-structured blog posts on any given topic. Simply provide a few keywords or prompts
+- [AiScribbler](https://aiscribbler.co/) — Get ready to write like a pro with AiScribbler. Say goodbye to juggling between multiple tools for writing Emails, Blogs, Ad Copy, Social media content and more. With AiScribbler, you can do it all in one place. Get 30+ Prominently Used Tools Under One Roof.
+- [Aify.co](https://poet.ly/?via=taywg) — Simply and quickly generate SEO-friendly articles of your blog referenced on Google, Google News, and others search engines. Get an article written by artificial intelligence in just a few minutes, as if it had been written by a professional writer.
+- [AI SEO Copilot by Askseo](https://www.askseo.online/) — Your AI SEO Copilot Discover what people are asking about. Get instant, raw, unparalleled search insight with AskSeoOnlie.
+- [BurnerPage AI](https://burnerpage.com/) — BurnerPage converts more of your customers by boosting your page conversion. Generative AI evolves your page content and runs constant experiments to continuously improve it. Performance data flows into a simple learning dashboard.
+- [CometCore AI](https://cometcore.co/) — Meet CometCore, the ultimate AI-powered platform! Multimedia, coding & content with AI agents, smart editing, automation, writing tools, marketing, SEO, even website building. Elevate your projects & experience the future of creative innovation today! 🚀
+- [AIWritingPal 智写助手](https://aiwritingpal.com/) — AIWritingPal: An intuitive, AI-empowered tool, adept at crafting top-notch text and visuals across languages. Your ultimate ally for creativity, amplifying productivity and trimming effort and time
+- [Schema Generator](https://www.scalesleek.com/schema-generator) — Scale Sleek's Schema Generator bolsters SEO by creating detailed schema markups. It enhances AI understanding of your site's content, improving visibility and click-through rates in search results.
+- [Automated AI Blog + Auto Posting](https://journalist.cafe/?aff=toolify) — What if you could create a blog with one click? What if that blog automatically generated articles? Now you can! With Journalist ✨
+- [Copymate](https://copymate.app/) — Copymate is your ultimate solution to effortlessly create dozens of high-quality, long-term and SEO optimized articles in just minutes! Publish created content directly to your WordPress site. Write content using the latest language model from OpenAI.
+- [CoMaker.ai](https://www.comaker.ai/) — 🚀 Introducing CoMaker.ai - The AI-Powered Content Creation Platform 🤖🖋 Create high-quality content with ease. CoMaker.ai lets you generate unique text, images, and templates using advanced AI models. From blog posts to resumes, CoMaker.ai has you covered.
+- [Sendero AI](https://sendero.ai/) — Maximize your Webflow project with AI Generated content and over 30+ fun AI tools using Sendero AI. Auto Sync, Integrates and can be your all-in-one publishing house for the greatest no-code platform (good 'ol webflow)
+- [QuillGenius - AI Copywriting Assistant](https://play.google.com/store/apps/details?id=com.quillgenius.aicopywritingassistant) — QuillGenius is an innovative Ai copywriting tool that helps you generate high-quality content in minutes.
+- [Clearphrase](https://www.clearphrase.io/) — Elevate your writing to the next level with Clearphrase. Transform your tone and effortlessly and create content that captivates your audience. You can do that for free of charge
+- [KritAI](https://kritai.site/) — Generate Code to increase your productivity while coding Create SEO-optimized and unique content for your blogs, ads, emails, and website 10X faster & save hours of work.
+- [Free GPT-4](https://shrinke.me/yjGIZZ) — Here is a new AI based on GPT-4 and totally free tell me what you think in comments 😊
+- [Pro Writing Kit](https://prowritingkit.com/) — Pro Writing Kit is the ultimate writing tool with AI chat for answering any query, generators for captions, emails, content, video scripts, and code in all languages. Create great content for social, web, or programming with ease.
+- [Pandarocket AI Suite](https://www.pandarocket.ai/) — Analyze product saturation, outsmart competitors, and make data-driven decisions. Generate copy from real user reviews, titles, descriptions and ads effortlessly. Save time, eliminate oversaturated products, and target effectively.
+- [Paraphrasingtool.ai](https://paraphrasingtool.ai/) — 💥 What can the paraphrasing tool assist you with? ⭐ Reword text ⭐ Avoid plagiarism ⭐ Improve clarity ⭐ Save time ⭐ Learn 💥 For whom is this paraphrasing tool designed? 1. Students 2. Writers 3. Bloggers 4. Marketers 5. Professionals 6. Researchers
+- [HyperSuggest](https://www.hypersuggest.com/) — HyperSuggest is an AI-powered content ideation and research tool that generates data-driven ideas for SEO-friendly content creation in a matter of seconds.
+- [EsyBlog](https://esyblog.com/) — Imagine you would be able to generate content and images and tables/charts from your datasets using AI.
+- [Keyword Camera](https://keyword.camera/) — Automate photo labeling for quick title, description, and keyword generation, ideal for stock photographers. It supports AI-generated content and exports tags compatible with multiple platforms, attracting creators looking to sell AI generated images.
+- [aiwriter.fi](https://aiwriter.fi/) — AI Writer – the ultimate tool for generating high-quality, engaging content in seconds. With and built-in affiliate program, you can earn money simply by referring others to our platform.
+- [Clout Check by hacksocial.ai](https://www.hacksocial.ai/clout-check) — Discover Clout Check by Hacksocial.ai - a tool to gauge your social media influence on Twitter & LinkedIn. Track your online presence, compare with others, and boost your digital impact. Unlock your full potential with Clout Check today!
+- [Instant Programmatic SEO](https://www.instantpseo.com/) — Instant helps you programmatically generate thousands of SEO landing pages for your site. Create a page for every location in the country, every integration you offer, or any other SEO strategy you want to deploy. Rank faster and drive more revenue with pSEO.
+- [VerbiAI: AI-powered SEO Content Creation](https://verbiai.com/) — VerbiAI helps boost your Shopify store's SEO ranking with 1-click AI SEO optimized product description, meta content and ad copy creation. This saves you time and money and eliminates the stress of content creation generated by ChatGPT.
+- [Neuron Make AI](https://neuronmake.com/) — Neuron Make, all-in-one AI tool for smart business, cutting-edge machine learning capabilities, ease-of-use, and cost-effectiveness make it an excellent platform for enterprises and individuals alike.
+- [Botlly.com - AI Content Generation Tool](https://botlly.com/) — Botlly.com is platform main objective is to help content creators save time and effort by automating the content generation process. With Botlly.com, users can simply input their topic or keywords and let the AI generate relevant content in seconds.
+- [ClevopyAI](https://clevopy.ai/) — ClevopyAI is an AI-powered tool to develop high-level marketing content for businesses and freelancers. Start Writing copy 10x times faster, captivate your audience, and conquer writer's block for good. Use 90+ Templates and an Image Generator.
+- [LongShot AI](https://longshot.ai/?deal=toolify79) — Go from idea to SEO content. Use creative power of AI with features like real time content, fact check, semantic SEO, custom AI, & more!
+- [Mark Copy ai](https://markcopy.ai/) — Write 3x faster with Mark Mark Copy is the perfect writing assistant for your copywriting. Powered by GPT-3, Mark can assist you with all your content with its 40+ templates available.
+- [Siedesk - Help Center & Knowledge Base](https://siedesk.com/en) — The all-in-one solution for creating and managing internal and external knowledge bases. Features include AI-assisted article writing, SSL security, SEO optimization, and customizable branding. Monitor Article performance and improve customer experience.
+- [Outranking](https://www.outranking.io/?via=toolify) — AI-powered SEO content strategy and execution platform for higher content ROI. Streamline content workflow between SEO manager, writers, editors. Give your content team super powers to grow your company’s bottom line.
+- [AIOAI](https://aioai.co/) — No-Code AI Platform comprising 10 AI Assistants, working as your Marketing and Communication force, 24x7 - Generating blogs, writing ads, curating leads, brainstorming ideas, crafting value proposition, and keeping you ahead of competition with analytics.
+- [ChatGPT for Amazon - Shulex VOC](https://chrome.google.com/webstore/detail/chatgpt-for-amazon-shulex/fchbhcjlkcdchcaklpkdofllfoimelgb) — Amazon Review Analysis and Listing Optimization by ChatGPT & Shulex The ChatGPT toolkits for Amazon Sellers! AI Google Extension for Amazon Sellers! Shulex VOC provides a quick and straightforward way to help Amazon sellers to do review analysis and listing optimization by using ChatGPT.
+- [Juice.ai](https://juice.ai/) — Juice.ai helps you scale up your blog with high-quality evergreen content that ranks on Google quickly and easily.
+- [SEO Content Assistant by SearchAtlas](https://linkgraph.io/seo-content-assistant) — We combined content optimization with AI to build the most powerful SEO content writing assistant. Expedite content production with automated keyword clusters, AI text generation, on-page SEO, and 1-click publish to WordPress, all in a single tool.
+- [Keyword Insights](https://www.keywordinsights.ai/?via=toolify) — Keyword insights utilise Geo-specific, live search engine result pages data to cluster keywords into similar groups while also working out their search intent. The output will save you hundreds of hours from your keyword research process.
+- [SmartWriteAI](https://smartwriteai.com/) — SmartWriteAI is an AI writing tool that utilizes natural language processing algorithms to assist writers in creating engaging and error-free content. The tool analyzes the writer's text, suggesting alternative phrasing, grammar corrections, and content structure improvements. SmartWriteAI also offers suggestions for keywords and phrases to optimize SEO, helping writers create content that is more discoverable online. The tool is easy to use, with an intuitive interface that makes it simple for users to integrate into their writing workflow. SmartWriteAI is an excellent choice for writers who want to produce high-quality content quickly and efficiently, without sacrificing readability or accuracy.
+- [Scalenut](https://scalenut.com/?fpr=toolify19) — Produce content that serves your business goals in a simple and scalable way. Guided workflow to complete blog in just 5 minutes!
+- [Wordhero](https://wordhero.co/?via=toolify) — With WordHero's AI technology, you can create original blog posts, social media content, emails, and more - in just seconds.
+- [growthbar](https://growthbarseo.com/?afmc=nn) — Write perfect SEO-friendly content for blog posts, website pages, and articles… with AI.
+- [CTRify](https://www.ctrify.com/?invite=XiVkY) — First AI-Powered SEO Action PlatformCreate websites that rank on Google by just giving one keyword to our Artificial Intelligence. Boost your SERPs rankings, organic CTR, Dwell time and Pogo Sticking thanks to our organic traffic from millions of real Desktop and Mobile devices connected from residential IPs of top Mobile Carriers from all locations of the World.
+- [Spinrewriter](https://www.spinrewriter.com/?ref=77ecb) — Need unique content? Watch how to rewrite a single article into 500 articles in 45 seconds.With ENL technology, Spin Rewriter is the perfect tool for SEO specialists that need unique, human-quality content to rank higher on Google.
+- [Kafkai](https://kafkai.com/?via=toolify) — Kafkai is a machine-learning algorithm that can write articles from scratch. Cutting-edge technology for marketers and SEOs.
+- [Closers Copy](https://www.artspace.ai/lifetime?ref=r28h9) — Boost Your Sales with SEO Optimized Blogs and Irresistible Marketing Copy.Leverage the secrets of the most powerful copy in the world ...and let your copywriting robot bring them to life!
+- [Topicmojo](https://topicmojo.com/) — Topic mojo is an AI tool for content research. Get analysis features that will help you grow your online business.
+- [Neuronwriter](https://app.neuronwriter.com/ar/40887dc758a57b9fd932edaddd7eb219) — Optimize your website content so Google adores it. Advanced content editor with semantic models (NLP), Google SERP analysis, and competition data.NEURONwriter helps you to plan and optimize content with user intent in mind!
+- [Compar](https://compar.ai/?wpam_id=30) — AI Powered Content Analyses.
+- [Typli](https://typli.ai/?ref=toolify) — The most intuitive A.I Content tool which combines AI Writing and an SEO Assistant.
+- [BrameWork](https://bramework.com/) — Write Blog Posts 5X Faster. Bramework is an easy-to-use AI writer that helps bloggers, freelancers, and agencies save hours per blog post.
+- [Eilla AI](https://eilla.ai/?via=toolify) — Eilla.ai is an AI-powered assistant that generates high-quality content for your business, blogs, ads, emails and realistic images or art. Get started for free, no credit card required!
+- [Writey AI](https://writey.ai/) — Changing the way content is created. Create content faster with artificial intelligence. Most advanced language A.I. First true free plagiarism A.I with original and researched content, check Writey A.I in action
+- [AI-Writer](https://ai-writer.com/?via=toolify20) — AI-Writer is the most accurate content generation platform. Uses state-of-the-art AI writing models to generate articles from just a headline.
+- [Keywrds.ai](https://keywrds.ai/) — Keywrds.ai is a keyword research and content ideation tool utilizing GPT. Built to be able to find niche relevant keywords, as well a generate questions, topics and blog post outlines. With Keywrds.ai you can scrape the Google 'People Also Ask' questions and automatically generate answers for them.
+- [SEOmatic AI](https://app.seomatic.ai/?via=im9h8rjfm3az9z2tr5ih) — SEOmatic helps you automate and scale your content marketing with Programmatic SEO and AI. Set up a website for SEO in 10 minutes. No coding or design skills required.
+- [Seo.ai](https://seo.ai/) — SEO.ai lets you harness the superpowers of world-leading generative artificial intelligence for generating high-quality SEO keyword research and AI copywriting.
+- [Evolup](https://evolup.com/?afmc=4y11ih) — A tool that makes it simple for users to start their own affiliate store. Strong artificial intelligence, Amazon synchronisation, cutting-edge SEO features, hosting and installation of the solution, and more are all made available. Additionally, it has a full dashboard for managing SEO, automatic product import, and availability and price synchronisation. Evolup offers monthly or annual plans, as well as a 7-day free trial with no credit card or commitment necessary.
+- [Blog Booster](https://blogbooster.ai/) — AI will generate a list of subjects dedicated to your blog and then write an article several times a month and automatically publish it on your website.Thanks to this you will gain SEO booster for your website. Cyclical adding content on website works perfect for SEO.Thanks to our texts you will gain more traffic to your website and this will result in more sales.
+- [Optimo](https://askoptimo.com/) — Optimo, produced by FATJOE, is a free AI-powered marketing program that simplifies and accelerates the marketing process. It comes with a multitude of tools, including Instagram captions, ads, copywriting, SEO, video and email, to help marketers quickly and easily complete their duties. It also offers popular services like blog post titles, keyword clusters, blog post briefs, Facebook ads and Google ad headlines.
+- [Copyleaks](https://copyleaks.com/) — AI-powered text analysis to identify potential plagiarism and paraphrasing across nearly every language, uncover AI-generated content, verify authenticity and ownership, and empower error-free writing.
+- [Harpa.ai](https://harpa.ai/) — HARPA AI is a Chrome Extension and AI-powered NoCode RPA platform that saves time and money by automating tasks on the web for you.It provides AI answers to search queries, summarizes web pages, extracts structural data, tracks product prices and stock availability, monitors articles and legislations, detects changes in competitor sites and more.HARPA AI uses a hybrid AI engine built on top of ChatGPT and its own Machine Learning to perform these web automation tasks.
+- [Content At Scale](https://contentatscale.ai/?fpr=toolify89) — Need to produce SEO-optimized content at scale? Our AI takes what is already working based on top ranking content for your target keywords, then writes completely fresh content modeled off of that. You no longer need to worry if a writer has experience in a given industry, no need to pass down knowledge of your existing content to new writers, and no more trying AI content tools that lack quality, take up time, and can be detected as AI content.
+- [Detect GPT](https://chrome.google.com/webstore/detail/detect-gpt/oadkgbgppkhoaaoepjbcnjejmkknaobg/related) — Find out if the pages you browse contain AI-generated content.Detect GPT scans the content of the webpage you are viewing and analyzes it to identify if any of the content has been generated using the GPT language model.
+- [Mentioned](https://www.mentioned.ai/) — Influencer outreach & link building on auto-pilot.We scan your content to identify people and companies you've mentioned, then, send email campaigns to let them know.
+- [VidIq](https://vidiq.com/futurepedia) — VidIQ is a SaaS product designed to help YouTube creators find topics and keywords for their videos. VidIQ's AI features include personalized prompts for your next video, view prediction count, and predictive analytics.
+- [Copymatic](https://copymatic.ai/?via=toolify) — Generate Content & Copy In Seconds with AIUse AI to boost your traffic and save hours of work. Automatically write unique, engaging and high-quality copy or content: from long-form blog posts or landing pages to digital ads in seconds.
+- [Article Fiesta](https://articlefiesta.com/?af=bunkmate-inferior) — An AI writer to help you create articles for your website or blog. All you need to provide is your keyword, and we will take care of the rest. Our AI robot will create long-form, SEO-ready articles ready to be published on your site today. Don't bother with other sites which just write content. Article Fiesta adds rich, royalty-free images, SEO in article ranking features, and can even auto-build internal links from within the article to your website content. Try us free. No credit card needed.
+- [CheckForAI](https://checkforai.com/) — Detect AI Written Text in Essays and Emails. Their analysis leverages the combination of Open AI’s existing Roberta-base model for GPT detection, and our own proprietary models.
+- [Writesonic](https://writesonic.com/?via=toolify98) — Writesonic is an AI writer that creates SEO-friendly content for blogs, Facebook ads, Google ads, and Shopify for free. Our paraphrasing tool lets you rephrase entire articles instantly.
+- [Moonbeam](https://gomoonbeam.com/?via=toolify) — Moonbeam's AI will give you everything you need to write killer long form content. Become 2x Better at Writing in 10 Minutes.
+- [SheetAI.app](https://sheetai.app/?via=toolify) — Available for Google Sheets. Use AI to transform your text instructions into a Google Sheet formula quickly. Has use cases in generating programmatic SEO content, personalized emails and many more.
+- [AIcontentfy](https://aicontentfy.com/) — Revolutionize your content creation process with our advanced AI with a fraction of your old content budget. High-quality articles generated automatically.
+- [Anypod](https://www.anypod.ai/) — A website made with Typedream.
+- [AtOnce](https://atonce.com/) — AtOnce is the best AI writer, AI content generator & CRM. Save 90% of your time with AtOnce's AI. Write blog posts, ads, AI images & emails in minutes.
+- [Bladerunner](https://www.bladerunner.ai/) — Browser extension that highlights GPT-generated text on the page. Great for seeing fake product reviews, comments, articles, etc.
+- [ChatGPT for Search Engines](https://chatonai.org/) — Display ChatGPT response alongside Google, Bing, DuckDuckGo Search results
+- [Contentedge](https://www.contentedge.com/) — Our AI-powered copywriting & SEO content optimization software helps individuals & businesses create engaging content that converts. Get started for free today!
+- [Context Search](https://addcontext.xyz/create) — Audio & Video Chatbots
+- [Embolden](https://embolden.co/) — Embolden uses AI to help you write everything from emails to product descriptions for your ecommerce business.
+- [Enwrite](https://enwrite.co/) — Enwrite is an AI-powered content creation tool that helps businesses and individuals save time and effort while creating high-quality, SEO-optimized content. Generate titles, descriptions, and full articles by simply inputting your desired keywords and topic. Streamline your content creation process and improve your SEO with Enwrite's advanced algorithms and project management features.
+- [Everypixel](https://www.everypixel.com/) — Stock image finder for all who hate bad stock photos. Use it to find the best licensed images for the lowest price. More than 50 image sources.
+- [GhostWryter](https://ghostwryter.net/) — With GhostWryter you write your SEO texts, blog posts and other marketing content with the latest AI models from OpenAI™ GPT.
+- [INK](https://inkforall.com/) — Think you can't write great copy? Think again! With INK, you can craft original articles, descriptions, headlines, Google ads, and more.
+- [Komo AI](https://komo.ai/) — Komo Search is a search engine powered by generative AI. It's private, fast, and has no ads.
+- [MagicBlog](https://magicblog.ai/) — Write high-quality long-form blog content using our AI that's 100% original and SEO optimized in just one click. Get your first 1,500 words free! Generate now!
+- [NeevaAI](https://neeva.com/) — Did you know 40% of search results are ads? Created by ex-Google execs, Neeva only shows you real results. No ads or affiliate links ever.
+- [Phind](https://phind.com/) — Get instant answers, explanations, and examples for all of your technical questions.
+- [Rewind](https://www.rewind.ai/) — The search engine for your life. Find anything you've seen, said, or heard.
+- [SEOCopy](https://seocopy.ai/) — SEOCopy.ai is a time-saving tool that allows you to generate new SEO copy or rewrite your website's existing copy using advanced AI.
+- [Seowebsearch](https://www.seowebsearch.com/) — Blog Post Generator
+- [SplashAI](https://www.splashai.art/login) — SplashAI is a Figma plugin, search engine and AI image generator.
+- [Wizishop](https://wizishop.com/) — Create an ecommerce website and start selling your products online. 15-Day free trial. No credit card required.
+- [Wordkraft](https://wordkraft.ai/) — Wordkraft AI copywriting and content generator is the perfect solution for content marketers, bloggers, businesses and individuals who wants to boost there business.
+- [Zevi](https://www.zevi.ai/) — Zevi is an neural search engine for ecommerce brands. It enables website's search and merchandising functionality, improving user experience, and sales performance.
+- [Serplux](https://serplux.com/) — Supercharge your SEO and content workflows with Serplux's AI-powered agents. Automate insights, accelerate organic growth, and unlock revenue - all without lifting a finger.
+- [toprank](https://github.com/nowork-studio/toprank) — Open-source (MIT) Claude Code plugin with 9 SEO and Google Ads skills. Connects Google Search Console, PageSpeed Insights, and Google Ads API; rewrites meta tags, generates JSON-LD schema markup, and ships fixes directly to WordPress, Strapi, Contentful, or Ghost. 107 stars.
+- [Parse](https://parse.gl/) — AI brand visibility analytics that tracks how your brand appears in ChatGPT and Google AI Overviews. Parse Score benchmarks, citation diagnostics, and 577,000+ brands tracked.
+- [Sitewalk](https://sitewalkseo.com/) — Runs technical SEO audits inside ChatGPT, ranks what to fix first and emails owners when a new serious problem appears.
+
+<a id="category-17"></a>
+## 🧑‍💼 Job & Career
+
+- [AI Dev Jobs](https://aidevboard.com/) — Curated board of 8,400+ AI/ML engineering jobs from 480+ companies, with a free public REST API and MCP server for agents to search roles by skill, location, and salary.
+- [AI Rental Cover Letter](https://sharehouse.app/ai) — Stand out from the crowd with an AI-Powered Rental Cover Letter. With an AI-Powered Rental Reference, renters can quickly and easily generate cover letters that are tailored to their specific needs and situations, giving them a better chance of securing a rental property.
+- [AI Resume Editor](https://www.rezi.ai/ai-resume-editor) — 1-click perfect your resume content by instantly re-writing your bullet points following the best practices in the industry with ATS-friendly ai resume builder.
+- [ApplicantAI](https://www.applicantai.com/welcome) — Generate Resumes and Cover Letters throught the power of AI
+- [Campbell](https://review.gobudapest.io/) — Writing the effective performance review with AI
+- [Cover Letter AI](https://coverletter-ai.com/) — The ultimate tool for crafting the perfect cover letter
+- [Coverler](https://coverler.com/) — Coverler creates cover letters for job applications in seconds. The letters are based on applicant resume and vacancy details so are unique and save hours on manual writing.
+- [coverletter.app](https://coverletter.app/) — Our AI-generated cover letters offer a range of features to help you stand out from the competition and increase your chances of getting hired.
+- [Coverletterwrite](https://coverletterwrite.com/) — Ask AI to write a personalized cover letter.
+- [Coverquick](https://www.coverquick.co/) — Apply with confidence.
+- [Geniusreview](https://geniusreview.xyz/) — Save tons of hours by using GeniusReview to get tailored answers to your performance review questions.
+- [Hire Hoc](https://hirehoc.com/) — Hire Hoc | The AI Powered Hiring Tool
+- [Hirex.ai](https://www.hirex.ai/) — Welcome to hirex.ai, a no-code AI platform to build voice-based bots that conduct and score interviews at scale. Get the complete suite of assessments tools like coding interviews, MCQ tests, hackathons, video interviews, and WhatsApp chatbots all under single dashboard. Conduct more than 10,000 interviews in a day using voice-based bots without human intervention at scale.
+- [HireYaY](https://hireyay.com/) — 92% of job seekers do not finish their online application. With HireYaY, you will never miss a qualified candidate again.
+- [JD Generator](https://hirequotient.com/free-jd-generator) — Make a stellar Job Description in minutes and make better hires with HireQuotient’s online JD Generator. Get Started for Free!
+- [JobtitlesAI](https://jobtitlesai.com/) — Categorize job titles by field (sales, finance, I.T...) and position (executive, management, assistant...) so you can automate your lead qualification. Clean your CRM, prioritize LinkedIn profiles, organize job offers, and more
+- [Kickresume](https://www.kickresume.com/en/) — Create your best resume yet. Online resume and cover letter builder used by 2,000,000+ job seekers worldwide. Professional templates approved by recruiters.
+- [LazyApply](https://lazyapply.com/cover-letter-generator) — Generate catchy and convincing cover letter using LazyApply AI cover letter generator tool.
+- [MajorGen](https://www.majorgen.com/) — MajorGen helps you create professional resumes and cover letters in just seconds with the power of AI.
+- [Moly](https://moly.ai/) — The AI Assistant for Recruiters
+- [NetworkAI](https://www.wonsulting.com/networkai) — NetworkAI shows you who to connect with and what to say. Grow your LinkedIn network with speed, quality, and ease. ????
+- [Paralegal AI](https://www.legalquestions.help/) — AI Powered Legal Research and Summaries.
+- [Proposal Genie](https://chrome.google.com/webstore/detail/proposal-genie/fogoljmljcflnonheindbcbgdkijiahn) — An AI-based Tool that helps freelancers to generate a proposal for a job in Upwork using minimal inputs form user.
+- [Recommendme](https://www.recommendme.to/) — AI powered recommendation, reference and cover letter writer.
+- [Resign](https://www.resign.ai/) — When it comes to quitting a job, the most important thing you can do is give your employer enough notice so they have time to find a replacement. One way of
+- [ResumAI](https://www.wonsulting.com/resumai) — Stop wasting time on resumes. Automatically create the perfect resume for free with ResumAI, your AI powered resume creator. Backed by career and job finding experts. ????
+- [Resume Check](https://resumecheck.net/) — Correct your Resume with GPT3 🤖 Use AI to make your Resume stand out and be without grammar mistakes.
+- [Resume Studio](https://resumestudio.careers/) — Looking for a resume builder? Check out Resume studio - it's simple and easy to use! With our AI-powered functionalities, you can create a resume in minutes !
+- [Resume Worded](https://resumeworded.com/index.php) — Our online resume and LinkedIn grader instantly scores your resume and LinkedIn profile and gives you detailed feedback on how to get more opportunities and interviews.
+- [Writemeacoverletter](https://writemeacoverletter.com/) — Generate a cover letter in seconds using AI. Just upload your CV, share a link to the job you want, and we'll do the rest.
+- [Your Cover Letter](https://yourcoverletter.com/) — Apply for your dream jobs using our AI Cover Letter builder. Add your Resume and the Job Description to generate a Cover Letter in seconds.
+- [SweetSpot](https://www.sweetspot.so/) — Government contract bidding made easy.
+- [Mano](https://www.usemano.com/) — Do more with expert agents and 1-click actions.
+- [Extend](https://www.extend.app/) — AI-Powered workflows for unstructured data.
+- [VisaCanvas](https://visacanvas.com/) — AI-powered EB1A and NIW visa eligibility assessment tool that evaluates your profile against all 10 USCIS extraordinary ability criteria with detailed scoring and guidance.
+- [CareerBldr](https://careerbldr.com/) — AI resume builder that tailors your resume to each job post, checks ATS fit and writes cover letters.
+- [Tivrin](https://tivrin.com/) — Global job search and hiring platform with 500,000+ open roles across 34,000+ direct company career sites in 28 global markets, 1-click autofill browser extension, ATS resume tailoring, employer-stated salary benchmarks, and a public MCP server.
+
+<a id="category-18"></a>
+## 🎓 Notes & Studying
+
+- [AI Paraphrasing Tool](https://contentbot.ai/paraphrasing-tool) — Use the world's most advanced artificial intelligence to paraphrase content on the fly. From full articles to product descriptions, our paraphrasing tool will rewrite any content you like with AI!
+- [chatGPT save history to Notion](https://chrome.google.com/webstore/detail/chatgpt-save-history-to-n/ddjioimofpjakfcpimdlbicbljlmfbac) — A chrome extension that saves chatGPT conversation to notion by converting html to markdown and then markdown to notion blocks.
+- [MindMap AI](https://mindmapai.app/text-summarizer) — Convert PDFs, videos, text into structured mind maps with AI Copilot
+- [DetangleAI](https://detangle.ai/) — Summarize any video, audio or text using AI
+- [Gimme Summary AI](https://gimmesummary.ai/) — Free chrome extension to summarize articles on the web using ChatGPT AI
+- [Glasp](https://glasp.co/ai-writing) — Glasp is a social web highlighter that people can highlight and organize quotes and thoughts from the web, and access other like-minded people’s learning.
+- [Headline-ai](https://headline-ai.com/) — Using advanced AI to quickly and accurately summarize news content, academic articles and more
+- [Intelligent paraphraser](https://aiseo.ai/tools/paraphrasing-tool.html) — AISEO Free paraphrasing tool. It allows you to paraphrase and change tone of your content with as high as 70-100% uniqueness with one click.
+- [MagicSlides](https://www.magicslides.app/) — MagicSlides is a Google Slide add-on is AI-Powered Text To Presentation Tool that summarizes and creates presentation slides from any piece of text.
+- [Motionit](https://www.motionit.ai/) — MotionIt.ai is a cutting-edge platform that uses artificial intelligence to generate stunning slides and videos for a wide range of purposes, including startup pitch decks, conference presentations, and more. With MotionIt.ai, it's easy to create professional-quality content in just a few simple steps. Plus, you can export your slides to Google Slides or download them as a PowerPoint (PPTX) or PDF file, giving you complete flexibility and control over your presentations.
+- [Notion AI](https://www.notion.so/product/ai) — Leverage the power of AI in any Notion page. Now in private alpha.
+- [Reflect AI](https://reflect.app/) — Reflect keeps track of your thoughts, books, and meetings.
+- [Rephrasely](https://rephrasely.com/) — Rephrasely Offers 12 FREE Modes that Will Paraphrase, Rewrite, And Change The Content Of Your Text While Retaining The Meaning.
+- [Scott AI](https://getscott.io/) — AI generated conversation summaries & replies
+- [SkimIt](https://www.skimit.ai/) — Email your article to our SkimIt.ai app, and we'll send you back an ai-generated summary of your article.
+- [Slidesai](https://www.slidesai.io/) — SlidesAI is an AI-Powered Text To Presentation Tool that summarizes and creates presentation slides from any piece of text.
+- [Squish](https://chrome.google.com/webstore/detail/squish/iinmigjlcpeckfihbbfajpkiilfmakff) — Summarize any article in just five seconds using AI
+- [Summate](https://summate.it/) — Summarize web articles.
+- [Supernormal](https://supernormal.com/) — Supernormal AI automatically transcribes and writes the meeting notes for Google Meet. Save five to ten minutes every meeting. Instantly shareable to Google Drive, Notion, Quip, Slack, Hubspot, Salesforce and more.
+- [TLDR This](https://tldrthis.com/) — TLDR This is a Free online text summarizing tool that automatically condenses long articles, documents, essays, or papers into key summary paragraphs using state-of-the-art AI.
+- [Upword](https://www.upword.ai/) — Capture the key takeaways with Upword’s AI, create personalized summary docs and manage your knowledge. Upword transforms content into knowledge.
+- [Wordfixerbot](https://www.wordfixerbot.com/) — WordfixerBot's Paraphrasing Tool is the perfect tool to help you quickly and accurately rephrase any texts, sentences, articles, paragraphs, papers, or documents. Get started now and make your writing stand out!
+- [Wordtune Read](https://www.wordtune.com/read) — Wordtune Read is an AI reader that summarizes long documents so you can understand more, faster.
+
+<a id="category-19"></a>
+## 🎹 Music & Lyrics
+
+- [AI Lyrics Generator](https://theselyricsdonotexist.com/) — Generate your own song lyrics for any topic, also choose lyrics genre and lyrics mood
+- [AIbstract](https://aibstract.fr/) — Your Music, Unique, Like You
+- [Aiva](https://aiva.ai/) — AIVA, the Artificial Intelligence music composer that creates original & personalized music for your projects.
+- [Amper AI](https://www.ampermusic.com/) — Shutterstock.AI saves time and money. Launch campaigns with confidence, thanks to data-backed insights, predictions, and recommendations.
+- [Cyanite](https://cyanite.ai/) — Cyanite is an effective music search and tagging engine. Unlock the value of your music catalog.
+- [Daft Art](https://www.daftart.ai/) — Daft allows you to create an amazing, high quality artwork for your album cover within a few minutes, powered by AI.
+- [Ecrett Music](https://ecrettmusic.com/) — Easy way to create royalty free music.
+- [Evoke Music](https://evokemusic.ai/) — Evoke Music is a royalty-free music library made with AI.
+- [Infinite Drum Machine](https://experiments.withgoogle.com/ai/drum-machine/view/) — The Infinite Drum Machine
+- [LALAL.AI Voice Cleaner](https://www.lalal.ai/) — Split vocal and instrumental tracks quickly and accurately with LALAL.AI. Upload any audio file and receive high-quality extracted tracks in a few seconds.
+- [Moises App](https://moises.ai/) — The best app for practicing music. Remove vocals, separate instruments, master your tracks, and remix songs with the power of AI. Try it today!
+- [Musenet](https://openai.com/blog/musenet/) — We’ve created Musenet, a deep neural network that can generate 4-minute musical compositions with 10 different instruments and can combine styles from country to Mozart to the Beatles.
+- [Musico](https://www.musi-co.com/) — Musico is an AI-driven software engine that generates music. It can react to gesture, movement, code or other sound.
+- [Orb Producer](https://www.orbplugins.com/orb-producer-suite/) — Orb Producer Suite is a set of 4 unique AI music plugins, computing infinite patterns, chord progressions, melodies , basslines and arpeggios
+- [PlaylistAI](https://www.playlistai.app/) — The best app for making playlists on Spotify and Apple Music. Create playlists from AI prompts, images, videos, and your most-listened-to music.
+- [Raplyrics](https://raplyrics.eu/) — AI generated rap music lyrics, compose in the styles of your preferred artists.
+- [Riffusion](https://www.riffusion.com/) — Stable diffusion for real-time music generation
+- [Songmastr](https://www.songmastr.com/) — Master your song to a commercial reference track automatically using AI. FREE (7/week) & no registration.
+- [Songtell](https://www.songtell.com/) — Unlock the hidden depths of your favorite songs with the help of AI. Discover the true meaning behind the lyrics you love with Songtell.
+- [Suede](https://suedeai.ai) — AI music and video generation with automatic on-chain ownership and licensing/royalty routing.
+- [Soundful](https://soundful.com/) — Soundful is an AI Music Generator platform that enables content creators and music artists to create unlimited tracks and monetize music.
+- [Soundraw](https://soundraw.io/) — Your personal AI music generator.
+- [Staccato](https://staccato.ai/) — Generative AI for musicians & lyricists.
+- [Synthesizer V](https://dreamtonics.com/en/synthesizerv/) — Synthesizer V | Dreamtonics 株式会社
+- [Tunes For Tales](https://tunesfortales.fun/) — Recommends songs that vibe with your story and emotions.
+- [AceTagGen](https://acetaggen.com) — Structured prompt builder for Suno AI. 12-step tag picker with a few thousand tested tags and an open-source scorer on npm. Free core, no signup.
+- [GrooveSheet](https://www.groovesheet.net/) — Turns any song into sheet music for drums, piano, guitar and bass, a chord chart, isolated stems and MIDI. Export PDF, MusicXML or Guitar Pro. Free 30-second preview of any song.
+
+<a id="category-20"></a>
+## 📥 Emails
+
+- [BaruaAI](https://baruaai.com/) — Save time and effort with AI email sequence generation
+- [Begone, Spammer](https://begonespammer.com/) — M64 is home to independent artists, strategists, and tinkerers. We make micro products, produce music, and help companies ship creative ideas that stand out in a crowded online world.
+- [Bestregards](https://bestregards.app/) — An AI that replies to your e-mail and messages.
+- [ChatGPT Writer](https://chatgptwriter.ai/) — Free Chrome extension to generate entire emails and messages using ChatGPT AI. All sites are supported and enhanced support for Gmail.
+- [DraftLab](https://draftlab.ai/) — Fight writer's block and achieve inbox zero. DraftLab is an AI-powered Gmail copilot that generates high-quality email replies for you.
+- [Ellie](https://ellieai.com/) — Ellie learns from your writing style and crafts replies as if they were written by you
+- [EmailTriager](https://emailtriager.com/) — At EmailTriager, we build products that do work on your behalf.
+- [Ghostwrite](https://chrome.google.com/webstore/detail/ghostwrite-chatgpt-email/fbjnnjochaopepfjpngghafgnafebkjh) — A ChatGPT powered AI email writing assistant.
+- [helper.email](https://helper.email/) — Get GPT to write your emails, summarize long threads, and more — from any email client.
+- [Hoppy Copy](https://www.hoppycopy.co/) — Hoppy Copy: AI Email Marketing Copywriting Platform
+- [Hotreachai](https://hotreachai.com/) — Hot Reach AI: Generate First Lines For Cold Outreach Using Artificial Intelligence
+- [InboxPro](https://inboxpro.io/) — InboxPro is a suite of tools for gmail: AI-powered email assistant, Calendar scheduling, Email Tracking, Templates, Auto-Followups, Email analytics.
+- [Infomail.AI](https://www.infomail.ai/) — Email marketing tool using AI to generate content for all types of use: newsletters, landing pages, blogs, social networks, summaries, reworkings, translations, etc.. Numerous available templates. Free trial.
+- [Octie.ai](https://octie.ai/) — Write emails, product descriptions, and more, with A.I. Created by Octane AI.
+- [Politepost](https://www.politepost.net/) — Make sure your emails are professional and suitable for the workplace. Write your draft with all your slang and expletives, and our AI bot will rewrite and clean up the text. Professional emails in seconds.
+- [Quicklines](https://www.quicklines.ai/) — Quicklines is your new AI powered cold outreach assistant. We help you scale your cold email campaigns with our in-depth social scraping and natural language first-line writing platform.
+- [Rapidreply](https://rapidreply.ai/) — Save 30 minutes a day writing emails
+- [Recruiting Emails AI by Dover](https://recruitingemails.ai/get-started) — Dover - Generate Customized Recruiting Emails
+- [Rephrasee](https://www.rephrasee.com/) — This tool utilizes Artificial Intelligence to help you with rephrasing, translating, and proofreading. Get the highest quality help with your written content, quickly and accurately with AI-powered technology.
+- [ReplAI](https://repl-ai.com/) — Focus on your point. Let us take the sh\*t.
+- [Reply](https://reply.io/) — Reply is a multichannel sales engagement platform that automates email search, LinkedIn outreach, personal emails, SMS and WhatsApp messages, calls, and tasks, while Sales can focus on what really matters - closing deals.
+- [Respondable](https://www.boomeranggmail.com/respondable/) — Boomerang Respondable is an assistant that uses artificial intelligence to help you write more effective emails in real-time.
+- [Robin](https://www.hellorobin.ai/) — With Robin AI, you can easily and effectively reach out to leads, conduct research, and handle initial outreach - all without the need for a human sales associate.
+- [superReply](https://superreply.co/) — The Email Response Hack You've Been Waiting For | Easily send effective replies with tailored responses without writing from scratch.
+- [Onesta](https://www.onesta.ai/) — Find the best financial advisor based on client reviews and more. Search by fee-only, fiduciary, robo advisor, cfa, cpa, retirement planning, and more.
+
+<a id="category-21"></a>
+## ❓ Q & A
+
+- [AI Office Bot](https://aiofficebot.com/) — Generate & Explain formulas with AI on Airtable, Google Sheets, or Excel. Also support AI How Tos for Microsoft Office and Creative Suite
+- [Albus](https://www.springworks.in/albus/) — Albus uses natural language processing technology to help you find answers to all your questions without leaving Slack & MS Teams. Have the power of ChatGPT now right inside your Workspace!
+- [Alfred](https://www.alfredsearch.com/) — Alfred is a new AI-powered search and content creation engine, combining ads-free search and content creation into one easy-to-use app experience. With Alfred, searching and finding information has never been easier or more convenient. Try it now and experience the future of search and content creation.
+- [Algo](https://algo.chatbotkit.com/) — Algo Personal AI Assistant | ChatBotKit | Apps | ChatBotKi
+- [All Search AI](https://www.allsearch.ai/) — Search across content of 1000s of books
+- [AskNow](https://www.asknow.ai/) — AskNow is a platform where you can ask any question and get a personalized answer from your favorite personalities.
+- [AskThee](https://askthee.vercel.app/) — Ask 3 questions a day to big thinkers and scientist, feed your curiosity.
+- [Brainfi](https://www.brainfi.sh/) — Brainfish is the world's first AI-powered knowledgebase that proofreads and suggests improvements to your help articles, as well as generating articles based on prompts.
+- [CFRexplorer](https://cfrexplorer.com/) — CFR Explorer is an app that utilizes the latest AI technology to allow pilots to get quick answers to their questions about aviation regulations.
+- [Comntai](https://comntai.com/) — Comntai – A FAQ Widget Powered By AI
+- [Huberman AI](https://huberman.rile.yt/) — Use AI to explore the wisdom of The Huberman Lab.
+- [Jeeves](https://www.therocketbrew.com/jeeves) — Your data insights should be instant. Introducing Jeeves. Ask questions, get answers, without the nasty spreadsheet formulas. Try today for free!
+- [Konjer](https://www.konjer.xyz/) — Ask a book about itself. Revisit old ideas or discover new ones. Absorb knowledge through conversation.
+- [Perplexity AI](https://www.perplexity.ai/) — Perplexity AI unlocks the power of knowledge with information discovery and sharing. Ask anything.
+- [PersonalAI](https://www.personal.ai/) — Generate new ideas, recall key concepts, and write original content and at the speed of thought.
+- [QuizGrowth](https://quizgrowth.com/) — With just a few clicks, automatically generate quizzes from your content to drive user engagement & sales!
+- [Quizwhiz](https://www.quizwhiz.ai/) — Provide a body of text and get AI generated Questions and Answers, along with their Multiple-Choice options.
+- [Rationale](https://rationale.jina.ai/) — See two sides of the coin, make rational decisions. Use GPT and in-context learning to analyze pros & cons, cost-benefit, SWOT, multi-option, and outcomes. Rationale helps you make well-rounded decisions.
+- [Talk to Books](https://books.google.com/talktobooks/) — Browse passages from books using experimental AI
+- [Universal Data](https://generate.universaldata.io/) — Universal Data Generator
+- [Web ChatGPT](https://chrome.google.com/webstore/detail/webchatgpt/lpfemeioodjbpieminkklglpmhlngfcn) — Augment your ChatGPT prompts with relevant results from the web.
+- [Wolframalpha](https://www.wolframalpha.com/) — Wolfram|Alpha brings expert-level knowledge and capabilities to the broadest possible range of people—spanning all professions and education levels.
+
+<a id="category-22"></a>
+## 🧚 Stories & Kids
+
+- [Artflow](https://artflow.ai/) — Create Custom Avatar from Text
+- [BedtimeStory](https://www.bedtimestory.ai/) — Create instant, personalised bedtime stories created in seconds using AI. Incorporate your child and family members as characters, add genre, art style, moral, and more.
+- [Childbook](https://www.childbook.ai/) — Your book will be personalized with characters, pictures and story. The story and illustrations also have a text-to-speech feature and can be listened to.
+- [Dreamily](https://dreamily.ai/dashboard/novels) — Multiverse, written by you and AI
+- [Driary](https://driary.com/) — What did you dream about last night?
+- [Fabled](https://fabled.ai/welcome) — Sign up for AI-powered, illustrated stories!
+- [InstaNovel](https://instanovel.ai/) — InstaNovel - Generate your Novel with AI
+- [Kidotail](https://www.kidotail.com/) — Unique personalized fairytales using AI for your kids.
+- [Maigic Book](https://www.maigic.world/) — Create endless stories with illustrations using AI and user inputs with Magic Book. Fully customizable and available on iPhone, iPad, and Mac. Download now and start creating magic!
+- [MakeMyTale](https://makemytale.com/) — MakeMyTale is a revolutionary story creation platform, powered by AI, that allows users to effortlessly create their own unique stories. By selecting a theme and characters, the platform generates a personalized tale that comes to life. MakeMyTale harnesses the power of AI to empower users to share their creativity and imagination with others. Additionally, AI technology generates audio and video versions of the story, making it accessible to a wider audience.
+- [novelistAI](https://novelistai.com/) — NovelistAI is a website that uses artificial intelligence to generate unique stories, novels, and interactive books. Choose from a variety of genres and styles to create your own personalized reading experience.
+- [Once Upon A Bot](https://onceuponabot.com/) — Create stories with AI
+- [Rick and Mortify](https://rickandmortify.com/) — An AI playground for creating new Rick and Morty episodes.
+- [Scarlettpanda](https://www.scarlettpanda.com/) — Scarlett Panda - use our magic to generate customized bedtime stories featuring your friends and family.
+- [StoriesbyAI](https://storiesby.ai/) — Unique tales written, illustrated, and narrated with AI. Click to read Stories by AI, a Substack publication with thousands of readers.
+- [Storya](https://www.storya.app/) — Create and Enhance Your Story with Artificial Intelligence. Discover AI tools for Narration and Smart Translation. Design with our incredible AI Art Generator.
+- [Storywizard](https://www.storywizard.ai/) — Storywizard uses AI to help you generate astonishing stories for children with vivid images and beautiful plots.
+- [Talestime](https://talestime.io/) — Create your customized bedtime story on TalesTime. The only boundry is your imagination!
+- [We Made a Story](https://www.wemadeastory.com/) — 'We Made a Story' uses AI to create stories for children with stunning illustrations
+- [What on earth?](https://www.whatonearth.xyz/) — Search the internet on WhatOnEarth!
+- [AISP](https://tryaisp.com) — Turns a story idea into episodes with consistent characters.
+
+<a id="category-23"></a>
+## 💡 Idea Generation
+
+- [Amilliondollaridea](https://www.amilliondollaridea.com/) — A million-dollar business idea generator.
+- [Business Idea Generator](https://www.bizideas.ai/) — Generate personalized business ideas in seconds with the power of AI.
+- [Ideasai](https://ideasai.com/) — Ideas AI is an A.I. that generates startup ideas using GPT-3 by OpenAI
+- [MagicForm](https://www.magicform.ai/) — MagicForm enables small businesses to harness all of the magic of next generation artificial intelligence to take their website conversions to the next level.
+- [Marketable Names](https://marketablenames.com/) — AI-powered available domain name search based on the topic of your needs.
+- [Mixo](https://www.mixo.io/) — Mixo | Launch your startup in seconds
+- [NameSnack](https://www.namesnack.com/) — NameSnack combines cutting-edge AI with advanced naming techniques to help you find the perfect name for your business. Discover thousands of memorable business name ideas for your brand in seconds using our unique machine-learning algorithm and instant domain checker. Pick the one you love, register it, and start building your brand!
+- [Namewizard](https://namewizard.ai/) — namewizard is the generator that uses AI to find the perfect business and domain name for your next project
+- [Quilt & Create](https://www.quiltcreate.com/) — The AI-enabled ideation tool for creatives. The more you interact with it, the better your ideas become.
+- [Slogan Generator](https://aiseo.ai/templates/slogan-generator.html) — AISEO Slogan Generator is a free tool for creating catchy slogans. If you are in need of a Slogan for your product or business, you have found the right tool. Use this Free Slogan Generator to make your own catchy and professional slogans.
+- [Smarty Names](https://smartynames.com/) — Finding a creative and unique domain that is still available is easy with SmartyNames.com | Tell us what you do, and our robots will find the domain that is just right for you. Company name generator in one click.
+- [Validator AI](https://www.validatorai.com/) — AI validation for any business idea.
+- [Vizologi](https://vizologi.com/) — A generative AI business strategy tool to create new startups from scratch in 1 minute.
+
+<a id="category-24"></a>
+## 🛍️ eCommerce
+
+- [AI Project Description Generator](https://www.welovenocode.com/ai-project-description-generator) — Need assistance with technical specifications for your project? WeLoveNoCode is here to help! Our AI robot can help you write a clear and concise technical specification for your project and can also recommend the most suitable no-code tools to bring your product to life.
+- [AI-powered Product Photos](https://www.unboundcontent.ai/ai-product-photos) — Upload a single photo and generate endless high definition AI product photos in any background.
+- [Akkio](https://www.akkio.com/) — Use your data to predict the future. Akkio is an easy-to-use, scalable, and affordable no-code AI platform for real-time decision making. Try Akkio Free.
+- [Blubi](https://blubi.ai/) — Transform the way you showcase your content.
+- [Booth.AI](https://www.booth.ai/) — Fast, inexpensive, high-quality images produced via AI with no physical samples required. Easily generate professional-grade product photos by uploading an image of your own product and creating your desired outcome by writing a simple prompt.
+- [Ecommerce Prompts](https://www.ecommerceprompts.com/) — "ChatGPT has revolutionized the way individuals and businesses approach marketing activities.
+- [Evolup](https://www.evolup.com/) — Evolup is an AI-based affiliate store creation platform, enabling users to turn their passions into profits with ease. It features cutting-edge AI, Amazon sync, and SEO tools for maximum commission generation. It offers comprehensive support, hosting, tools, and SEO dashboards for successful affiliate site management.
+- [Free Product Photo Visualizer](https://imajinn.ai/product-visualizer) — Imajinn AI is here to help you transform your boring product photos into eCommerce-ready layups, limited only by your imagination. Visualize and share your products with our amazing tool, for FREE!
+- [LeadScripts](https://leadscripts.co/) — Only LeadScripts has Ask OSCAR™ - get any type of copy written for you instantly - blogs, ads, emails, funnel copy... you name, he writes it!
+- [Mokker](https://mokker.ai/) — AI-Powered Photo Generation for E-Commerce
+- [Plink](https://www.plink.ai/) — AI powered transactions
+- [RegisAI](https://regisai.com/) — Start your 7-day free trial
+- [Reviewgenerator](https://reviewgenerator.app/) — The fastest review generator in the world!
+- [Reviewz](https://www.reviewz.ai/) — Discover all the top things recommended by AI.
+- [Seenapse](https://seenapse.ai/) — Search and navigate through mental associations from diverse people all over the world. Get hundreds of ideas in minutes, inspired by humans and generated with artificial intelligence.
+- [Valideo](https://www.valideo.xyz/) — So if you're looking for expert advice on Amazon products, be sure to check out our platform. With our user-friendly interface, Artificiel Interligence. it's the perfect choice for anyone looking to get the most out of their Amazon shopping experience.
+
+<a id="category-25"></a>
+## 🕹 Gaming
+
+- [AI Dungeon](https://play.aidungeon.io/) — AI Dungeon, an infinitely generated text adventure powered by deep learning
+- [EndlessVN](https://endlessvn.io/) — AI storytelling game where all assets — graphics, music, story and characters — are generated by AI as you play.
+- [G3DAI {Jedi}](https://g3d.ai/) — Generative AI for gaming.
+- [GGPredict](https://ggpredict.io/) — We see the world of eSports from an analytical perspective. Analyze. Train. IMPROVE!
+- [Leonardo](https://leonardo.ai/) — Generate production quality assets for your creative projects with AI-driven speed and style-consistency.
+- [LitRPG Adventures](https://www.litrpgadventures.com/) — Get instant access to over 2 dozen fantasy RPG generators powered by GPT-3 from OpenAI.
+- [Opus](https://opus.ai/) — Turn text into movies and games.
+- [Playstrict](https://playstrict.com/) — Take your promotion strategy to the next level with Playstrict Gaming Growth platform.
+- [Polymorf](https://polymorf.me/) — Turn yourself into AI Art. Our service creates 100+ of images of you in different styles. You can use them for Linkedin, Twitter, Instagram, TikTok, or Dating Sites/Apps
+- [Scenario](https://www.scenario.gg/) — Unlock the power of AI-generated gaming assets with Scenario. Generate engaging content quickly and easily to save time and spark creativity. ⭐️
+- [Text-to-pokemon](https://replicate.com/lambdal/text-to-pokemon) — Generate Pokémon from a text description
+- [Texture Lab](https://www.texturelab.xyz/) — Generate 3D textures for your game in seconds thanks to AI.
+
+<a id="category-26"></a>
+## 🏠 Home & Architecture
+
+- [AI Room Planner](https://airoomplanner.com/interiorai/design) — AI Room Planner - Interior Design By AI
+- [AITwo - interior, exterior and fashion design with AI](https://aitwo.co/) — An AI-powered design tool that can be used to design interiors for rooms such as bedrooms, living rooms, kitchens, bathrooms, and dining rooms. It can also be used to design exteriors for homes and buildings.
+- [Architechtures](https://architechtures.com/en/) — AI-Powered Building Design Web tool for the residential sector to help you improve decision making and reduce design time from months to minutes.
+- [Decorous: AI Home Makeovers](https://apps.apple.com/us/app/decorous-ai-home-makeovers/id1664988827) — Transform your home with the power of AI. Decorous is the ultimate tool for interior design enthusiasts, giving you the power to create the home of your dreams with just a few taps.
+- [Fabrie AI](https://www.fabrie.com/) — AI powered design tool built on Fabrie's whiteboard. It helps industrial designer, fashion designers and interior designers to quickly generate photorealistic rendering with sketch in seconds. It is currently in beta and welcomes designers to signup and try it.
+- [Getfloorplan](https://getfloorplan.com/) — Download a 2d floor plan to get great 3d renderings with furniture and a virtual tour
+- [Interior Computer](https://image.computer/interior-design) — Re-imagine your interior with AI
+- [Mobel](https://mobel.app/) — Create customized interior design variations and transform your room with artificial intelligence.
+- [Oda Studio](https://stager.odastudio.ai/) — Pick your style and color to customize your home in seconds with AI
+- [PropertyPen](https://try.magictools.ai/) — Create professional real estate listings in no time with our advanced AI technology.
+- [REimagine Home](https://www.reimaginehome.ai/) — Generative AI to redesign any space in seconds.
+- [Room Meadow](https://roommeadow.com/ai-room-redesign) — AI room redesign previews from a photo, plus a separate floor planner for placing furniture to scale.
+
+<a id="category-27"></a>
+## ✏️ Drawing & Cartoons
+
+- [Ai Pencil](https://apps.apple.com/us/app/ai-pencil/id6444737491) — Create stunning art with the help of state-of-the-art AI Features - Sketch your drawings with powerful tools - Import and export your favorite drawings - Transform your art into any medium or style.
+- [AYAYA - Cartoon Photo Editor](https://apps.apple.com/us/app/ayaya-cartoon-photo-editor/id1642465101) — AYAYA is your easy-to-use cartoon photo editor powered by AI for amazing results. Create stunning cartoon profile pic, wallpaper, lock screens, collages, widgets and more.
+- [Character GPT](https://alethea.ai/) — Alethea AI is an R&D studio building at the intersection of two of the most transformative technologies of our time - Generative AI and Blockchain.
+- [Charisma](https://charisma.ai/) — Charisma is a plug-ʼnʼ-play platform for creating interactive stories with believable virtual characters. Meet them, converse with them, and change the story.
+- [Color-anything](https://color-anything.com/) — COLOR anything | colouring pages of absolutely anything for kids or grown ups
+- [Dimensions](https://www.dimensions.ink/) — Imagine being able to create beautiful interior designs with ease – that’s what Dimensions offers.
+- [Drawanything](https://www.drawanything.app/editor) — Draw Anything - Stable Diffusion Playground
+- [Neuralcanvas](https://neuralcanvas.io/) — Express your creativity with the support of AI - Create AI Generated Comic!
+- [Silly Times](https://www.elbo.ai/silly) — Have a fun time drawing and seeing what silly thing we make from your drawing. Let your kids have some fun Creative time after school.
+- [SketchAI](https://apps.apple.com/us/app/sketchai-by-picsart/id1660937634) — Introducing the ultimate tool for hobbyists, small business owners and professionals!
+- [Draw3D](https://draw3d.online/) — Transform your sketch into a photorealistic image.
+- [Catoon](https://catoon.xyz) — AI serial comic studio that turns novels and long stories into reusable characters, storyboards, speech bubbles, rendered panels, and export-ready comic chapters.
+
+<a id="category-28"></a>
+## 💳 Finance
+
+- [AlphaResearch](https://alpharesearch.io/) — AlphaResearch helps investors extract information from unstructured texts, filings, earnings call transcripts, and much more.
+- [Avanzai](https://avanz.ai/) — Avanzai helps accelerate your financial data analysis by letting you use natural language to output production ready Python code
+- [Chaplin - ChatGPT Trading Assistant & Bot Builder](https://chaplin.app/) — Take all the guess work out of your time and quickly and easily build Indicators, Back test strategies and launch sophisticated Trading Bots without writing a single line of code. Support Stocks, Forex, Crypto, Futures, Options.
+- [Finalle.ai](https://finalle.ai/) — Your GPT Powered Wall Street Analyst
+- [FinseaAI](https://finsea.ai/) — Search the Stock Market, Crypto and everything Finance powered by AI
+- [Gorilla AI](https://gorillaterminal.com/ai-landing) — Use bleeding-edge AI to analyze stocks
+- [Rupt](https://apps.apple.com/us/app/rupt-stock-analysis-automated/id1583073539) — Rupt is an AI that finds you better stocks. Beat the market with algorithms that do all the analysis for you.
+- [Stocknews AI](https://stocknewsai.com/) — AI picked stock news
+- [Torto.ai](https://torto.ai/welcome/) — torto.ai is an end-to-end solution for stock market investors, guided by an AI personal assistant that helps in the investment workflow.
+- [TradeUI](https://tradeui.com/) — AI Based trading signals and market sentiment
+- [KeepRule](https://keeprule.com/) — AI-powered investment discipline tracking with principles from 26 legendary investors including Buffett, Munger, and Dalio. Features scenario analysis and psychological tests.
+- [AutoCat](https://autocatsol.com/) — Free Solana AI analytics desk with a whale cluster bubble map, bundle and wallet X-Ray, sniper and dev-exit tracking, and a strategy backtester. No wallet connect or sign-up.
+- [AlphaSift](https://github.com/ZhuLinsen/alphasift) — Open-source (Apache-2.0) multi-market AI quantitative stock screening CLI, zero-dependency Web UI workbench, STDIO MCP server (14 tools & 4 resources), and public T+1/T+5/T+10 purged walk-forward empirical radar across 7 equity markets.
+- [Ask DeedArc](https://deedarc.com/) — Free public AI chatbot for questions about UK limited-company bridging finance, fees, refinancing, and how to start an application.
+
+<a id="category-29"></a>
+## 👜 Fashion & Style
+
+- [AweMyFace](https://apps.apple.com/app/apple-store/id1621101995) — AweMyFace — is a skincare app and your only guide on the way to the perfect skin.
+- [Dreamweaverai](https://www.dreamweaverai.com/generate) — Build the tee of your dreams with AI
+- [FashionAdvisorAI](https://www.fashionadvisorai.com/) — FashionAdvisor is an AI based on GPT3 which will answer all your fashion related questions instantly for free
+- [FashionAI](https://apps.chatbotkit.com/fashionai) — Get personalized style recommendations tailored to your unique fashion preferences, all powered by the latest artificial intelligence technology.
+- [Glow AI](https://glow-ai.vercel.app/) — Generate your next skincare routine in seconds.
+- [Hair by AI](https://www.hairbyai.com/) — We're on a mission to empower women with hairstyle recommendations that are unique to their preferences. We want to remove the uncertainty of choosing the wrong hairstyle and give beauticians better guidance on how their clients want their hair configured.
+- [Hairgen](https://www.hairgen.ai/) — Preview your FUE/FUT hair transplant using AI | hairgen.ai
+- [Visualhound](https://visualhound.com/) — Visualize your product designs before going to production. Create realistic-looking product images to feed your moodboards and boost your design process.
+- [Wardrobe](https://wardrobe-ai.com/) — Personalised fashion advice with the power of AI
+- [Face Rate](https://facerate.co/face-symmetry-test/) — Browser-based facial symmetry test: compares left and right landmark positions, reports the underlying proportion ratios (interocular, thirds), runs on-device and deletes photos within two hours.
+
+<a id="category-30"></a>
+## 💌 Dating & Relationships
+
+- [BOBA](https://www.bobachats.com/boba-ai-companion) — AI-powered, trained with the best relationship advice in history to help you navigate the dating scene with confidence.
+- [Chat-example](https://chat-example.langa.me/) — Use AI to get conversation starters that fit two persons personality
+- [ChatCrafted](https://chatcrafted.com/) — Never get left on read again. Use dating app screenshots + AI to generate interesting conversation responses.
+- [Elektrif](https://www.elektrif.ai/) — The first suite of AI-powered tools to supercharge your dating life ⚡️
+- [Flirtify](https://flirtify.vercel.app/) — AI-generated pickup lines for the modern romantic
+- [HotConvo](https://hotconvo.art/) — Get chat and message suggestion for online dating with AI.
+- [LoveGenius](https://www.lovegenius.io/) — Attract better matches with an AI-written optimized dating profile
+- [Lovelines](https://lovelines.xyz/) — Create custom keepsakes for a loved one using AI that are optimized for social media. AI-generated poems, stories, letters, and song lyrics.
+- [Meet Millie](https://www.meetmillie.app/) — Upscale your dating game with AI
+- [Opener](https://opener.chat/) — The Best Way to Open a Conversation
+- [Ravyn](https://ravyn.app/) — Ravyn is the world's first, ultra-fast AI sales tool for capturing insights to grow your revenue and deepen your relationships.
+- [AI Dating Simulator](https://boredhumans.com/dating.php) — Practice going on dates. Free, no signup needed.
+- [DatingAI.pro](https://datingai.pro/) — DatingAI.pro is an AI Dating assistant to help you up your dating game by helping you write an AI-generated impressive bio, impress your dates with amazing pickup lines, and get smart replies to their messages.
