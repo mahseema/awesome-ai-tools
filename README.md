@@ -191,6 +191,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
 
+- [CareerBoom](https://careerboom.ai/) - AI job search workspace for ATS-tailored resumes & cover letters, job matching with fit scoring, application tracking, and automated applications.
 
 ### Meeting assistants
 
