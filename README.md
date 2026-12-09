@@ -270,6 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [OLEG x402 Audit Tools](https://x402.fored.id/) - 160+ zero-key pay-per-call Base USDC micro-API routes and a Streamable HTTP remote MCP server (`https://x402.fored.id/mcp`) for AI agent security, DNS/TLS, and web3 audits.
 
 
 ## Code
