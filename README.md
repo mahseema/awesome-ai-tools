@@ -484,6 +484,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Bark](https://github.com/suno-ai/bark) - A transformer-based text-to-audio model. #opensource
 - [CustomPod.io](https://custompod.io) - Generate daily news podcasts only on the topics you care about.
 - [EKHOS AI](https://ekhos.ai) - An AI speech-to-text software with powerful proofreading features. Transcribe most audio or video files with real-time recording and transcription.
+- [free-whisper](https://github.com/free-elevenlabs/free-whisper) - Free speech-to-text router: 480 h/month of Groq Whisper across two models, ~900 one-time signup-credit hours (Deepgram + AssemblyAI), unlimited local Whisper — one OpenAI-compatible API with a hard-stop quota ledger. #opensource
   
 ### Music
 
