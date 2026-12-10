@@ -402,6 +402,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [AISwapLab](https://aiswaplab.com) - Unified web studio and REST API for 4s–5min multi-person AI video character swap (up to 8 subjects, auto <=14s chunk stitching), photo character swap, and 67 AI image skills (pay-as-you-go credits, no subscription).
+
 
 
 ### Animation
