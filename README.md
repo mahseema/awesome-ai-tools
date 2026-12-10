@@ -270,6 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [X-APIKEY](https://x-apikey.com/) - Unified OpenAI-compatible AI API gateway (19 live LLMs, XVoice TTS/STT audio studio, and ComfyUI `/v1/xcomfy` workflows) on self-serve pay-as-you-go billing from ~$1 USD. [#opensource](https://github.com/thieuhoangviet/x-apikey-gateway)
 
 
 ## Code
