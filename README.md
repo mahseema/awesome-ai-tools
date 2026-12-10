@@ -270,6 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [Cingsi API](https://api.cingsi.xyz) - AI model API relay (Chinese: 辞思 API) for domestic Chinese models — DeepSeek, GLM, Kimi and MiniMax at 10% of official price, pay-as-you-go, OpenAI-compatible API, works with Cursor, Cherry Studio and ChatBox.
 
 
 ## Code
