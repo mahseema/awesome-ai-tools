@@ -339,6 +339,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Avatar AI](https://avatarai.me/) - Create your own AI-generated avatars.
 - [ClipDrop](https://clipdrop.co/) - Create professional visuals without a photo studio, powered by [stability.ai](https://stability.ai/).
 - [Lensa](https://prisma-ai.com/lensa) - An all-in-one image editing app that includes the generation of personalized avatars using Stable Diffusion.
+- [Banana Pro AI](https://bananaproai.app/ai-image-combiner) - Browser-based AI photo editing suite for combining photos, humanizing AI portraits, colorizing vintage prints, and removing scribbles or emojis.
 - [RunDiffusion](https://rundiffusion.com/) - Cloud-based workspace for creating AI-generated art.
 - [Human Generator](https://generated.photos/human-generator) - AI generator or realistic looking photos of humans.
 - [VectorArt.ai](https://vectorart.ai) - Create vector images with AI.
