@@ -270,7 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
-
+- [BloatStrip](https://github.com/BloatStrip/bloatstrip) - Offline Windows desktop compiler that strips multi-gigabyte ChatGPT, Claude, and Google Gemini JSON exports into clean chronological Markdown for Obsidian, Notion, and local RAG (8.42 GB in 1.82s at ~64 MB RSS, zero outbound sockets).
 
 ## Code
 
