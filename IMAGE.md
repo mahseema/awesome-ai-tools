@@ -17,6 +17,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[DALL·E](https://openai.com/dall-e/)** - Generates realistic images from text descriptions using deep learning models.
 - **[Artbreeder](https://www.artbreeder.com/)** - AI tool for creating and blending artworks, portraits, and landscapes through generative adversarial networks.
 - **[Runway ML](https://runwayml.com/)** - A creative toolkit that enables artists to generate images, videos, and models using AI.
+- **[Tattoo Stencil Online](https://tattoostencilonline.com/)** - Free browser tattoo stencil maker with AI fine-line flash generation, local virtual skin try-on, and 1:1 thermal PDF export.
 
 ## Image Editing
 
