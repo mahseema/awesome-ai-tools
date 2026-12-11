@@ -545,6 +545,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+- [Reactor 3D](https://web3dcad.com/) - Browser-based parametric CAD with a CLI for AI coding agents to model and inspect editable mechanical parts. The editor exports STEP, STL, and 3MF.
 
 
 ## Learning resources
