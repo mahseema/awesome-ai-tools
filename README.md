@@ -191,7 +191,6 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
 - [Cleaning AI Text](https://cleaningaitext.com/) - Free 100% client-side tool to clean invisible Unicode characters, zero-width spaces, and formatting artifacts from AI-generated text (ChatGPT, Claude, etc.).
-- [Screen Ratio Calculator](https://screenratiocalculator.com) - Free client-side aspect ratio, resolution, and DPI calculator for designers, developers, and video editors.
 
 
 ### Meeting assistants
