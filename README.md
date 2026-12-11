@@ -402,6 +402,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [Everpop](https://everpop.app/) - Flat per-video AI clipping tool for podcasts and long videos, exporting captioned Shorts, Premiere/Final Cut/DaVinci timelines (FCPXML/EDL), and 48h/7d YouTube Analytics receipts.
 
 
 ### Animation
