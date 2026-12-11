@@ -272,6 +272,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
 
 
+- [Health Vietnam AI & Medical API](https://healthvietnam.com/en/ai-agent) - Free, zero-auth AI-native medical search, knowledge graph, Streamable-HTTP remote MCP server, A2A v1.0 agent, and 16 validated clinical calculators across 8 languages.
+
 ## Code
 
 - [GitHub Copilot](https://github.com/features/copilot) - GitHub Copilot uses the OpenAI Codex to suggest code and entire functions in real-time, right from your editor.
