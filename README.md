@@ -402,6 +402,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [Cutline](https://cutlinedrops.com/) - Free browser 1080p viral clip maker with local Whisper auto-captions, dead-air removal, and TikTok/Reels/Shorts live view verification.
 
 
 ### Animation
