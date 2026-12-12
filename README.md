@@ -545,7 +545,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
-- [ApplyMentor](https://fangnster.github.io/applymentor/?lang=en) - Find jobs, tailor resumes, track applications and practice interviews locally. No resume upload required. Optional AI.
+- [ApplyMentor](https://fangnster.github.io/applymentor/?lang=en#/demo-recruit/role/inference) - Find technical talent through papers and merged pull requests, draft outreach and track follow-ups locally. Optional AI helps prepare first-call questions.
 
 
 ## Learning resources
