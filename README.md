@@ -402,6 +402,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [MuseRay](https://museray.ai) - All-in-one multimodal AI creative studio for AI image generation, AI video generation, and AI music/audio, uniting 50+ models (GPT Image, Nano Banana, FLUX, Midjourney, Kling, Seedance, Veo, Suno, ElevenLabs) with transparent per-run credit pricing and an open MCP server for Claude and Cursor.
 
 
 ### Animation
