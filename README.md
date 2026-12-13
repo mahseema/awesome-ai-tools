@@ -270,6 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [NerdyAvocado LLM Developer Calculators](https://www.nerdyavocado.com/tools/token-calculator) - Free zero-login developer utilities including an LLM API Token & Cost Calculator, [Local LLM VRAM Calculator](https://www.nerdyavocado.com/tools/vram-calculator), and [MCP Server Config Generator](https://www.nerdyavocado.com/tools/mcp-config-generator).
 
 
 ## Code
