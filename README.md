@@ -393,6 +393,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 - [RunwayML](https://runwayml.com/) - Magical AI tools, realtime collaboration, precision editing, and more. Your next-generation content creation suite.
 - [Synthesia](https://www.synthesia.io/) - Create videos from plain text in minutes.
+- [Free Image to Video](https://freeimagetovideo.ai/) - Free image to video AI with no daily cap, synchronized audio, and no watermark; includes a remote MCP endpoint and an MIT Godot 4 addon.
 - [Rephrase AI](https://www.rephrase.ai/) - Rephrase's technology enables hyper-personalized video creation at scale that drive engagement and business efficiencies.
 - [Hour One](https://hourone.ai/) - Turn text into video, featuring virtual presenters, automatically.
 - [D-ID](https://www.d-id.com/) - Create and interact with talking avatars at the touch of a button.
