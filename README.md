@@ -190,6 +190,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [ReBillion.ai](https://tc.rebillion.ai/) - AI-powered transaction coordination and workflow automation for real estate professionals
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
+- [Incredible](https://www.incredible.one) - Desktop AI agent platform for Mac and Windows that handles inbox, invoices, quotes, CRM, and local files across 3,000+ apps and custom MCP servers, with plain Markdown memory and approval before sending.
 
 
 ### Meeting assistants
