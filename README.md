@@ -298,6 +298,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [FlexApp](https://flexapp.ai/) - Build mobile apps with AI, not code
 - [Kilo Code](https://kilocode.ai) - Open Source AI coding assistant for planning, building, and fixing code inside VS Code.
 - [Capacity](https://capacity.so) - Capacity lets you turn your ideas into fully functional web apps in minutes using AI.
+- [Lili Kod](https://lilikod.com/?utm_source=github_awesome_ai&utm_campaign=launch_w1) - Build and publish websites, web apps and online stores from one sentence, with the plan and its credit cost shown before anything is built.
 - [Runcell](https://runcell.dev) - AI Agent Extension for Jupyter Lab, Agent that can code, execute, analysis cell result, etc in Jupyter.
 - [Manifest](https://github.com/mnfst/manifest) - An alternative to Supabase for AI Code editors and Vibe Coding tools
 - [DataPup](https://github.com/DataPupOrg/DataPup) - Database client with AI-powered query assistance to generate context based queries.
