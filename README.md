@@ -270,6 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [QuorumProof](https://quorumproof.com/docs/) - Free read-only remote Streamable HTTP MCP server (`https://quorumproof.com/mcp`, Official MCP Registry `com.quorumproof/quorumproof-mcp`) and MIT offline verifier CLI for deterministic live domain DNS/DMARC/SPF/CAA/DNSSEC audits, C# vs SQL Server rounding checks, and AWS RDS Extended Support calculators.
 
 
 ## Code
