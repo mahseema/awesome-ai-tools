@@ -545,6 +545,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+- [Sablet](https://sablet.xn--udsye.art/) - Anonymous one-way reading room curated by a silent black cat, using open-source AI to vet and poetically tag strangers' notes with zero sign-in.
 
 
 ## Learning resources
