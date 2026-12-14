@@ -271,6 +271,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
 
+- [CodeVibe](https://quantiya.ai/codevibe/?utm_source=github&utm_medium=community&utm_campaign=agy1_w1_awesome_pr_w2) - Local desktop CLI orchestration shell and iOS/Android companion for Claude Code, Codex CLI, and Antigravity with a Free single-session tier and paid Pro/Max plans.
 
 ## Code
 
