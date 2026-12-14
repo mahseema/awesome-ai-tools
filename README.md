@@ -402,6 +402,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [TallyReel](https://tallyreel.com/) - Type an idea and get a finished faceless video (script, character voices, cartoon or stock scenes, captions) in 44 languages, then post it to TikTok, YouTube and more.
 
 
 ### Animation
