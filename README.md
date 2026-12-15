@@ -403,10 +403,10 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [AgentCut](https://github.com/calderbuild/agentcut) - Open-source six-agent AI video generator turning one text prompt into a narrated, subtitled MP4 using FastAPI SSE and FFmpeg.
 
 
 ### Animation
-- [AgentCut](https://github.com/calderbuild/agentcut) - Open-source six-agent AI video generator turning one text prompt into a narrated, subtitled MP4 using FastAPI SSE and FFmpeg.
 
 ## Audio
 
