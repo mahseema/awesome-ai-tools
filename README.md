@@ -402,6 +402,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [Wan 2.7 Studio](https://wan27.org/) - Free browser AI video generator (Wan 2.2 / Wan 2.7) plus local browser Motion Blur and 90s VHS video/photo effect tools.
 
 
 ### Animation
