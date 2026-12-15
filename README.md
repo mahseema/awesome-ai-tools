@@ -545,6 +545,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+- [Wombow](https://wombow.com) - Calm AI gaming companion for Windows and iPhone that watches gameplay and reacts out loud, with free weekly cloud hours, BYOK voice, and an optional local GPU mode on Windows with no time limit.
 
 
 ## Learning resources
