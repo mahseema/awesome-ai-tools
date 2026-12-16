@@ -402,6 +402,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [Magi AI Video Generator](https://magiaivideogenerator.com/) - Independent multi-model AI video studio routing 16 hosted text-to-video and image-to-video models (MAGI-2, Veo 3.1, Kling 4.0, Seedance 2.5, Wan 3.0, MiniMax H3, Grok Imagine 1.5) under one credit wallet with never-expiring packs from $4.90.
 
 
 ### Animation
