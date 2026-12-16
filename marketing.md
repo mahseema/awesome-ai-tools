@@ -47,6 +47,7 @@ A curated list of AI tools designed to enhance marketing strategies, automate ta
 - **[Storyshort.ai](https://www.storyshort.ai/)** - Create facless videos automatically with AI.
 - **[Chatfuel](https://www.chatfuel.com/)** - Automates customer engagement on Facebook Messenger with AI-driven chatbots.
 - **[Lately](https://www.lately.ai/)** - AI tool that repurposes long-form content into social media posts optimized for different platforms.
+- **[Dr. Marketing](https://drmarketing.app/)** - Turns a website URL into a brand kit, 30-day content calendar, on-brand 4:5 static/carousel creatives, and two-way Google Sheets sync.
 
 ## Advertising
 
