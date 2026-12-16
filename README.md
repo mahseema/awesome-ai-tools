@@ -402,6 +402,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [Scenepond](https://open.scenepond.ai/en) - Unified pay-per-call AI video, 4K image, and LLM API gateway with official MCP server, ComfyUI nodes, and free browser cost estimators.
 
 
 ### Animation
