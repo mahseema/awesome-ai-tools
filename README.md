@@ -270,6 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [aipick.tech](https://aipick.tech/) - Live LLM VRAM calculator (GQA/DeepSeek-MLA KV-cache & MoE tok/s), HuggingFace config inspector, and multi-provider API price radar with a zero-dependency CLI. [#opensource](https://github.com/VuBLA2025/can-i-run-llm)
 
 
 ## Code
