@@ -402,6 +402,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [ClipMe](https://clipme.com) - AI stream clipper built for long Kick, Twitch, and YouTube VODs (up to 13 hrs/stream) and automated 24-hour live batch clipping.
 
 
 ### Animation
