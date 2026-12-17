@@ -545,6 +545,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+- [GiftAnalyzer](https://giftanalyzer.com/) - AI gift finder web app, Agent Skill, and remote MCP server that analyzes public social profiles and curates real shoppable gifts across eBay, Etsy, Amazon, and Open Library within budget and delivery deadlines.
 
 
 ## Learning resources
