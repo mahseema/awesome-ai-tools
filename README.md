@@ -402,7 +402,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
-
+- [Sora Toolbox](https://sora-toolbox.net/tools/) - Free 6-language library of 2,000 editable ecommerce photo and 15s video storyboard prompts plus a 345-tool AI directory.
+  
 
 ### Animation
 
