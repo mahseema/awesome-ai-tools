@@ -270,6 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [SoftOS](https://softos.org) - Open-source local personal AI OS with versioned fact memory, SHA-256 deletion lineage, overnight Apple Silicon MLX LoRA consolidation, fail-closed Ring 2 Privacy Shield, AES-256-GCM P2P Flashdrive sync, and a 12-tool stdio MCP server. [#opensource](https://github.com/theguysaccount/softos)
 
 
 ## Code
