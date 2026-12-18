@@ -190,6 +190,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [ReBillion.ai](https://tc.rebillion.ai/) - AI-powered transaction coordination and workflow automation for real estate professionals
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
+- [Gold VM Manager](https://github.com/wbw20000/gold-vm-manager) - Run Claude Code, Codex and other coding agents in isolated VMs on your Mac or Windows PC, each with its own proxy egress, so agent work never touches your host environment. Free base edition plus a $29 Sub-Agent pack.
 
 
 ### Meeting assistants
