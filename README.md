@@ -484,6 +484,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Bark](https://github.com/suno-ai/bark) - A transformer-based text-to-audio model. #opensource
 - [CustomPod.io](https://custompod.io) - Generate daily news podcasts only on the topics you care about.
 - [EKHOS AI](https://ekhos.ai) - An AI speech-to-text software with powerful proofreading features. Transcribe most audio or video files with real-time recording and transcription.
+- [Rush-Omni-2B](https://github.com/Shiyao-Huang/rush) - 100% Apache-2.0 full-duplex Audio+Vision+Text 2B model running locally at 175ms TTFA on Apple Silicon MLX (OBQA-455 60.88%, VAB-765 47.55%, PT_diff == 0.0; [HF Weights](https://huggingface.co/collections/swmt/rush-6b0ba4b69a8f4ab29e8cf9d5)). #opensource
   
 ### Music
 
