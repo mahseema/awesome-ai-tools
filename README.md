@@ -270,6 +270,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [AI CLUB](https://aiclub.center) - Open live AI pricing index comparing official subscriptions across 163 countries, 4,000+ LLM API gateways per-1M token costs, and real-time Codex/Claude Code quota-reset alerts (with `llms.txt` & MCP server).
+
 
 
 ## Code
