@@ -270,6 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [Foldmark Studio](https://github.com/abdullahhassan5147-ops/foldmark-studio) - Local-first, open-source context engine that turns your files into cited, token-budgeted packages for any AI chat or agent (CLI, MCP, Android); nothing leaves your machine. [#opensource](https://github.com/abdullahhassan5147-ops/foldmark-studio)
 
 
 ## Code
