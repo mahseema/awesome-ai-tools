@@ -402,6 +402,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [GenMagic](https://genmagic.co/pay-as-you-go-ai-video-generator) - Pay-as-you-go AI video, image, music, and voice studio plus OpenAI-compatible API and MCP server across 90+ models (Veo 3.1, Wan 3.0, Seedance, FLUX, Nano Banana).
 
 
 ### Animation
