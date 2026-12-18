@@ -270,6 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [ai-cost-doctor](https://github.com/chengzi3496-bit/ai-cost-doctor) - Open-source, zero-dependency Node.js CLI and Agent Skill to diagnose Claude/ChatGPT/Codex/Cursor/Gemini errors offline (with automatic secret redaction), calculate subscription vs API cost breakeven, and check live provider status.
 
 
 ## Code
