@@ -545,6 +545,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+- [Glirien](https://glirien.com) - Multi-lens cultural self-reflection and symbolic journaling web app combining MBTI, Astrology, Tarot, I Ching, and BaZi into an interactive 3D Inner Planet.
 
 
 ## Learning resources
