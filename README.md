@@ -405,6 +405,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 
 ### Animation
+- [ActLike AI](https://actlikeai.video/) - AI video-to-video swap studio for full-body character, face, outfit, hairstyle, car, and product swaps from reference photos, plus a free watermark-free browser video editor.
 
 ## Audio
 
