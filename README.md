@@ -1,4 +1,4 @@
-# Awesome AI Tools [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re)
+﻿# Awesome AI Tools [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re)
 
 > A curated list of Artificial Intelligence Top Tools
 >
@@ -21,6 +21,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [🎯 AI Tools for Marketing](#marketing-ai-tools)
 - [📞 AI Phone Call Agents](#phone-calls)
 - [🎒 Other AI Tools](#other)
+- [📚 Directories](#directories)
 - [👩‍🏫 Learning resources](#learning-resources)
 
 
@@ -545,6 +546,11 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+
+
+## Directories
+
+- [AI Catly](https://aicatly.com) - Bilingual (EN/ZH) AI tools directory with 5,193+ tools organized into 210 task scenarios, including pricing and pros/cons for each entry.
 
 
 ## Learning resources
