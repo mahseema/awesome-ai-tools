@@ -190,6 +190,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [ReBillion.ai](https://tc.rebillion.ai/) - AI-powered transaction coordination and workflow automation for real estate professionals
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
+- [mindGo](https://www.mindgoai.com/en/) - Deliverable-grade desktop AI agent for research and professional work, with a built-in Skill Check quality radar (星鉴台), research workflows (PRISMA, sample size, Meta-analysis) and a results cloud drive; free macOS/Windows app plus OpenAI-compatible multi-model API.
 
 
 ### Meeting assistants
