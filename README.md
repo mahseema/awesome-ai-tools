@@ -199,6 +199,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Sybill](https://www.sybill.ai/) - Sybill generates summaries of sales calls, including next steps, pain points and areas of interest, by combining transcript and emotion-based insights.
 - [Loopin AI](https://www.loopinhq.com/) - Loopin is a collaborative meeting workspace that not only enables you to record, transcribe & summaries meetings using AI, but also enables you to auto-organise meeting notes on top of your calendar.
 - [Scribbl](https://www.scribbl.co) - AI Meeting Notes
+- [Shema](https://shema.agmonp.com/en.html?ref=github&utm_campaign=EXP-003) - Local-only meeting and conversation assistant that captures speech on Android and runs Whisper + local summaries on your own Windows PC with no cloud server.
 
 ### Academia
 
