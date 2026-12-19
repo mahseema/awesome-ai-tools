@@ -545,6 +545,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+- [Open Shop](https://buyopenshop.com/for-agents) - Online store for replacement parts with a remote MCP server that lets AI assistants find the part that fits a specific car, garage door opener or device, check fit, and create a checkout link.
 
 
 ## Learning resources
