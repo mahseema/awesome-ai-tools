@@ -142,7 +142,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 ### Productivity
 
-- [Sol Next](https://github.com/chongyangzhang92-hub/Sol-Next) - Fast, token-efficient 100% open-source Rust + Kotlin Android AI agent (Android 10–16) with isolated background virtual display, offline voice, BYOK/Ollama, and MCP server (Apache-2.0).
+- [codex go](https://github.com/chongyangzhang92-hub/codex-go) - Fast, token-efficient 100% open-source Rust + Kotlin Android AI agent (Android 10–16) with isolated background virtual display, offline voice, BYOK/Ollama, and MCP server (Apache-2.0).
 
 - [Mem](https://mem.ai/) - Mem is the world's first AI-powered workspace that's personalized to you. Amplify your creativity, automate the mundane, and stay organized automatically.
 - [Taskade](https://www.taskade.com/) -  Build, train, and deploy autonomous AI agents for task management, team collaboration, and workflow automation—all within a unified workspace.
