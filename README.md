@@ -367,6 +367,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Text2Infographic](https://text2infographic.com/) - AI infographic generator and editor.
 - [Seede.ai](https://seede.ai/) - Create a stunning poster in just 1 minute with Seede.
 - [Magic Patterns](https://www.magicpatterns.com/) - AI-based UI builder with Figma export and React code generation.
+- [EzGenerate](https://ezgenerate.com/) - Commercial AI image, ad creative, and video studio uniting Nano Banana 2.1, GPT Image 2.6, Seedream 5.5, Ideogram 4.5, Kling 4.0, and Seedance 2.5 with background removal and upscaling tools.
 
 
 ### Image libraries
