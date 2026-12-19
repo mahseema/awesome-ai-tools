@@ -400,7 +400,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Clipwing](https://clipwing.pro/) - A tool for cutting long videos into dozens of short clips.
 - [Recast Studio](https://recast.studio) - AI powered podcast marketing assistant.
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
-- [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
+- [Kling AI](https://kling.ai/) - AI creative studio with **Kling 4.5 Preview** (`480p` draft-to-`1080p`), Kling 4.0, Audio 1.0, Motion Control, and Official Remote MCP ([Global](https://github.com/klingai-tech/claude-plugin) · [China](https://github.com/klingai-tech/claude-plugin-cn)).
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
 
 
