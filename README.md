@@ -388,6 +388,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Stable Horde](https://stablehorde.net/) - A crowdsourced distributed cluster of Stable Diffusion workers.
 - [PublicPrompts](https://publicprompts.art/) - A collection of free prompts for Stable Diffusion.
 - [Hugging Face Diffusion Models Course](https://github.com/huggingface/diffusion-models-class) - Python materials for the online course on diffusion models by [@huggingface](https://github.com/huggingface).
+- [Stlify AI](https://stlify.ai) - Turn a single photo into a watertight, 3D-printable STL, OBJ, or multi-color 3MF file (pay-per-model with no subscription, plus free browser STL repair, viewer, editor, and lithophane tools).
 
 ## Video
 
