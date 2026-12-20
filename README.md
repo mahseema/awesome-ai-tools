@@ -270,6 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [ASOAPI](https://asoapi.dev/) - App Store Intelligence REST API, remote MCP server, and open-source CLI/agent skill for daily App Store charts, 1-star review mining, and keyword intelligence. [#opensource](https://github.com/Weld00/open-aso)
 
 
 ## Code
