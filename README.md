@@ -545,6 +545,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+- [FlashIP](https://www.flaship.com/?r=market) - Global proxy network with 90M+ dedicated residential, datacenter and mobile IPs across 195+ countries for AI data pipelines, web data collection and geo-testing.
 
 
 ## Learning resources
