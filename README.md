@@ -549,6 +549,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 ## Learning resources
 
+- [AI Understanding](https://aiunderstanding.org/) - A free 501(c)(3) nonprofit AI school offering 3,000+ plain-language guides, an interactive AI tutor (NOVA), daily source-verified AI news, and a free AI Education Certificate.
 - [Learn Prompting](https://learnprompting.org/) - A free, open-source course on communicating with artificial intelligence.
 - [Prompt Engineering Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) - Guide and resources for prompt engineering.
 - [ChatGPT prompt engineering for developers](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/) - A short course by Isa Fulford (OpenAI) and Andrew Ng (DeepLearning.AI).
