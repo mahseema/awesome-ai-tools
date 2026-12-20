@@ -492,6 +492,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [MusicLM](https://google-research.github.io/seanet/musiclm/examples/) - A model by Google Research for generating high-fidelity music from text descriptions.
 - [Remusic](https://remusic.ai/en) - AI Music Generator and Music Learning Platform Online Free.
 
+- [Music AI Analyzer](https://musicaianalyzer.com/) - Free browser BPM & musical key detector plus AI music analyzer turning reference songs into copy-ready prompts for ACE Music v1 Flash, Suno, Udio, and other open-source AI music models.
+
 ## Other
 
 - [Taranify](https://www.taranify.com) - Using AI, Taranify finds you Spotify playlists, Netflix shows, Books & Foods you'd enjoy when you don't exactly know what you want. 
