@@ -545,6 +545,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+- [Notchi](https://notch.website/connectors?utm_source=awesome-ai-tools&utm_medium=listing&utm_campaign=evergreen) - Local-first personal AI for Mac in the notch/menu bar, one conversation with memory, web search and 50+ connected apps; chats stay on your Mac, no account, managed models or bring your own key.
 
 
 ## Learning resources
