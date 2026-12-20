@@ -230,6 +230,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 
 ### Developer tools
+- [Page2MD](https://newkwlab.com/page2md/) - Turn any web page into clean, LLM-ready Markdown via API, MCP or web UI; strips nav/ads and cuts token cost versus raw HTML.
 
 - [Ollama](https://ollama.com/) -  Load and run large LLMs locally to use in your terminal or build your apps.
 - [co:here](https://cohere.ai/) - Cohere provides access to advanced Large Language Models and NLP tools.
