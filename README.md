@@ -443,6 +443,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Loudly](https://www.loudly.com) - [Review](https://theresanai.com/loudly) - Combines AI music generation with a social platform for collaboration.
 - [Soundful](https://www.soundful.com) - [Review](https://theresanai.com/soundful) - High-quality, royalty-free music for content creators.
 - [AI Music Generator](https://www.aisongmaker.io) - [Review](https://www.producthunt.com/products/ai-song-maker) - Effortlessly Create Songs with AI
+- [Make AI Song](https://makeaisong.ai/?utm_source=grok&utm_medium=github&utm_campaign=awesome_list) - Turns lyrics you write yourself into a personalized song with AI vocals, for birthdays, anniversaries, and other gift occasions.
 
 
 ### Marketing AI Tools
