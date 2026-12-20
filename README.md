@@ -270,7 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
-
+- [Ignav](https://ignav.com/flight-mcp-server) - Self-serve flight prices API and hosted MCP server (`https://ignav.com/mcp`) for AI travel agents: live fares, 31-day cheapest-date calendars, airport lookup, and direct booking links.
 
 ## Code
 
