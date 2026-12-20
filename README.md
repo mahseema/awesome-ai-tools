@@ -270,6 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [FundedThisWeek](https://fundedthisweek.com/) - Daily SEC EDGAR Form D startup funding API, OpenAPI 3.1 spec, `llms.txt`, and MIT stdio MCP server for AI agents and B2B data pipelines.
 
 
 ## Code
