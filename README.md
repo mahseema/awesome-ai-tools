@@ -494,6 +494,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 ## Other
 
+- [databrokers1](https://isgudtek.github.io/databrokers1/) - Free AI data valuation calculator plus a comparison of 5 company-data licensing programs (micro1, BizBuyData, Polyshares, SourceX, Pangea) for selling operational workflows, code and CAD files to AI labs. Guides in EN/IT/ES.
 - [Taranify](https://www.taranify.com) - Using AI, Taranify finds you Spotify playlists, Netflix shows, Books & Foods you'd enjoy when you don't exactly know what you want. 
 - [Diagram](https://diagram.com/) - Magical new ways to design products.
 - [PromptBase](https://promptbase.com/) - A marketplace for buying and selling quality prompts for DALL·E, GPT-3, Midjourney, Stable Diffusion.
