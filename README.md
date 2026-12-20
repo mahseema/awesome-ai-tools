@@ -50,8 +50,11 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Vicuna-13B](https://lmsys.org/blog/2023-03-30-vicuna/) - An open-source chatbot trained by fine-tuning LLaMA on user-shared conversations collected from ShareGPT.
 - [Stable Beluga](https://huggingface.co/stabilityai/StableBeluga1-Delta) - A finetuned LLamma 65B model
 - [Stable Beluga 2](https://huggingface.co/stabilityai/StableBeluga2) - A finetuned LLamma2 70B model
-- [GPT-4o Mini](https://altern.ai/ai/gpt-4o-mini) - *[Review on Altern](https://altern.ai/ai/gpt-4o-mini)* - Advancing cost-efficient intelligence
+- [GPT-4o Mini](https://altern.ai/ai/gpt-4o-mini) - *
+- [Review on Altern](https://altern.ai/ai/gpt-4o-mini)* - Advancing cost-efficient intelligence
 
+
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat and API provider from Seb AI Inc, with S1 Mini, S1, S1 Pro, S2, Coder and S3 models; no sign-up needed.
 
 ### Chatbots
 
