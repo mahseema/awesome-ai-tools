@@ -190,6 +190,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [ReBillion.ai](https://tc.rebillion.ai/) - AI-powered transaction coordination and workflow automation for real estate professionals
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
+- [WeFinance](https://github.com/calderbuild/WeFinance) - Open-source vision LLM personal finance agent and bill scanner that turns receipt photos into structured transactions and budget summaries.
 
 
 ### Meeting assistants
@@ -402,6 +403,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [AgentCut](https://github.com/calderbuild/agentcut) - Open-source six-agent AI video generator turning one text prompt into a narrated, subtitled MP4 using FastAPI SSE and FFmpeg.
 
 
 ### Animation
