@@ -270,6 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Open-source, self-hosted context plane and MCP server for coding agents (Claude Code, Codex, Cursor, Gemini CLI) that links shared memory, decisions, indexed code, and documents on one server and flags stale lessons when code changes. [#opensource](https://github.com/ClickHouse/loom)
 
 
 ## Code
