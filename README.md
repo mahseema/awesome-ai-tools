@@ -491,6 +491,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Mubert](https://mubert.com/) - A royalty-free music ecosystem for content creators, brands and developers.
 - [MusicLM](https://google-research.github.io/seanet/musiclm/examples/) - A model by Google Research for generating high-fidelity music from text descriptions.
 - [Remusic](https://remusic.ai/en) - AI Music Generator and Music Learning Platform Online Free.
+- [ReelCue Studio](https://reelcue.cashcash.dev/) - Frame-locked video scoring engine & 100% local multitrack workstation that orchestrates real CC0 studio samples by code into clean native stems (free open-source skill + zero-install Web Studio & local MCP).
 
 ## Other
 
