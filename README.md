@@ -405,6 +405,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 
 ### Animation
+- [Noryva](https://noryva.ai) - Browser-based AI video & audio post-production studio and unified pay-per-second cloud REST API (4K upscaling, hardcoded subtitle removal, 30-language captions, 9:16 reframing, audio cleanup, privacy blur) with zero monthly subscriptions.
 
 ## Audio
 
