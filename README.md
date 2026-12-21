@@ -190,7 +190,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [ReBillion.ai](https://tc.rebillion.ai/) - AI-powered transaction coordination and workflow automation for real estate professionals
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
-
+- [Hitet](https://hitet.com) - Visual workspace with AI drafts and an MCP server for AI agents, combining an infinite whiteboard, docs, kanban and forms with real-time collaboration.
 
 ### Meeting assistants
 
