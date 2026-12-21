@@ -270,7 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
-
+- [PrognosX](https://prognosx.com/en) - Public 5-AI sports forecast benchmark (Grok, Claude, ChatGPT, DeepSeek, Gemini) with live Polymarket sports analytics and a free Remote Streamable HTTP MCP server ([MCP docs](https://prognosx.com/en/mcp)).
 
 ## Code
 
