@@ -270,6 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [BullModel](https://www.bullmodel.com) - Unified OpenAI, Anthropic, and Gemini-compatible AI API gateway routing 230+ LLMs with published per-model token pricing, prefix-cache billing, and an open-source MIT MCP companion server.
 
 
 ## Code
