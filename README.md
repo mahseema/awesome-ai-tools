@@ -271,6 +271,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
 
+- [claude-kk (Xiaohei)](https://claude.kk666.best) - Desktop client by CLAUDECLUB that configures the Claude Code environment in one click: install, sign in, and start building without fiddling with proxies, environment variables, or logins.
 
 ## Code
 
