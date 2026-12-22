@@ -92,6 +92,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 *For a more complete list of AI writing assistants visit: [Awesome AI Writing](https://github.com/xaramore/awesome-ai-writing)*
 
 - [Jasper](https://www.jasper.ai/) - Create content faster with artificial intelligence.
+- [Stealthified](https://stealthified.com/) - AI text humanizer across 13 languages with real built-in GPTZero detection, free standalone AI detector (25 daily checks), and developer REST API.
 - [Compose AI](https://www.compose.ai/) - Compose AI is a free Chrome extension that cuts your writing time by 40% with AI-powered autocompletion.
 - [Rytr](https://rytr.me/) - Rytr is an AI writing assistant that helps you create high-quality content.
 - [wordtune](https://www.wordtune.com/) - Personal writing assistant.
