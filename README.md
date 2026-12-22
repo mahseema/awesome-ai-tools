@@ -201,6 +201,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Scribbl](https://www.scribbl.co) - AI Meeting Notes
 
 ### Academia
+* [TeachAI Toolkit](https://www.teachaitoolkit.com/) - Guides comparing free and low-cost AI tools for K-12 teachers, with free-plan limits and privacy notes.
 
 - [Elicit](https://elicit.org/) - Elicit uses language models to help you automate research workflows, like parts of literature review.
 - [genei](https://www.genei.io/) - Summarise academic articles in seconds and save 80% on your research times.
