@@ -218,7 +218,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [SiteSpeakAI](https://sitespeak.ai) - Automate your customer support with AI.
 - [Dear AI](https://www.dearai.online) - Supercharge Customer Services and boost sales with AI Chatbot.
 - [Inline Help](https://inlinehelp.com) - Answer customer questions before they ask
-- [Aidbase](https://www.aidbase.ai) - AI-Powered Support for your SaaS startup.
+- [Aidbase](https://www.aidbase.ai) - AI-Powered Support for your SaaS startup
+- [CRM for Agents](https://crmforagents.ai) - AI-native CRM built for AI agents with per-agent permissions, human-in-the-loop approvals, activity log with undo, MCP server, and REST API..
 - [Twig](https://www.twig.so/) - Twig is an AI assistant that resolves customer issues instantly, supporting both users and support agents 24/7.
 
 
