@@ -190,6 +190,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [ReBillion.ai](https://tc.rebillion.ai/) - AI-powered transaction coordination and workflow automation for real estate professionals
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
+- [Cue Office](https://cueoffice.ai/) - Native Windows & macOS desktop Docs, Sheets, Slides, and PDF suite with Microsoft Office compatibility and an optional AI sidebar by Sophon LLC (terms at https://cueoffice.ai/terms; unrelated to manus.im).
 
 
 ### Meeting assistants
@@ -199,6 +200,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Sybill](https://www.sybill.ai/) - Sybill generates summaries of sales calls, including next steps, pain points and areas of interest, by combining transcript and emotion-based insights.
 - [Loopin AI](https://www.loopinhq.com/) - Loopin is a collaborative meeting workspace that not only enables you to record, transcribe & summaries meetings using AI, but also enables you to auto-organise meeting notes on top of your calendar.
 - [Scribbl](https://www.scribbl.co) - AI Meeting Notes
+- [Cue by Sophon](https://heycue.io/) - Signed macOS & Windows desktop voice dictation, hybrid on-device Gemma 4 text polishing, consent-first bot-free meeting notes, and reviewable AI tasks by Sophon LLC (unrelated to manus.im).
 
 ### Academia
 
