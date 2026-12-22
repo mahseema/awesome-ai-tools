@@ -367,6 +367,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Text2Infographic](https://text2infographic.com/) - AI infographic generator and editor.
 - [Seede.ai](https://seede.ai/) - Create a stunning poster in just 1 minute with Seede.
 - [Magic Patterns](https://www.magicpatterns.com/) - AI-based UI builder with Figma export and React code generation.
+- [DesignPod](https://designpod.cc/en/) - Open-source, self-hostable AI design workspace with reusable DESIGN.md design systems, shared team asset libraries, and multi-agent collaboration on an infinite canvas (macOS & Docker, BYOK).
 
 
 ### Image libraries
