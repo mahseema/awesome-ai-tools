@@ -390,7 +390,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Hugging Face Diffusion Models Course](https://github.com/huggingface/diffusion-models-class) - Python materials for the online course on diffusion models by [@huggingface](https://github.com/huggingface).
 
 ## Video
-
+- [CreoMuse](https://creomuse.com/) - AI-powered creative platform for Reels, YouTube Shorts, photo animation, restoration, personalized comics, and animated stories.
 - [RunwayML](https://runwayml.com/) - Magical AI tools, realtime collaboration, precision editing, and more. Your next-generation content creation suite.
 - [Synthesia](https://www.synthesia.io/) - Create videos from plain text in minutes.
 - [Rephrase AI](https://www.rephrase.ai/) - Rephrase's technology enables hyper-personalized video creation at scale that drive engagement and business efficiencies.
