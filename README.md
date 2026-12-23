@@ -192,6 +192,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
 
 
+- [Rice AI](https://rice.flakethread.com/) - Floating desktop AI panel for macOS and Windows that lets you use Claude, ChatGPT, Gemini, and DeepSeek with your own accounts, multi-screenshot questions, and screen-share exclusion.
+
 ### Meeting assistants
 
 - [Otter.ai](https://otter.ai/) - A meeting assistant that records audio, writes notes, automatically captures slides, and generates summaries.
