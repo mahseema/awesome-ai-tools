@@ -51,6 +51,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Stable Beluga](https://huggingface.co/stabilityai/StableBeluga1-Delta) - A finetuned LLamma 65B model
 - [Stable Beluga 2](https://huggingface.co/stabilityai/StableBeluga2) - A finetuned LLamma2 70B model
 - [GPT-4o Mini](https://altern.ai/ai/gpt-4o-mini) - *[Review on Altern](https://altern.ai/ai/gpt-4o-mini)* - Advancing cost-efficient intelligence
+- [X-APIKEY](https://x-apikey.com) - OpenAI-compatible gateway for LLMs, 4K images, XVoice TTS/STT and a B2B catalog via one key; daily Free Token check-in gives 100 requests/day and 3M tokens/model/day for deepseek-v4.1-flash-1017 and hy4-flash.
 
 
 ### Chatbots
