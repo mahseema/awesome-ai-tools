@@ -402,6 +402,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [Seeli.ai](https://seeli.ai/ai-video-director) - Conversational AI video director and studio: plan storyboard scripts at 0 credits, confirm each shot's first frame (~10 credits+), then render with Seedance 2.5/2.6 or HappyWan pay-per-use with no subscription.
 
 
 ### Animation
