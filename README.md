@@ -270,6 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [IM.codes](https://im.codes) - Self-hosted multi-device IM & orchestration workspace (Desktop, Web, Mobile, Apple Watch) for 18+ AI coding agents with cross-server agent messaging, git-worktree cross-vendor audit, and NAT-free 4K remote desktop & hardware KVM. [#opensource](https://github.com/im4codes/imcodes)
 
 
 ## Code
