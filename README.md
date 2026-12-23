@@ -7474,6 +7474,7 @@ Royalty-Free Music: https://mubert.com/render/pricing?via=beatnc
 - [Thyself](https://www.thyself.me) - Master mental health with mood tracking and stress-reduction tools.. [Freemium]
 - [Dr. Snooze](https://sleepspace.com) - Transform your nights and energize your days with this AI-powered sleep coach, your key to unlocking deeper, more restful sleep.. [Free Trial]
 - [Humanity](https://www.humanity.health) - Track and enhance your health with personalized aging insights using advanced biomarkers.. [Paid]
+- [Health Vietnam](https://healthvietnam.com/en) - Free browser-private clinical portal with 60 validated medical calculators, 52 health quizzes, a 134,700+ Vietnam medical facility directory, and a zero-auth read-only MCP server with 5 Agent Skills (educational reference only, Zero-PHI). [Free]
 
 ### AI Chatbots
 
