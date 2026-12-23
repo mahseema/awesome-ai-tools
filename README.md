@@ -190,6 +190,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [ReBillion.ai](https://tc.rebillion.ai/) - AI-powered transaction coordination and workflow automation for real estate professionals
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
+- [BlueBlox AI Sidebar](https://blueblox.global) - Free no-login Chrome, Edge, and Firefox AI sidebar (1.18 MB, 5+1 MV3 permissions) running Gemini 4 Helium and DeepSeek V4.1 Flash side by side via Alt+S for webpage, YouTube [MM:SS], and 5 MB PDF/Word/Excel Q&A plus 58-language in-place translation with Show original.
 
 
 ### Meeting assistants
