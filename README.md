@@ -402,6 +402,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [Craft Podium Clips](https://clips.craftpodium.com) - AI video clipper with auto face-tracking, 2-speaker splitscreen, karaoke captions, Jump Cuts, and Pexels B-roll (flat $19/mo or $29 one-time pass).
 
 
 ### Animation
