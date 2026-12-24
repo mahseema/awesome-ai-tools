@@ -545,6 +545,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+- [Manor AI](https://github.com/manor-os/manor-ai) - Self-hosted workspace where AI agents run business tasks against a team's documents and tools, pausing for human approval before sensitive actions.
 
 
 ## Learning resources
