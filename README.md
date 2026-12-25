@@ -68,6 +68,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [DeepSeek-R1](https://www.deepseek.com) - *[reviews](https://altern.ai/product/deepseek-r1)* - A versatile AI assistant by DeepSeek, designed for conversational interactions, code generation, and creative tasks.
 - [dmwithme](https://dmwithme.com) - AI companion with realistic emotions that can disagree, get moody, and challenge you.
 
+- [Mituu](https://mituu.yufabu.net/en/mituu/?utm_source=awesome_ai_tools&utm_medium=referral&utm_campaign=mituu_discovery&utm_content=chatbots) - Chat with AI characters who send a new image inspired by each exchange, or create a private character of your own.
 
 ### Search engines
 
