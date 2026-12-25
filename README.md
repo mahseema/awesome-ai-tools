@@ -491,6 +491,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Mubert](https://mubert.com/) - A royalty-free music ecosystem for content creators, brands and developers.
 - [MusicLM](https://google-research.github.io/seanet/musiclm/examples/) - A model by Google Research for generating high-fidelity music from text descriptions.
 - [Remusic](https://remusic.ai/en) - AI Music Generator and Music Learning Platform Online Free.
+- [Bump.fm Artist Audio & Rig Tools](https://tools.bump.fm) - 36 free browser-local and Streamable HTTP MCP tools for audio mastering, LUFS loudness, cover art, stem prep, royalty CSV auditing, DJ library conversion, and guitar rig physics, plus 8 modular Agent Skills.
 
 ## Other
 
