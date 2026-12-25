@@ -231,6 +231,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 ### Developer tools
 
+- [TradeMesh AI Commerce & LLM FinOps](https://chenzhiwei951.github.io/) - Open-source 12-tool Streamable HTTP MCP server & 5,600+ interactive browser-side calculators for LLM API pricing, cloud GPU FinOps, and e-commerce unit margins.
 - [Ollama](https://ollama.com/) -  Load and run large LLMs locally to use in your terminal or build your apps.
 - [co:here](https://cohere.ai/) - Cohere provides access to advanced Large Language Models and NLP tools.
 - [Haystack](https://haystack.deepset.ai/) - A framework for building NLP applications (e.g. agents, semantic search, question-answering) with language models.
