@@ -361,6 +361,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 ### Graphic design
 
 - [Brandmark](https://brandmark.io/) - AI-based logo design tool.
+- [Sculta Studio](https://sculta.org/) - Browser-based 3D CAD modeling workbench, STL/STEP exporter, and AI 3D generator powered by pure-Rust WebAssembly.
 - [Gamma](https://gamma.app/) - Create beautiful presentations and webpages with none of the formatting and design work.
 - [Microsoft Designer](https://designer.microsoft.com/) - Stunning designs in a flash.
 - [SVGStud.io](https://svgstud.io/) - AI-based SVG Generation and Semantic Seach
