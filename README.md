@@ -192,6 +192,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
 
 
+- [Ace in the Hole](https://aceinthehole.dpdns.org) - Let an AI agent drive your own desktop Chrome to navigate, click, and fill forms, with a private HTTPS mailbox for reading results. Free to install; $5/month.
+
 ### Meeting assistants
 
 - [Otter.ai](https://otter.ai/) - A meeting assistant that records audio, writes notes, automatically captures slides, and generates summaries.
