@@ -401,7 +401,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Recast Studio](https://recast.studio) - AI powered podcast marketing assistant.
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
-- [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds - [NeuLume OCR](https://ocr.neulume.ai/en/) - Batch OCR for video hard subtitles (SRT/WebVTT export, timestamp search) and images/screenshots (up to 1,000 files, JSONL/XLSX export).
+- [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [NeuLume OCR](https://ocr.neulume.ai/en/) - Batch OCR for video hard subtitles (SRT/WebVTT export, timestamp search) and images/screenshots (up to 1,000 files, JSONL/XLSX export).
 
 
 ### Animation
