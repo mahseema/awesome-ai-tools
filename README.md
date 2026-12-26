@@ -190,6 +190,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [ReBillion.ai](https://tc.rebillion.ai/) - AI-powered transaction coordination and workflow automation for real estate professionals
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
+- [xdeCocoon](https://xdecocoon.com/en/) - Organizes long-form X Articles by topic, with AI summaries in English and Chinese and daily bookmark trends.
 
 
 ### Meeting assistants
