@@ -443,6 +443,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Loudly](https://www.loudly.com) - [Review](https://theresanai.com/loudly) - Combines AI music generation with a social platform for collaboration.
 - [Soundful](https://www.soundful.com) - [Review](https://theresanai.com/soundful) - High-quality, royalty-free music for content creators.
 - [AI Music Generator](https://www.aisongmaker.io) - [Review](https://www.producthunt.com/products/ai-song-maker) - Effortlessly Create Songs with AI
+- [Songifted](https://songifted.com/) - Turns a personal memory into a custom song where you review and edit lyrics before audio is generated. Free [song story template](https://songifted.com/song-story-template) and a free 45-second preview for eligible first-time creators (no card needed); full songs are one-time $49 single / $99 (3-pack) / $149 (12-pack), no subscription.
 
 
 ### Marketing AI Tools
