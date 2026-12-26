@@ -270,6 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [Agents Upstairs](https://www.agentsupstairs.com) - Local-first illustrated AI office workspace on Node 22 & SQLite with verifiable Draft SHA-256 source receipts, revision loops, isolated Codex/Antigravity CLI pools, and zero idle tokens. [#opensource](https://github.com/The-code-giant/agents-upstairs-community)
 
 
 ## Code
