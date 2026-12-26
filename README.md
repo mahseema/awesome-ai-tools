@@ -270,6 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [Chroma Audio MCP](https://github.com/haidood/chroma-audio-mcp) - Open-source MIT read-only remote Streamable HTTP MCP server and zero-dependency Node.js stdio bridge exposing 8 tools to search native Win64 and macOS VST3/AU audio plugins, recommend mixing chains, and verify SHA-256 checksums.
 
 
 ## Code
