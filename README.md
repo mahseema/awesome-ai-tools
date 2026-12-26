@@ -270,6 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [Duomika](https://duomika.com/) - Open, 100% ad-free AI interactive web lab hosting 335+ single-file HTML5 games, toys, and simulators, featuring a live blind Claude vs Gemini vs Codex coding benchmark and an official Streamable HTTP Remote MCP server for publishing builds directly from coding agents. [#opensource](https://github.com/shijie617/duomika-mcp)
 
 
 ## Code
