@@ -545,7 +545,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
-
+- [AEGIS INFINITY Defense Enterprise](https://mb-global-marketplace-commercial.pages.dev/) - Strictly defensive Windows x64 desktop suite for AI governance, data loss prevention (DLP), Agent Guard, and executive SOC supervision with offline Ed25519 licensing.
 
 ## Learning resources
 
