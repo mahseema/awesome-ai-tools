@@ -139,6 +139,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Chatbot UI](https://www.chatbotui.com/) - An open source ChatGPT UI. [Source code](https://github.com/mckaywrigley/chatbot-ui).
 - [Forefront](https://www.forefront.ai/) - A Better ChatGPT Experience.
 - [AI Character for GPT](https://chromewebstore.google.com/detail/ai-character-for-gpt/daoeioifimkjegafelcaljboknjkkohh) - One click to curate AI chatbot, including ChatGPT, Google Bard to improve AI responses.
+- [Modelseed AI Extensions](https://github.com/uniteonline/modelseed-chrome-extensions) - Suite of 6 lightweight MIT open-source Manifest V3 browser extensions (AI sidebar + Page Agent, Vision screenshot solver, bilingual DOM translator + YouTube summary, resume/review/CSV tools) supporting local Ollama and multi-model APIs with a built-in 58-domain local privacy shield.
 
 ### Productivity
 
