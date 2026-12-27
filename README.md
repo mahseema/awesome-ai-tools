@@ -139,6 +139,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Chatbot UI](https://www.chatbotui.com/) - An open source ChatGPT UI. [Source code](https://github.com/mckaywrigley/chatbot-ui).
 - [Forefront](https://www.forefront.ai/) - A Better ChatGPT Experience.
 - [AI Character for GPT](https://chromewebstore.google.com/detail/ai-character-for-gpt/daoeioifimkjegafelcaljboknjkkohh) - One click to curate AI chatbot, including ChatGPT, Google Bard to improve AI responses.
+- [Oachong ChatGPT Subscription Calculator](https://oachong.com/tools/subscription-calculator/) - Free calculator comparing ChatGPT Plus (¥139/mo) and Pro (¥699/1499/3799/mo) plans, expiry dates, daily cost and Codex points (¥75/149/299/799), by 欧安AI充值 (oachong.com). Contact: support@oachong.com, WeChat upup4949.
 
 ### Productivity
 
