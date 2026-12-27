@@ -491,6 +491,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Mubert](https://mubert.com/) - A royalty-free music ecosystem for content creators, brands and developers.
 - [MusicLM](https://google-research.github.io/seanet/musiclm/examples/) - A model by Google Research for generating high-fidelity music from text descriptions.
 - [Remusic](https://remusic.ai/en) - AI Music Generator and Music Learning Platform Online Free.
+- [VocalSpark](https://vocalspark.app/) - Free browser-based AI vocal coach with 13 zero-login tools (±1¢ real-time YIN pitch detector, 30s vocal range test, interval ear training, and guided 3D vocal warm-ups).
 
 ## Other
 
