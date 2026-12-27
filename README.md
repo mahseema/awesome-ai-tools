@@ -446,6 +446,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 
 ### Marketing AI Tools
+- [RankInPublic](https://rankinpublic.xyz/agents) - Curated SaaS & AI product directory (DR 55) with a keyless Agent Submission API (`/api/agent/submit`, `/llms.txt`).
 
 *You can also find  more comprehensive list on *[Marketing List](https://github.com/mahseema/awesome-ai-tools/blob/main/marketing.md)*
 
