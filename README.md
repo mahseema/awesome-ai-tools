@@ -51,6 +51,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Stable Beluga](https://huggingface.co/stabilityai/StableBeluga1-Delta) - A finetuned LLamma 65B model
 - [Stable Beluga 2](https://huggingface.co/stabilityai/StableBeluga2) - A finetuned LLamma2 70B model
 - [GPT-4o Mini](https://altern.ai/ai/gpt-4o-mini) - *[Review on Altern](https://altern.ai/ai/gpt-4o-mini)* - Advancing cost-efficient intelligence
+- [MartLLM](https://martllm.com) - An API marketplace: one OpenAI-compatible key for text, image, video and audio models, each request billed at the seller offer that serves it.
 
 
 ### Chatbots
