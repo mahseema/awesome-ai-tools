@@ -86,6 +86,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 - [privateGPT](https://github.com/imartinez/privateGPT) - Ask questions to your documents without an internet connection, using the power of LLMs.
 - [quivr](https://github.com/StanGirard/quivr) - Dump all your files and chat with it using your generative AI second brain using LLMs & embeddings.
+- [Advanced Hybrid RAG](https://github.com/ShashankS1011/advanced-hybrid-rag) - Ask questions to your documents with hybrid BM25 and vector retrieval, cross encoder reranking and page level citations through Streamlit and FastAPI, with evaluation tools.
 
 ### Writing assistants
 
