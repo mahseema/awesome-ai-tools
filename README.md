@@ -190,6 +190,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [ReBillion.ai](https://tc.rebillion.ai/) - AI-powered transaction coordination and workflow automation for real estate professionals
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
+- [Timebox](https://prataykarali.github.io/timebox/) ([GitHub](https://github.com/prataykarali/timebox)) - Free, open-source AI sprint timer with 4-phase pacing and background Relay alarms: its browser extension auto-sends a `00:00` Hard Stop in ChatGPT, Claude, and Gemini web chats, while the VS Code/Cursor extension provides a live status-bar countdown and phase alerts (without stopping IDE generation).
 
 
 ### Meeting assistants
