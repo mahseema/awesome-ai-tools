@@ -402,6 +402,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [AnyMotion](https://anymotion.im/) - Browser-based AI video editor that removes pauses, filler words, and retakes automatically, adds word-synced captions, and exports watermark-free HD video.
 
 
 ### Animation
