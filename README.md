@@ -190,6 +190,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [ReBillion.ai](https://tc.rebillion.ai/) - AI-powered transaction coordination and workflow automation for real estate professionals
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
+- [MangaTranslate](https://www.mangatranslate.com/) - AI manga, manhwa & comic translator for 100+ languages with 3 manga OCR engines, screentone-safe typesetting, Document v5 editor, browser extensions, apps, and a 13-tool MCP Server.
 
 
 ### Meeting assistants
