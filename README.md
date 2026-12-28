@@ -402,6 +402,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [Script Timer](https://notdollar.cv/en/tools/script-timer) - Free in-browser tool that times a video script for 30–45-second videos and checks the hook. No sign-up.
+- [Scene Prompt Builder](https://notdollar.cv/en/tools/prompt-builder) - Free in-browser tool that builds scene-by-scene prompts for Google Flow and Veo 3.1 vertical videos. No sign-up.
 
 
 ### Animation
