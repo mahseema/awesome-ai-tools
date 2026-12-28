@@ -271,8 +271,6 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
 - [VELIN](https://velin.72agi.com/) - Pay-per-run AI image, video, 3D, and music API with Hosted HTTP MCP (Midjourney V9, MiniMax H3, Seedream 5.5, Suno 5.5), free starter trial, and $0 on failed runs.
-- 
-
 
 
 ## Code
