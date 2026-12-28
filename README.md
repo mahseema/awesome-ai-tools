@@ -367,7 +367,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Text2Infographic](https://text2infographic.com/) - AI infographic generator and editor.
 - [Seede.ai](https://seede.ai/) - Create a stunning poster in just 1 minute with Seede.
 - [Magic Patterns](https://www.magicpatterns.com/) - AI-based UI builder with Figma export and React code generation.
-
+- [SVG Diagram](https://svgdiagram.ai/) - Open-source AI and template-based SVG diagram editor with 1,073 editable templates in 15 languages, CLI, and MCP server.
 
 ### Image libraries
 
