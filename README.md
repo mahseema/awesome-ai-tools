@@ -81,7 +81,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [MemFree](https://github.com/memfreeme/memfree) - Open Source Hybrid AI Search Engine, Instantly Get Accurate Answers from the Internet, Bookmarks, Notes, and Docs
 - [Refinder AI](https://refinder.ai/) - AI-powered universal search and assistant for work
 - [Agentset.ai](https://agentset.ai/) - Open-source local Semantic Search + RAG for your data
-- [IPtorch](https://iptorch.com/prior-art-search-for-patent-agents) - Pay-per-run mechanical patent prior-art search and element-by-element claim charts across 7.2M US (1976+) and EP (1978+) patents ($0.60-$22/run, $30 starter credit, no subscription).
+- [IPtorch](https://iptorch.com/prior-art-search-for-patent-agents) - Pay-per-run mechanical patent prior-art search and element-by-element claim charts across 6.2M US (1976+) and EP (1978+) patents ($0.60-$22/run, $30 starter credit, no subscription).
 
 ### Local search engines
 
