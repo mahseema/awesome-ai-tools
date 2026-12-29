@@ -270,6 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [QuickRouter](https://quickrouter.ai/en/pricing) - Unified OpenAI-, Anthropic-, and Gemini-compatible AI API gateway routing 280+ text, 4K image, and video models with live price history and pay-as-you-go token billing.
 
 
 ## Code
