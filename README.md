@@ -270,6 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [GavinAI Local Token Counter](https://www.gavinai.xyz/tools/token-counter) - Free browser-local BPE tokenizer (`o200k_base` & `cl100k_base`) and AI subscription cost calculator with zero login or server upload.
 
 
 ## Code
