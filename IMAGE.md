@@ -24,6 +24,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[Let's Enhance](https://letsenhance.io/)** - AI-based tool to upscale images without losing quality, using neural networks for image enhancement.
 - **[Remove.bg](https://www.remove.bg/)** - AI tool for automatic background removal from images.
 - **[Flux.1 Kontext](https://flux1kontext.io/)** - The latest Flux AI tool for editing images through prompts
+- **[APEXER](https://apexerai.com/en)** - E-commerce product visual workbench (AI product photos, virtual try-on, detail pages) paired with 7 free zero-login browser-local preflight tools for white-background checks, batch padding, long-image slicing, transparent PNG halo checks, and XMP/ICC/EXIF inspection.
 
 ## Image Recognition
 
