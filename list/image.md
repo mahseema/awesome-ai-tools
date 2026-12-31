@@ -39,6 +39,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[AWS Rekognition](https://aws.amazon.com/rekognition/)** - Deep learning service that detects objects, text, and activities in images and videos.
 - **[AI Image to Text](https://aiimagetotext.com/)** - Converts images, scans and handwritten notes into editable text.
 - **[AI Detect Lab](https://www.aidetectlab.com/)** - Detects whether images and text are AI-generated.
+- **[PhotoMentor](https://photomentor.pro)** - AI photo critique that scores composition and gives visual feedback.
 
 ## Image Enhancement
 
