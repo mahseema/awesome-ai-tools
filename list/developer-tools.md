@@ -22,3 +22,4 @@
 - [vsync](https://github.com/nicepkg/vsync) - Syncs MCP servers, skills, agents and commands across Claude Code, Cursor, OpenCode and Codex.
 - [Omnara](https://www.omnara.com/) - Open-source platform and API to deploy and run AI agents on any model and any machine.
 - [claudetube](https://github.com/thoughtpunch/claudetube) - MCP server and CLI that lets AI assistants read video transcripts and frames.
+- [Glio](https://glio.io/) - One pay-per-use API for 50+ AI video, image, and audio models.
