@@ -9,3 +9,4 @@
 - [Maestro](https://github.com/pedramamini/Maestro) - Desktop command center for running multiple AI coding agents in parallel.
 - [Claude Code Bridge](https://github.com/bfly123/claude_code_bridge) - Real-time multi-AI collaboration between Claude, Codex and Gemini in terminal with minimal token overhead.
 - [ReviewCerberus](https://github.com/Kirill89/reviewcerberus) - Open-source AI code review tool that analyzes git branch differences for security, performance and quality issues.
+- [Yume](https://github.com/aofp/yume) - Native desktop UI for Claude Code with background agents and multi-provider support.
