@@ -269,6 +269,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [Caomei API](https://caomei-api.com/) - Drop-in Anthropic- and OpenAI-compatible LLM API gateway for Claude Code, Cursor, Cline, and SDKs with pay-as-you-go token billing (~10%–17% of list rates) and $1 free trial credit.
 
 
 ## Code
