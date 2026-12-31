@@ -4,3 +4,5 @@
 - [Claude Code](https://github.com/anthropics/claude-code) - Agentic coding tool from Anthropic that works in your terminal to write, explain and refactor code.
 - [Grok Build](https://cursor.com/) - AI code editor and coding agent, formerly Cursor.
 - [Devin Desktop](https://devin.ai/desktop) - Desktop app for managing local and cloud coding agents, formerly Windsurf.
+- [Claude Capsule Kit](https://github.com/arpitnath/claude-capsule-kit) - Session memory, dependency analysis and specialist agents for Claude Code (formerly Super Claude Kit).
+- [CodeProt](https://codeprot.com/) - AI code review for pull requests on GitHub and GitLab.
