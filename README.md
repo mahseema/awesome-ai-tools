@@ -305,6 +305,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 ## Image
 
+- [Borrow Anything](https://borrowanything.app) - iOS and Android photo outfit try-on app for previewing exact clothes, accessories, and hairstyles from any reference photo on your own photo (not a clothing rental service).
+
 *For a more complete list of AI Image tools visit: [Best Image AI Tools](https://github.com/mahseema/awesome-ai-tools/blob/main/list/image.md) or [Awesome AI Image](https://github.com/xaramore/awesome-ai-image)*
 
 
