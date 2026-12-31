@@ -16,3 +16,4 @@
 - [TestSprite](https://www.testsprite.com/) - AI testing agent that writes and runs end-to-end tests to verify and help fix your software.
 - [Agents Squads](https://agents-squads.com) - Platform for running squads of Claude Code agents with execution traces and cost tracking.
 - [CodeSyncer](https://github.com/bitjaru/codesyncer) - CLI that keeps persistent context files for AI coding assistants such as Claude, Cursor and GitHub Copilot.
+- [ContextMCP](https://contextmcp.ai) - Self-hosted MCP server that indexes your documentation and serves it to AI agents.
