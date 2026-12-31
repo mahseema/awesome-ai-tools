@@ -49,6 +49,7 @@ A curated list of AI tools designed to enhance marketing strategies, automate ta
 - **[Chatfuel](https://www.chatfuel.com/)** - Automates customer engagement on Facebook Messenger with AI-driven chatbots.
 - **[Lately](https://www.lately.ai/)** - AI tool that repurposes long-form content into social media posts optimized for different platforms.
 - **[SlideStorm](https://slidestorm.ai/)** - Generates TikTok slideshows to drive traffic to your website.
+- **[Hooked AI](https://hookedai.ai/)** - Creates and manages LinkedIn content to grow an inbound brand.
 
 ## Advertising
 
