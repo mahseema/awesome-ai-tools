@@ -20,6 +20,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[Caricature Maker](https://caricaturemaker.net/)** - Turns photos into hand-drawn-style caricatures.
 - **[Headsnap](https://headsnap.io/)** - AI headshots generated from a few selfies.
 - **[Genstory](https://www.genstory.app)** - AI generator for personalized illustrated storybooks.
+- **[AI Anime](https://aianime.io/)** - AI anime generator that turns text and photos into anime art.
 
 ## Image Editing
 
