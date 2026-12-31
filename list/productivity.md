@@ -7,3 +7,7 @@
 - [Monica](https://monica.im/en) - All-in-one AI assistant for chat, search, writing and coding, as a browser extension and desktop or mobile app.
 - [HiResume](https://hiresume.ai/) - AI resume builder with ATS score checks, formerly ResumeUp.AI.
 - [i10X](https://i10x.ai/) - AI workspace with agents and multiple models for research, copy, slides, images and video.
+- [Venngage One Pager Generator](https://venngage.com/ai-tools/one-pager-generator) - Turns a plain-language description into a branded one-pager.
+- [Venngage Roadmap Generator](https://venngage.com/ai-tools/roadmap-generator) - Creates project roadmaps from a text description.
+- [Hiintly](https://hiintly.com/) - Real-time AI copilot that suggests answers during job interviews.
+- [Worklytics](https://www.worklytics.co/) - Workforce analytics that measures how AI adoption affects productivity.
