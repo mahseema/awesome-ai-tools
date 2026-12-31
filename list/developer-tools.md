@@ -12,3 +12,4 @@
 - [dbForge AI Assistant](https://www.devart.com/dbforge/ai-assistant/) - AI assistant for writing and optimizing SQL inside dbForge database tools.
 - [AILatency Calculator](https://www.ailatency.com/calculator.html) - Check observed LLM API response latency against your latency budget.
 - [PraisonAI](https://github.com/MervinPraison/PraisonAI) - Open-source Python framework for building teams of AI agents.
+- [Stakpak](https://github.com/stakpak/agent) - Open source DevOps agent to help you secure, deploy, and maintain production-ready infrastructure.
