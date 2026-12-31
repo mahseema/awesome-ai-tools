@@ -55,6 +55,7 @@ A curated list of AI tools designed to enhance marketing strategies, automate ta
 - **[Adzooma](https://www.adzooma.com/)** - Automates PPC campaign management across Google, Microsoft, and Facebook Ads platforms with AI insights.
 - **[Albert AI](https://albert.ai/)** - Fully autonomous AI-driven platform for managing cross-channel digital advertising campaigns.
 - **[AdEspresso](https://adespresso.com/)** - AI-based optimization tool for managing and scaling Facebook and Google ad campaigns.
+- **[Madison](https://github.com/zernio-dev/madison)** - Open-source, self-hosted AI agent that monitors Google Ads and Meta Ads accounts, answers questions about them, and stages changes for approval.
 
 ## Analytics
 
