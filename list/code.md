@@ -6,3 +6,4 @@
 - [Devin Desktop](https://devin.ai/desktop) - Desktop app for managing local and cloud coding agents, formerly Windsurf.
 - [Claude Capsule Kit](https://github.com/arpitnath/claude-capsule-kit) - Session memory, dependency analysis and specialist agents for Claude Code (formerly Super Claude Kit).
 - [CodeProt](https://codeprot.com/) - AI code review for pull requests on GitHub and GitLab.
+- [Maestro](https://github.com/pedramamini/Maestro) - Desktop command center for running multiple AI coding agents in parallel.
