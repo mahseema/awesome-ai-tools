@@ -19,6 +19,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[Runway ML](https://runwayml.com/)** - A creative toolkit that enables artists to generate images, videos, and models using AI.
 - **[Caricature Maker](https://caricaturemaker.net/)** - Turns photos into hand-drawn-style caricatures.
 - **[Headsnap](https://headsnap.io/)** - AI headshots generated from a few selfies.
+- **[Genstory](https://www.genstory.app)** - AI generator for personalized illustrated storybooks.
 
 ## Image Editing
 
