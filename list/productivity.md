@@ -4,3 +4,6 @@
 - [Growy Perf](https://buddieshr.com/simpleperf) - Guided 360° performance reviews for Slack and Teams with AI follow-up prompts (formerly SimplePerf).
 - [ParakeetAI](https://www.parakeet-ai.com/) - Real-time AI assistant for interviews, sales calls and meetings.
 - [Alai](https://getalai.com/) - AI presentation maker for on-brand decks, social posts and infographics.
+- [Monica](https://monica.im/en) - All-in-one AI assistant for chat, search, writing and coding, as a browser extension and desktop or mobile app.
+- [HiResume](https://hiresume.ai/) - AI resume builder with ATS score checks, formerly ResumeUp.AI.
+- [i10X](https://i10x.ai/) - AI workspace with agents and multiple models for research, copy, slides, images and video.
