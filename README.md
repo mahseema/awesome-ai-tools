@@ -269,6 +269,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [AgenticOS Specialists MCP](https://agenticos.hk/en/mcp/) - Bilingual AI specialists platform over Streamable HTTP MCP with OAuth 2.1, 4-layer skills, and zero-signup `--demo` stdio sandbox. [#opensource](https://github.com/agenticos-stack/specialists-mcp)
 
 
 ## Code
