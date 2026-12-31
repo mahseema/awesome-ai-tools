@@ -18,6 +18,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[Artbreeder](https://www.artbreeder.com/)** - AI tool for creating and blending artworks, portraits, and landscapes through generative adversarial networks.
 - **[Runway ML](https://runwayml.com/)** - A creative toolkit that enables artists to generate images, videos, and models using AI.
 - **[Caricature Maker](https://caricaturemaker.net/)** - Turns photos into hand-drawn-style caricatures.
+- **[Headsnap](https://headsnap.io/)** - AI headshots generated from a few selfies.
 
 ## Image Editing
 
@@ -25,6 +26,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[Let's Enhance](https://letsenhance.io/)** - AI-based tool to upscale images without losing quality, using neural networks for image enhancement.
 - **[Remove.bg](https://www.remove.bg/)** - AI tool for automatic background removal from images.
 - **[Flux.1 Kontext](https://flux1kontext.io/)** - The latest Flux AI tool for editing images through prompts
+- **[ishotaphoto](https://ishotaphoto.com/)** - AI tool that prepares and checks passport, visa and other document photos.
 
 ## Image Recognition
 
