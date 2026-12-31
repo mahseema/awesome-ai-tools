@@ -11,3 +11,4 @@
 - [Venngage Roadmap Generator](https://venngage.com/ai-tools/roadmap-generator) - Creates project roadmaps from a text description.
 - [Hiintly](https://hiintly.com/) - Real-time AI copilot that suggests answers during job interviews.
 - [Worklytics](https://www.worklytics.co/) - Workforce analytics that measures how AI adoption affects productivity.
+- [Notah.ai](https://notah.ai) - AI meeting notes, transcripts and action items for Arabic and bilingual teams.
