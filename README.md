@@ -270,6 +270,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [ChronoVM](https://chronovm.com/) - Bare-metal Linux 6.12 KVM microVM sandbox cloud for parallel AI agent swarms (12.47 ms verified public TTI, 11.45 ms live Merkle CoW RAM+disk forks, live 1–32 vCPU scaling, 50 ms 3-way workspace merge, $0/hr idle freeze, and Streamable HTTP MCP). [SDKs & Cookbooks](https://github.com/apenugon/chronovm)
 
 
 ## Code
