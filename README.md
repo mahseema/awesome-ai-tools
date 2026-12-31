@@ -269,7 +269,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
-
+- [ApiBurnRate](https://apiburnrate.com/) - Free AI API, prompt caching, AI agent ROI, RAG, and GPU break-even cost calculators with an open CC0-1.0 JSON pricing API. [#opensource](https://github.com/AgenticLabs-Ltd/llm-api-pricing)
 
 ## Code
 
