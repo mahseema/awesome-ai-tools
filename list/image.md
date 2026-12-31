@@ -35,6 +35,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[Clarifai](https://www.clarifai.com/)** - AI-powered platform for image and video recognition, offering custom models for visual recognition tasks.
 - **[Google Cloud Vision API](https://cloud.google.com/vision)** - Machine learning-based image analysis tool that recognizes objects, text, and landmarks in images.
 - **[AWS Rekognition](https://aws.amazon.com/rekognition/)** - Deep learning service that detects objects, text, and activities in images and videos.
+- **[AI Image to Text](https://aiimagetotext.com/)** - Converts images, scans and handwritten notes into editable text.
 
 ## Image Enhancement
 
