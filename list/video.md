@@ -4,3 +4,4 @@
 - [Viidx AI](https://viidx.com/) - AI video generator that creates and animates videos from text prompts.
 - [The Influencer AI](https://www.theinfluencer.ai/) - Creates consistent AI influencer personas for photos, videos and reels.
 - [Vidocu](https://vidocu.ai/) - Turns screen recordings into product videos, how-to guides and help articles.
+- [AI Dance](https://ai-dance.co) - Turns a single photo into a short AI dance video from templates.
