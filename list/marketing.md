@@ -76,6 +76,7 @@ A curated list of AI tools designed to enhance marketing strategies, automate ta
 - **[Clearscope](https://www.clearscope.io/)** - AI-powered SEO platform that provides keyword insights and content optimization recommendations.
 - **[Rankpilot](https://rankpilot.i10x.ai/)** - Automates keyword research, SEO and GEO article writing, publishing and search monitoring.
 - **[Soro](https://trysoro.com/)** - SEO tool that writes, optimizes and publishes content to rank on Google and ChatGPT.
+- **[RankingRider](https://rankingrider.com/)** - AI-powered bulk SEO optimization for Shopify product pages via CSV.
 
 ## Customer Support
 
