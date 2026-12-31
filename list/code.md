@@ -1,0 +1,6 @@
+# Code with AI
+
+- [Dropstone](https://www.dropstone.io/) - AI code editor that learns from your code and automates debugging and workflows.
+- [Claude Code](https://github.com/anthropics/claude-code) - Agentic coding tool from Anthropic that works in your terminal to write, explain and refactor code.
+- [Grok Build](https://cursor.com/) - AI code editor and coding agent, formerly Cursor.
+- [Devin Desktop](https://devin.ai/desktop) - Desktop app for managing local and cloud coding agents, formerly Windsurf.
