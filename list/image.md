@@ -23,6 +23,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[AI Anime](https://aianime.io/)** - AI anime generator that turns text and photos into anime art.
 - **[Axonix AI Image Generator](https://axonixtools.com/tools/ai-image-generator/)** - Free browser-based tool that generates and edits images from text prompts.
 - **[MyPicNow](https://www.mypicnow.com)** - AI headshot generator for LinkedIn, dating and professional profile photos.
+- **[PixelPanda](https://pixelpanda.ai/)** - Turns a product link or photo into AI studio product shots.
 
 ## Image Editing
 
