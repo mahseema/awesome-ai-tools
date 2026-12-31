@@ -2,3 +2,4 @@
 
 - [StudyPlayer](https://studyplayer.ai/) - Reads PDFs and books aloud sentence by sentence with AI explanations and Q&A (formerly PDFtoMP3).
 - [MuseGen](https://musegen.org) - AI music generator that creates songs with vocals and lyrics.
+- [Voibe](https://www.getvoibe.com) - Private AI voice dictation and meeting notes, with on-device dictation on Apple Silicon Macs.
