@@ -142,8 +142,6 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 ### Productivity
 
-- [TradeMesh Edge Ops Audit](https://trademesh-edge-ops-audit.surge.sh) - Free automated edge-ops audit & workflow toolkit ([GitHub](https://github.com/chenzhiwei951/trademesh-edge-ops-audit)).
-
 - [Mem](https://mem.ai/) - Mem is the world's first AI-powered workspace that's personalized to you. Amplify your creativity, automate the mundane, and stay organized automatically.
 - [Taskade](https://www.taskade.com/) -  Build, train, and deploy autonomous AI agents for task management, team collaboration, and workflow automation—all within a unified workspace.
 - [Notion AI](https://www.notion.so/product/ai) - Write better, more efficient notes and docs.
@@ -233,6 +231,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 ### Developer tools
 
+- [TradeMesh Edge Ops Audit](https://trademesh-edge-ops-audit.surge.sh) - Free automated Edge Ops & workflow audit toolkit ([GitHub](https://github.com/chenzhiwei951/trademesh-edge-ops-audit)).
 - [Ollama](https://ollama.com/) -  Load and run large LLMs locally to use in your terminal or build your apps.
 - [co:here](https://cohere.ai/) - Cohere provides access to advanced Large Language Models and NLP tools.
 - [Haystack](https://haystack.deepset.ai/) - A framework for building NLP applications (e.g. agents, semantic search, question-answering) with language models.
