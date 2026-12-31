@@ -20,3 +20,4 @@
 - [HOL Standards SDK](https://github.com/hashgraph-online/standards-sdk) - Open-source TypeScript SDK for building AI agents on Hedera using the HCS standards.
 - [Cordum](https://github.com/cordum-io/cordum) - Control plane for AI agents that enforces policy, human approval and audit trails before risky actions.
 - [vsync](https://github.com/nicepkg/vsync) - Syncs MCP servers, skills, agents and commands across Claude Code, Cursor, OpenCode and Codex.
+- [Omnara](https://www.omnara.com/) - Open-source platform and API to deploy and run AI agents on any model and any machine.
