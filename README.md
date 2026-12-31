@@ -483,6 +483,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Bark](https://github.com/suno-ai/bark) - A transformer-based text-to-audio model. #opensource
 - [CustomPod.io](https://custompod.io) - Generate daily news podcasts only on the topics you care about.
 - [EKHOS AI](https://ekhos.ai) - An AI speech-to-text software with powerful proofreading features. Transcribe most audio or video files with real-time recording and transcription.
+- [TranscriptWorks](https://transcriptworks.com/free-transcription) - Free transcription and translation in almost any language, with no sign-up. Paste a link or drop a file, get text, SRT or VTT.
   
 ### Music
 
