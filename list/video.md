@@ -6,3 +6,4 @@
 - [Vidocu](https://vidocu.ai/) - Turns screen recordings into product videos, how-to guides and help articles.
 - [AI Dance](https://ai-dance.co) - Turns a single photo into a short AI dance video from templates.
 - [Ozor](https://ozor.ai/) - AI agent that turns decks, documents and links into animated videos through conversation.
+- [TubePrompter](https://tubeprompter.com/) - Turns YouTube videos and Shorts into editable, scene-by-scene AI video prompts.
