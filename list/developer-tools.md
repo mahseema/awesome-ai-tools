@@ -13,3 +13,4 @@
 - [AILatency Calculator](https://www.ailatency.com/calculator.html) - Check observed LLM API response latency against your latency budget.
 - [PraisonAI](https://github.com/MervinPraison/PraisonAI) - Open-source Python framework for building teams of AI agents.
 - [Stakpak](https://github.com/stakpak/agent) - Open source DevOps agent to help you secure, deploy, and maintain production-ready infrastructure.
+- [TestSprite](https://www.testsprite.com/) - AI testing agent that writes and runs end-to-end tests to verify and help fix your software.
