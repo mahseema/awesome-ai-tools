@@ -8,3 +8,4 @@
 - [Roundtable](https://github.com/askbudi/roundtable) - Open-source MCP server that connects multiple AI coding assistants through one interface.
 - [Metorial](https://metorial.com/) - MCP gateway that connects AI agents to company tools with role-based control.
 - [Bifrost](https://getbifrost.ai/) - Open-source AI gateway for routing requests across LLM providers.
+- [any-llm](https://github.com/mozilla-ai/any-llm) - Open-source Python library from Mozilla.ai for calling different LLM providers through one interface.
