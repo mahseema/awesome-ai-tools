@@ -9,3 +9,4 @@
 - [Metorial](https://metorial.com/) - MCP gateway that connects AI agents to company tools with role-based control.
 - [Bifrost](https://getbifrost.ai/) - Open-source AI gateway for routing requests across LLM providers.
 - [any-llm](https://github.com/mozilla-ai/any-llm) - Open-source Python library from Mozilla.ai for calling different LLM providers through one interface.
+- [quantized.uk](https://quantized.uk) - Free local LLM VRAM calculator that estimates whether quantized models fit a GPU or Mac at a given context length and generates llama.cpp, Ollama, vLLM or MLX launch commands.
