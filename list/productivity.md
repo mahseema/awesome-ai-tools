@@ -14,3 +14,4 @@
 - [Notah.ai](https://notah.ai) - AI meeting notes, transcripts and action items for Arabic and bilingual teams.
 - [Screenpipe](https://github.com/screenpipe/screenpipe) - Source-available app that records screen and audio locally and hands the context to AI agents through MCP.
 - [renamed.to](https://www.renamed.to) - AI file renaming and folder organization for PDFs, Office documents and scanned images.
+- [Duos AI](https://duos-ai.com/) - AI mock interview app with realistic voice interviews and feedback.
