@@ -546,6 +546,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
 
+- [FinHot](https://finhot.wangdada8208.xyz/en) - Bilingual China and global financial market intelligence stream: story clustering, daily briefs, an MCP server, RSS feeds, and a public API for AI agents.
 
 ## Learning resources
 
