@@ -18,3 +18,4 @@
 - [CodeSyncer](https://github.com/bitjaru/codesyncer) - CLI that keeps persistent context files for AI coding assistants such as Claude, Cursor and GitHub Copilot.
 - [ContextMCP](https://contextmcp.ai) - Self-hosted MCP server that indexes your documentation and serves it to AI agents.
 - [HOL Standards SDK](https://github.com/hashgraph-online/standards-sdk) - Open-source TypeScript SDK for building AI agents on Hedera using the HCS standards.
+- [Cordum](https://github.com/cordum-io/cordum) - Control plane for AI agents that enforces policy, human approval and audit trails before risky actions.
