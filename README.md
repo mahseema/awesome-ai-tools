@@ -2239,6 +2239,8 @@ A curated list of awesome AI tools
 
 ### Image Editing
 
+- [Borrow Anything](https://borrowanything.app) - iPhone and Android photo outfit try-on app for previewing exact clothes, accessories, and hairstyles from any reference photo on your own photo (not a clothing rental service). [Freemium]
+
 - [Pizi](https://pizi.app) - Transform photos into SEO-optimized product listings in seconds.. [Paid]
 - [Adobe Photoshop](https://www.adobe.com) - Master image editing, AI, 3D design, and more.. [Paid]
 - [Luminar AI](https://skylum.com) - Revolutionize photo editing with AI-driven, user-friendly tools.. [Paid]
