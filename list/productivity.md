@@ -12,3 +12,4 @@
 - [Hiintly](https://hiintly.com/) - Real-time AI copilot that suggests answers during job interviews.
 - [Worklytics](https://www.worklytics.co/) - Workforce analytics that measures how AI adoption affects productivity.
 - [Notah.ai](https://notah.ai) - AI meeting notes, transcripts and action items for Arabic and bilingual teams.
+- [Screenpipe](https://github.com/screenpipe/screenpipe) - Source-available app that records screen and audio locally and hands the context to AI agents through MCP.
