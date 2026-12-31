@@ -19,3 +19,4 @@
 - [ContextMCP](https://contextmcp.ai) - Self-hosted MCP server that indexes your documentation and serves it to AI agents.
 - [HOL Standards SDK](https://github.com/hashgraph-online/standards-sdk) - Open-source TypeScript SDK for building AI agents on Hedera using the HCS standards.
 - [Cordum](https://github.com/cordum-io/cordum) - Control plane for AI agents that enforces policy, human approval and audit trails before risky actions.
+- [vsync](https://github.com/nicepkg/vsync) - Syncs MCP servers, skills, agents and commands across Claude Code, Cursor, OpenCode and Codex.
