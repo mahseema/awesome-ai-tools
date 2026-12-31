@@ -76,10 +76,12 @@ A curated list of AI tools designed to enhance marketing strategies, automate ta
 - **[Clearscope](https://www.clearscope.io/)** - AI-powered SEO platform that provides keyword insights and content optimization recommendations.
 - **[Rankpilot](https://rankpilot.i10x.ai/)** - Automates keyword research, SEO and GEO article writing, publishing and search monitoring.
 
+- **[Rookzo](https://rookzo.com)** - AI marketing workspace that runs SEO, social media, and ads through Claude and ChatGPT, with human approval before publishing.
+
 ## Customer Support
 
 - **[Drift](https://www.drift.com/)** - AI-powered conversational marketing platform that automates customer communication through chatbots and real-time engagement.
-- **[Intercom](https://www.intercom.com/)** - AI-enhanced customer messaging platform that provides real-time support and personalized interactions.
+- **[Intercom](https://www.intercom.com/)**- AI-enhanced customer messaging platform that provides real-time support and personalized interactions.
 - **[Tidio](https://www.tidio.com/)** - AI chatbot platform that automates customer support and engagement through live chat and chatbots.
 
 ---
