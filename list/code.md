@@ -7,3 +7,4 @@
 - [Claude Capsule Kit](https://github.com/arpitnath/claude-capsule-kit) - Session memory, dependency analysis and specialist agents for Claude Code (formerly Super Claude Kit).
 - [CodeProt](https://codeprot.com/) - AI code review for pull requests on GitHub and GitLab.
 - [Maestro](https://github.com/pedramamini/Maestro) - Desktop command center for running multiple AI coding agents in parallel.
+- [agent-manager](https://github.com/wainmann/agent-manager) - Open-source terminal app that runs 14 AI coding agent CLIs side by side in tmux, with live status and diff review.
