@@ -51,4 +51,4 @@ Contributions are welcome! Please follow the [guidelines](CONTRIBUTING.md) for a
 
 ## License
 
-[MIT](LICENSE)
+[MIT](../LICENSE)
