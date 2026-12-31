@@ -16,3 +16,4 @@
 - [renamed.to](https://www.renamed.to) - AI file renaming and folder organization for PDFs, Office documents and scanned images.
 - [Duos AI](https://duos-ai.com/) - AI mock interview app with realistic voice interviews and feedback.
 - [OneFlex](https://oneflex.ai/) - All-in-one AI assistant for chat, search, reading, writing, and knowledge management.
+- [MyNextBrowser](https://www.mynextbrowser.com/) - Turns Chromium-based browsers into agentic AI browsers.
