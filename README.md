@@ -544,7 +544,6 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
-- [Zolltarifnummer.com](https://www.zolltarifnummer.com/) - Find and verify the right 11-digit German customs tariff number
 
 
 ## Learning resources
