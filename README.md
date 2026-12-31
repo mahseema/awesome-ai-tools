@@ -269,6 +269,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [AI Error Troubleshooter (acyg.cc)](https://www.acyg.cc/en/errors/?utm_source=github_pr&utm_medium=github) - Free, zero-login directory of 30 actionable troubleshooting checklists for ChatGPT, Claude, Gemini & Codex billing declines, region locks, and 429/529 API errors, plus a live official status monitor.
 
 
 ## Code
