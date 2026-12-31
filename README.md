@@ -544,6 +544,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+- [PolyOdds AI](https://www.polyoddsai.com/?utm_source=github&utm_medium=listing&utm_campaign=main-2026-12-31) - Blind AI probability research for prediction markets, with Deep Research, mispriced-market scanning, watchlists, paper trading, developer API and MCP access ([MCP repo](https://github.com/kevincleary274/polyodds-mcp)), and a public accuracy record.
 
 
 ## Learning resources
