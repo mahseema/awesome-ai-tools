@@ -269,7 +269,6 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
-- [ASQI Engineer](https://github.com/asqi-engineer/asqi-engineer) - Modular AI testing toolkit. Run pre-built test suites from leading frameworks like Garak, DeepTeam, and TrustLLM out of the box.
 
 
 ## Code
