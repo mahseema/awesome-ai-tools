@@ -41,6 +41,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 
 - **[Topaz Labs Gigapixel AI](https://www.topazlabs.com/gigapixel-ai)** - AI-powered image upscaling tool that increases image resolution without losing details.
 - **[VanceAI](https://vanceai.com/)** - AI-based tool for enhancing image quality, improving details, and reducing noise in images.
+- **[Moire Removal](https://moireremoval.com/)** - AI tool that removes moire patterns from screen photos, scans and fabric images.
 
 ## Image Compression
 
