@@ -269,6 +269,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [Sumlator MCP](https://github.com/tqpqpqp/sumlator-mcp) - Free zero-auth remote Streamable HTTP MCP server (`https://sumlator.com/mcp`) and MIT Node.js stdio bridge giving AI coding agents 20 read-only tools to search web tech stacks, raw HTML/HTTP headers, DNS/reverse IP pivots, 126.1M-domain Common Crawl backlinks, and aggregate web CVE telemetry across 6.6M+ websites.
 
 
 ## Code
