@@ -11,3 +11,4 @@
 - [any-llm](https://github.com/mozilla-ai/any-llm) - Open-source Python library from Mozilla.ai for calling different LLM providers through one interface.
 - [dbForge AI Assistant](https://www.devart.com/dbforge/ai-assistant/) - AI assistant for writing and optimizing SQL inside dbForge database tools.
 - [AILatency Calculator](https://www.ailatency.com/calculator.html) - Check observed LLM API response latency against your latency budget.
+- [PraisonAI](https://github.com/MervinPraison/PraisonAI) - Open-source Python framework for building teams of AI agents.
