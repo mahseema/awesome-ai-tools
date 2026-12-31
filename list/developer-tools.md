@@ -6,3 +6,5 @@
 - [ASQI Engineer](https://github.com/asqi-engineer/asqi-engineer) - Open-source toolkit that runs containerised tests on AI systems and maps results to score cards.
 - [LLM Stats](https://llm-stats.com/) - Compares AI models across benchmarks, pricing, speed and capabilities.
 - [Roundtable](https://github.com/askbudi/roundtable) - Open-source MCP server that connects multiple AI coding assistants through one interface.
+- [Metorial](https://metorial.com/) - MCP gateway that connects AI agents to company tools with role-based control.
+- [Bifrost](https://getbifrost.ai/) - Open-source AI gateway for routing requests across LLM providers.
