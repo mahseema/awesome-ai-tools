@@ -546,6 +546,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Melies](https://melies.co) - AI Filmmaking software
 
 
+- [Aistro](https://www.aistro.io) - Free browser-native VSOP87/ELP2000 astronomical ephemeris suite with 16 birth chart, rising sign, lunar synastry, and 2027 transit tools across 7 languages.
+
 ## Learning resources
 
 - [Learn Prompting](https://learnprompting.org/) - A free, open-source course on communicating with artificial intelligence.
