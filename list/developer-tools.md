@@ -68,3 +68,4 @@
 - [CronAI](https://cronai-nu.vercel.app) - Converts plain English schedules into cron expressions.
 - [RegexAI](https://regexai-six.vercel.app) - Generates regular expressions from plain English descriptions.
 - [LIIVO](https://www.liivo.ai) - Lets AI assistants build and host web apps.
+- [Tensorwire](https://tensorwire.ai/docs) - OpenAI-compatible inference API for open-weight models with fixed per-tier token pricing, plus free Tesseract desktop and ai CLI apps for local self-hosting.
