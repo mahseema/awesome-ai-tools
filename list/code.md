@@ -18,3 +18,4 @@
 - [ORCH](https://github.com/oxgeneral/ORCH) - CLI that coordinates Claude Code, Codex and Cursor as one agent team.
 - [Claude Agent Teams UI](https://github.com/777genius/claude_agent_teams_ui) - Open-source desktop app for managing teams of coding agents with a kanban board and task tracking.
 - [clideck](https://github.com/rustykuntz/clideck) - Local browser workspace for running and managing CLI coding agents such as Claude Code and Codex.
+- [Nimbalyst](https://nimbalyst.com) - Open-source desktop workspace for running Claude Code, Codex and other coding agents in parallel.
