@@ -57,3 +57,4 @@
 - [Arch Tools](https://archtools.dev) - API tools for AI agents behind one key, including scraping, generation and OCR.
 - [IntoDNS.ai](https://intodns.ai) - DNS and email security scanner with AI-assisted fix explanations.
 - [TokenFence](https://tokenfence.dev) - SDK that sets per-workflow budget limits for AI agents.
+- [i18n Agent](https://i18nagent.ai) - AI translation of localization files through MCP, API or the web.
