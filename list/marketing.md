@@ -68,6 +68,7 @@ A curated list of AI tools designed to enhance marketing strategies, automate ta
 - **[Talkwalker](https://www.talkwalker.com/)** - Provides AI-powered marketing analytics, social media monitoring, and brand sentiment analysis.
 - **[Capalyze](https://capalyze.ai/)** - Capalyze is the only AI that lets you capture web data across platforms, run sentiment analysis, and automate it all — through natural language.
 - **[Gather](https://www.gobeheard.com/)** - Interviews buyers and turns their feedback into marketing campaigns (formerly Beheard Labs).
+- **[Appark](https://appark.ai/en)** - App market analytics for downloads, revenue and rankings, with MCP access for AI assistants.
 
 ## GEO (Generative Engine Optimization)
  **[GetBool AI](https://www.getbool.ai/)** - AI tool that helps marketers improve their brand visibility wihtin LLMs, by using high-quality content, high quality mentions and links, reviews, etc...
@@ -93,4 +94,3 @@ A curated list of AI tools designed to enhance marketing strategies, automate ta
 ## Contributing
 
 Contributions are welcome! Please follow the [guidelines](CONTRIBUTING.md) for adding new tools or improving descriptions.
-
