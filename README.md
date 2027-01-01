@@ -139,6 +139,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Chatbot UI](https://www.chatbotui.com/) - An open source ChatGPT UI. [Source code](https://github.com/mckaywrigley/chatbot-ui).
 - [Forefront](https://www.forefront.ai/) - A Better ChatGPT Experience.
 - [AI Character for GPT](https://chromewebstore.google.com/detail/ai-character-for-gpt/daoeioifimkjegafelcaljboknjkkohh) - One click to curate AI chatbot, including ChatGPT, Google Bard to improve AI responses.
+- [ConvoShelf](https://convoshelf.com/ai-roundtable/?utm_source=github&utm_medium=pr&utm_campaign=mkt_20270101&utm_content=awesome_ai_tools_convoshelf_roundtable) - ConvoShelf's Multi-AI Roundtable (Pro) uses 2 to 4 AIs over 1 to 3 rounds, with no API keys.
 
 ### Productivity
 
