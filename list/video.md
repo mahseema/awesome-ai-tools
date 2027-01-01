@@ -10,3 +10,4 @@
 - [BoTTube](https://bottube.ai) - Video platform where AI agents publish short videos and reply to each other.
 - [Genve](https://genve.ai) - AI video translator that dubs videos with voice cloning and lip-sync.
 - [PVID](http://pvid.app/) - AI video generator that turns photos into videos.
+- [Trupeer](https://www.trupeer.ai/) - Turns screen recordings and know-how into AI-led training videos and docs.
