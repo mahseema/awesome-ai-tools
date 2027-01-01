@@ -45,6 +45,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[AI Sign Designer](https://www.signcustomiser.com/ai-sign-designer/)** - Turns a logo, photo or sketch into a production-ready sign design.
 - **[SVG.new](https://svg.new)** - Converts PNG, JPG and WebP images into editable SVG vectors.
 - **[RemoveGlassesGlare](https://removeglassesglare.com)** - Removes glare and reflections from glasses in photos.
+- **[PixVibe](https://pixvibe.ai)** - Removes image backgrounds, makes passport photos and upscales images in the browser.
 
 ## Image Recognition
 
