@@ -11,3 +11,4 @@
 - [GenSong](https://gensong.ai/) - AI music generator that turns a prompt or lyrics into a complete song.
 - [Boppy](https://boppy.me) - Free AI song generator that writes lyrics and produces full tracks.
 - [AnveVoice](https://anvevoice.app) - Voice AI assistant for websites that navigates pages and fills forms.
+- [Voice To Instrument](https://voicetoinstrument.com) - Converts sung or hummed vocals into instrument tracks.
