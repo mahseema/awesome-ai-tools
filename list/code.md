@@ -23,3 +23,4 @@
 - [Hermes IDE](https://www.hermes-ide.com) - Desktop console that runs coding agents side by side, each on its own branch.
 - [Rosebud AI](https://rosebud.ai) - Builds playable 2D and 3D games from plain-language descriptions.
 - [Antigravity Link](https://github.com/cafeTechne/antigravity-link-extension) - VS Code extension for controlling Antigravity AI chat sessions from your phone.
+- [Git AutoReview](https://gitautoreview.com) - AI pull request review with human approval before comments are posted.
