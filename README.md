@@ -222,7 +222,6 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Mujib](https://aimujib.com) - Self-serve AI customer support agents for WhatsApp, Instagram, Messenger, web chat and voice calls, in many languages and local dialects.
 
 
-
 ### Other text generators
 
 - [EmailTriager](https://www.emailtriager.com/) - Use AI to automatically draft email replies in the background.
