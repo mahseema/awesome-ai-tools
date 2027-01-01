@@ -14,3 +14,4 @@
 - [BeatMV](https://beatmv.ai) - Turns songs into beat-synced AI music videos.
 - [videobackgroundremover](https://videobackgroundremover.org/) - Removes video backgrounds without a green screen.
 - [HeyVid](https://heyvid.ai/) - AI video and image generator.
+- [UGCFast](https://ugcfast.ai/) - Creates user-generated-style video ads with AI.
