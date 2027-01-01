@@ -77,6 +77,7 @@ A curated list of AI tools designed to enhance marketing strategies, automate ta
 - **[Rankpilot](https://rankpilot.i10x.ai/)** - Automates keyword research, SEO and GEO article writing, publishing and search monitoring.
 - **[Soro](https://trysoro.com/)** - SEO tool that writes, optimizes and publishes content to rank on Google and ChatGPT.
 - **[RankingRider](https://rankingrider.com/)** - AI-powered bulk SEO optimization for Shopify product pages via CSV.
+- **[GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker)** - Open-source, self-hosted dashboard that tracks brand mentions in AI search answers.
 
 ## Customer Support
 
