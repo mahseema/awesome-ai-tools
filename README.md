@@ -401,6 +401,10 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [FootageBay Core](https://footagebay.dev/en/) - European B2B creative media and EU LLM REST API (7 France-hosted OVHcloud LLMs, Whisper Large v3, burned-in MP4 subtitles, packshots, Apache 2.0/MIT media, and 0% markup BYOK vault).
+ - [FootageBay Studio](https://footagebay.com/en/) - Free, 100% local offline 4K 60fps video editor for Windows without watermark or account, featuring offline Whisper AI subtitles and native iPhone HEIC import.
+
+
 
 
 ### Animation
