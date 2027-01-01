@@ -33,3 +33,4 @@
 - [TestDino](https://testdino.com/) - Playwright-native test reporting and analytics platform with AI-powered failure triage.
 - [APIClaw](https://apiclaw.nordsym.com/) - API search and calling layer for AI agents, usable over MCP, CLI, or HTTP.
 - [Mantra](https://mantra.gonewx.com) - Local-first app to replay and review your AI coding sessions, mapping each conversation to its code changes.
+- [contextcalc](https://github.com/agentinit/contextcalc) - Open-source CLI that shows a file tree with token counts to help manage LLM context.
