@@ -27,6 +27,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[MyNextInk](https://www.mynextink.com/)** - AI tattoo generator with design ideas and virtual try-on.
 - **[AnimeGen](https://animegen.ai)** - Turns photos into anime-style art.
 - **[PolyGlyph](https://polyglyph.io/)** - Generates editable SVG vectors from text prompts.
+- **[CharGen](https://getchargen.com)** - AI character generator with portraits and character sheets.
 
 ## Image Editing
 
