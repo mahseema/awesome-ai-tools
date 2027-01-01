@@ -14,3 +14,4 @@
 - [Voice To Instrument](https://voicetoinstrument.com) - Converts sung or hummed vocals into instrument tracks.
 - [StudyPlayer](https://studyplayer.ai) - Reads PDFs aloud with AI explanations.
 - [AirMusic](https://airmusic.ai) - Creates songs with vocals from text prompts or lyrics.
+- [Kviskr](https://kviskr.no) - Mac app for local Norwegian speech-to-text.
