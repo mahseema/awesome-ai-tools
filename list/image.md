@@ -32,6 +32,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[FontVibe](https://fontvibe.ai)** - AI text effect generator that exports high-resolution PNGs.
 - **[QuickArchViz](https://quickarchviz.com/)** - Turns 3D model screenshots into photorealistic architectural visuals.
 - **[ThreeDee](https://www.threedee.design/products/ai-3d-generator/)** - AI generator for 3D models.
+- **[ColoringMaker](https://coloringmaker.com/)** - Turns prompts and photos into coloring pages with AI.
 
 ## Image Editing
 
