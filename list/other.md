@@ -10,3 +10,4 @@
 - [goMacro.ai](https://gomacro.ai) - AI-powered economic calendar with scenario analysis for US data releases.
 - [ClawBox](https://clawbox.com/) - Home AI box that runs a private, always-on personal assistant.
 - [Human Pages](https://humanpages.ai) - Marketplace where AI agents hire people for real-world tasks.
+- [Stamp'd](https://heythereadventureseeker.com) - Group travel planning app with an AI concierge and shared itineraries.
