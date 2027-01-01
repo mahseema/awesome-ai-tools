@@ -490,6 +490,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Mubert](https://mubert.com/) - A royalty-free music ecosystem for content creators, brands and developers.
 - [MusicLM](https://google-research.github.io/seanet/musiclm/examples/) - A model by Google Research for generating high-fidelity music from text descriptions.
 - [Remusic](https://remusic.ai/en) - AI Music Generator and Music Learning Platform Online Free.
+- [LyricReel](https://lyricreel.app/) - Browser-based lyric video maker and music visualizer with free watermark-free 720p MP4 exports and no sign-up required.
 
 ## Other
 
