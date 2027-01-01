@@ -79,3 +79,4 @@
 - [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI assistance.
 - [TokenMix](https://tokenmix.ai/) - API gateway to many AI models.
 - [KinthAI](https://agents.kinthai.ai) - Multi-agent platform with persistent memory and group chat.
+- [lean-ctx](https://leanctx.com) - Reduces the context that AI coding agents consume.
