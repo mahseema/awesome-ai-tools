@@ -78,3 +78,4 @@
 - [SimpleReview](https://chromewebstore.google.com/detail/baiophhkajldflnpaaijgdigbkomkimm) - Chrome extension that turns clicks on website issues into code fixes by a coding agent.
 - [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI assistance.
 - [TokenMix](https://tokenmix.ai/) - API gateway to many AI models.
+- [KinthAI](https://agents.kinthai.ai) - Multi-agent platform with persistent memory and group chat.
