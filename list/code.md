@@ -12,3 +12,4 @@
 - [Yume](https://github.com/aofp/yume) - Native desktop UI for Claude Code with background agents and multi-provider support.
 - [Frontman](https://github.com/frontman-ai/frontman) - Open-source AI coding agent in your browser: click an element, describe the change, get real code edits.
 - [Mysti](https://github.com/DeepMyst/Mysti) - Multi-agent AI coding assistant for VS Code where Claude Code, Codex, and other agents debate solutions.
+\n- [Autohand Code CLI](https://github.com/autohandai/code-cli) - Terminal-native AI coding agent that plans, edits, tests and automates work across a codebase.\n
