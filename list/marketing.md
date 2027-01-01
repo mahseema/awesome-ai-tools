@@ -76,6 +76,8 @@ A curated list of AI tools designed to enhance marketing strategies, automate ta
 - **[Appark](https://appark.ai/en)** - App market analytics for downloads, revenue and rankings, with MCP access for AI assistants.
 
 ## GEO (Generative Engine Optimization)
+
+- **[PromptEden](https://www.prompteden.com)** - Monitors brand visibility in AI answers.
  **[GetBool AI](https://www.getbool.ai/)** - AI tool that helps marketers improve their brand visibility wihtin LLMs, by using high-quality content, high quality mentions and links, reviews, etc...
 
 ## SEO & Search Optimization
