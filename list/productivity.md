@@ -22,3 +22,4 @@
 - [EM Tools Interview Prep](https://em-tools.io/interview-prep) - AI interview coach for voice-based behavioral interview practice.
 - [Clawr.ing](https://clawr.ing) - Phone calling skill that lets your AI agent call you.
 - [Packgine](https://packgine.ai/) - AI tool that turns packaging data into EPR compliance reports for the US, EU and UK.
+\n- [Skales](https://skales.app) - Desktop AI agent that runs on your computer and works with cloud or local models.\n
