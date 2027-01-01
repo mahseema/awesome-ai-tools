@@ -27,3 +27,4 @@
 - [Enconvo](https://enconvo.com) - AI assistant and agent that works inside desktop apps, with cloud or local models.
 - [TailorMyJob](https://tailormyjob.com) - AI job search tools that score resumes against job descriptions and fill applications.
 - [Creator Skills](https://creatorskills.co/) - Free AI tools and downloadable skills for content creators.
+- [Promptzy](https://promptzy.app) - Mac app that syncs AI prompts and skills across tools.
