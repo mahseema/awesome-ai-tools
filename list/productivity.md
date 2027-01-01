@@ -48,3 +48,4 @@
 - [Instafill.ai](https://instafill.ai) - Fills PDF forms with AI.
 - [Skilly](https://tryskilly.app) - Voice AI tutor for Mac that watches the screen and guides you through apps.
 - [MyndField](https://myndfield.ai/) - Simulates many possible outcomes of a decision with AI agents.
+- [PixTranslator](https://pixtranslator.com) - Translates text inside images, comics, product photos, and scanned PDFs via a web editor, Chrome extension, and REST API.
