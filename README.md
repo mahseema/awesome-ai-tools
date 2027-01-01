@@ -219,6 +219,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Inline Help](https://inlinehelp.com) - Answer customer questions before they ask
 - [Aidbase](https://www.aidbase.ai) - AI-Powered Support for your SaaS startup.
 - [Twig](https://www.twig.so/) - Twig is an AI assistant that resolves customer issues instantly, supporting both users and support agents 24/7.
+- [Mujib](https://aimujib.com) - Self-serve AI customer support agents for WhatsApp, Instagram, Messenger, web chat and voice calls, in many languages and local dialects.
+
 
 
 ### Other text generators
