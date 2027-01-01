@@ -11,3 +11,4 @@
 - [ReviewCerberus](https://github.com/Kirill89/reviewcerberus) - Open-source AI code review tool that analyzes git branch differences for security, performance and quality issues.
 - [Yume](https://github.com/aofp/yume) - Native desktop UI for Claude Code with background agents and multi-provider support.
 - [Frontman](https://github.com/frontman-ai/frontman) - Open-source AI coding agent in your browser: click an element, describe the change, get real code edits.
+- [Mysti](https://github.com/DeepMyst/Mysti) - Multi-agent AI coding assistant for VS Code where Claude Code, Codex, and other agents debate solutions.
