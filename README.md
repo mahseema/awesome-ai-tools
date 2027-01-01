@@ -269,6 +269,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [Archify](https://archify.si) - Open-source Agent Skill & local stdio MCP server that turns ideas, Mermaid, or codebases into validated, interactive, editable HTML diagrams across 10 types, plus `.excalidraw` and editable `.pptx` export.
 
 
 ## Code
