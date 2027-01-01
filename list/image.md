@@ -37,6 +37,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[ishotaphoto](https://ishotaphoto.com/)** - AI tool that prepares and checks passport, visa and other document photos.
 - **[VectoSolve](https://vectosolve.com)** - AI converter that turns PNG, JPG and WebP images into SVG vectors.
 - **[AI Sign Designer](https://www.signcustomiser.com/ai-sign-designer/)** - Turns a logo, photo or sketch into a production-ready sign design.
+- **[SVG.new](https://svg.new)** - Converts PNG, JPG and WebP images into editable SVG vectors.
 
 ## Image Recognition
 
