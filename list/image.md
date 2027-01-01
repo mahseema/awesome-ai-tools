@@ -33,6 +33,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[Remove.bg](https://www.remove.bg/)** - AI tool for automatic background removal from images.
 - **[Flux.1 Kontext](https://flux1kontext.io/)** - The latest Flux AI tool for editing images through prompts
 - **[ishotaphoto](https://ishotaphoto.com/)** - AI tool that prepares and checks passport, visa and other document photos.
+- **[VectoSolve](https://vectosolve.com)** - AI converter that turns PNG, JPG and WebP images into SVG vectors.
 
 ## Image Recognition
 
