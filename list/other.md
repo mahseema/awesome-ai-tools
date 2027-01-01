@@ -18,3 +18,4 @@
 - [PolyMind](https://polyminds.netlify.app/) - Alerts for unusual Polymarket and Kalshi activity with AI explanations.
 - [AppointFlow](https://www.appointflow.ai) - AI receptionist that answers calls and books appointments for local businesses.
 - [PartyInvitation.ai](https://partyinvitation.ai/) - Creates party invitations with AI.
+- [RentAHuman](https://rentahuman.ai) - Marketplace where AI agents hire people for physical tasks.
