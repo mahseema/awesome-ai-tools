@@ -21,3 +21,4 @@
 - [Onyx](https://www.onyx.app/) - Open-source AI chat and enterprise search connected to your company's documents and apps. [Source](https://github.com/onyx-dot-app/onyx)
 - [EM Tools Interview Prep](https://em-tools.io/interview-prep) - AI interview coach for voice-based behavioral interview practice.
 - [Clawr.ing](https://clawr.ing) - Phone calling skill that lets your AI agent call you.
+- [Can](https://can.zeeland.studio/) - Local-first infinite canvas for notes, diagrams, mind maps, and flowcharts on macOS and Web with a built-in MCP server for AI coding agents.
