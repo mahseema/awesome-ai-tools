@@ -15,3 +15,4 @@
 - [Fluenly](https://fluenly.ai) - Language speaking practice with AI characters in goal-based scenarios.
 - [Deep Soul Lab](https://www.deepsoullab.com) - Minimalist AI companion for burnout, anxious thoughts and sleep.
 - [MealThinker](https://mealthinker.com) - AI meal planner that uses your preferences and pantry.
+- [PolyMind](https://polyminds.netlify.app/) - Alerts for unusual Polymarket and Kalshi activity with AI explanations.
