@@ -269,6 +269,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [Zichuan AI](https://www.useleadbrief.com/?lang=en&utm_source=github&utm_medium=awesome_ai_tools&utm_campaign=oss_starter) - OpenAI- and Anthropic-compatible API gateway and hard-capped Coding Plan for 16 Chinese LLMs (DeepSeek V4, Qwen4 Max, GLM-5.4, Kimi K3.1 Pro), with a free MIT CLI & MCP server. [#opensource](https://github.com/liubinwork-ux/chinese-llm-coding-kit)
 
 
 ## Code
