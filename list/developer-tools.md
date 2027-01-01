@@ -50,3 +50,4 @@
 - [PromptPerfect](https://promptu-7l9h.vercel.app/) - AI prompt optimizer that explains its changes.
 - [file2markdown.ai](https://file2markdown.ai) - Converts PDFs, Office files and images into clean Markdown for AI pipelines.
 - [BurnRate](https://getburnrate.io) - Dashboard and CLI for tracking AI model spending, with budgets and alerts.
+- [SpeedUp AI](https://speed-up.ai/) - AI hardware prototyping that turns ideas into schematics, PCB layouts and enclosures.
