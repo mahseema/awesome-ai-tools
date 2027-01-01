@@ -401,6 +401,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [ShotForge](https://github.com/nligu777-create/shotforge-ai-video) - Preflight checker & prompt compiler for AI video shots: scores timeline, action density, contact points and consistency locks before you burn generation quota. #opensource
 
 
 ### Animation
