@@ -40,3 +40,4 @@
 - [Hive](https://github.com/aden-hive/hive) - Open-source framework for goal-driven, self-improving AI agents with MCP integration.
 - [Caliber](https://github.com/caliber-ai-org/ai-setup) - Open-source CLI that writes and maintains context files for AI coding agents.
 - [webclaw](https://github.com/0xMassi/webclaw) - Open-source CLI and MCP server that turns web pages into clean content for LLMs and agents.
+- [Agency Orchestrator](https://github.com/jnMetaCode/agency-orchestrator) - YAML-based multi-agent workflow orchestrator with built-in AI roles and parallel execution.
