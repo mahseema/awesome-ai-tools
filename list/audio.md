@@ -4,3 +4,4 @@
 - [MuseGen](https://musegen.org) - AI music generator that creates songs with vocals and lyrics.
 - [Voibe](https://www.getvoibe.com) - Private AI voice dictation and meeting notes, with on-device dictation on Apple Silicon Macs.
 - [Breezy](https://talkbreezy.com/) - Real-time voice chat with AI characters that remember what you told them.
+- [Sonicker](https://www.sonicker.com/) - AI voice cloning and text-to-speech from 3 seconds of audio, in 10 languages.
