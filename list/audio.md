@@ -13,3 +13,4 @@
 - [AnveVoice](https://anvevoice.app) - Voice AI assistant for websites that navigates pages and fills forms.
 - [Voice To Instrument](https://voicetoinstrument.com) - Converts sung or hummed vocals into instrument tracks.
 - [StudyPlayer](https://studyplayer.ai) - Reads PDFs aloud with AI explanations.
+- [AirMusic](https://airmusic.ai) - Creates songs with vocals from text prompts or lyrics.
