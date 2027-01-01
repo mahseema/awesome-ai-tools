@@ -43,3 +43,4 @@
 - [Minibase](https://www.minibase.md/) - Browser extension that clips web pages to Markdown and shares them with AI assistants.
 - [Resumemind](https://resumemind.com) - AI resume builder and analyzer for software engineers.
 - [Elvean](https://elvean.app) - Native macOS AI workspace with agent tools and MCP support.
+- [Recapro](https://recapro.ai/) - Transcribes meetings and writes structured reports.
