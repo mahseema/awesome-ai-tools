@@ -25,6 +25,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[MyPicNow](https://www.mypicnow.com)** - AI headshot generator for LinkedIn, dating and professional profile photos.
 - **[PixelPanda](https://pixelpanda.ai/)** - Turns a product link or photo into AI studio product shots.
 - **[MyNextInk](https://www.mynextink.com/)** - AI tattoo generator with design ideas and virtual try-on.
+- **[AnimeGen](https://animegen.ai)** - Turns photos into anime-style art.
 
 ## Image Editing
 
