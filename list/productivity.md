@@ -18,3 +18,4 @@
 - [OneFlex](https://oneflex.ai/) - All-in-one AI assistant for chat, search, reading, writing, and knowledge management.
 - [MyNextBrowser](https://www.mynextbrowser.com/) - Turns Chromium-based browsers into agentic AI browsers.
 - [Off Grid](https://github.com/off-grid-ai/OGAM) - Offline AI suite for phone and Mac: chat, vision, voice, and image generation, all on-device.
+- [Onyx](https://www.onyx.app/) - Open-source AI chat and enterprise search connected to your company's documents and apps. [Source](https://github.com/onyx-dot-app/onyx)
