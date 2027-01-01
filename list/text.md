@@ -1,0 +1,8 @@
+# AI Text Tools
+
+- [Shiori](https://www.shiori.ai/) - AI chat app that brings multiple models into one place.
+- [HumanTone](https://humantone.io/) - Rewrites AI-generated text to sound more natural.
+- [GetPaperFast](https://getpaperfast.com) - Turns academic PDFs into structured summaries in several languages.
+- [MyDetector](https://mydetector.ai/) - AI content detector with sentence-level scores for text from ChatGPT, Gemini, Claude and others.
+- [GrammarChecker](https://aigrammarchecker.io/) - AI grammar checker that instantly fixes writing errors.
+- [SENTENCIFY](https://www.sentencify.ai/en/) - AI writing and paraphrasing tool.
