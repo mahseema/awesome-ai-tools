@@ -65,3 +65,4 @@
 - [DeepRead](https://www.deepread.tech) - OCR and document extraction API that returns Markdown or structured JSON.
 - [Hashgraph Online](https://hol.org) - Open infrastructure for AI agent security, discovery and verification.
 - [JSONFix](https://jsonfix-lake.vercel.app) - Formats and validates JSON, with AI repair of broken input.
+- [CronAI](https://cronai-nu.vercel.app) - Converts plain English schedules into cron expressions.
