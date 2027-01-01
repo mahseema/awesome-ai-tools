@@ -67,3 +67,4 @@
 - [JSONFix](https://jsonfix-lake.vercel.app) - Formats and validates JSON, with AI repair of broken input.
 - [CronAI](https://cronai-nu.vercel.app) - Converts plain English schedules into cron expressions.
 - [RegexAI](https://regexai-six.vercel.app) - Generates regular expressions from plain English descriptions.
+- [LIIVO](https://www.liivo.ai) - Lets AI assistants build and host web apps.
