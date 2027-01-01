@@ -46,3 +46,4 @@
 - [DevDocsAI](https://devdocsai-sigma.vercel.app/) - Turns an OpenAPI spec into API documentation with AI-generated code examples.
 - [AITranslateKit](https://aitranslatekit.vercel.app/) - AI translation of JSON and YAML i18n files for developers.
 - [Agent Gateway](https://api-catalog-three.vercel.app) - API catalog for AI agents, covering web scraping, screenshots, DNS lookup and more.
+- [RatedWithAI](https://ratedwithai.com) - Website accessibility scanner with AI-driven insights for WCAG compliance.
