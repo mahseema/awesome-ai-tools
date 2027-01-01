@@ -42,3 +42,4 @@
 - [ShopSavvy Desktop](https://shopsavvy.com/desktop) - Chat-based AI shopping agent that finds deals and tracks prices.
 - [Minibase](https://www.minibase.md/) - Browser extension that clips web pages to Markdown and shares them with AI assistants.
 - [Resumemind](https://resumemind.com) - AI resume builder and analyzer for software engineers.
+- [Elvean](https://elvean.app) - Native macOS AI workspace with agent tools and MCP support.
