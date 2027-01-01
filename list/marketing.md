@@ -90,6 +90,7 @@ A curated list of AI tools designed to enhance marketing strategies, automate ta
 - **[Foglift](https://foglift.io/)** - Website analyzer for visibility in SEO and AI search engines.
 - **[AEO Scanner](https://aeo.codecity.com.tw/)** - Scores how AI-friendly a website is and generates fixes.
 - **[toprank](https://github.com/nowork-studio/toprank)** - Open-source Claude Code plugin with SEO and Google Ads skills.
+- **[SEOintent](https://seointent.com)** - AI SEO platform that clusters keywords, writes articles and tracks AI citations.
 
 ## Customer Support
 
