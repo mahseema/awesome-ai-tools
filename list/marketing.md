@@ -22,6 +22,8 @@ A curated list of AI tools designed to enhance marketing strategies, automate ta
 - **[Copy.ai](https://www.copy.ai/)** - AI-powered copywriting tool for generating ad copy, product descriptions, and website content.
 - **[Writesonic](https://writesonic.com/)** - AI writing assistant for marketing content, blogs, and sales copy generation.
 - **[AI Story Book](https://aistorybook.app)** – Illustrated AI storybooks with tools for sharing on socials. Great for marketing through storytelling.
+- **[AISuperHub](https://aisuperhub.io)** - Free AI tools for infographics, thumbnails, ads, and image or video prompts.
+- **[News Factory](https://news-factory.app/)** - AI agents that track news in your niche and publish articles for search and AI answers.
 
 ## Personalization
 
@@ -34,6 +36,7 @@ A curated list of AI tools designed to enhance marketing strategies, automate ta
 - **[Clearbit](https://clearbit.com/)** - Provides real-time data intelligence for lead generation and enrichment, helping businesses target customers better.
 - **[HubSpot AI](https://www.hubspot.com/)** - AI-driven CRM platform with marketing automation for nurturing leads.
 - **[Leadfeeder](https://www.leadfeeder.com/)** - AI-based tool for tracking website visitors and identifying sales leads.
+- **[Gro](https://thegro.ai/)** - AI sales agent for B2B lead generation.
 
 ## Email Marketing
 
@@ -47,6 +50,9 @@ A curated list of AI tools designed to enhance marketing strategies, automate ta
 - **[Storyshort.ai](https://www.storyshort.ai/)** - Create facless videos automatically with AI.
 - **[Chatfuel](https://www.chatfuel.com/)** - Automates customer engagement on Facebook Messenger with AI-driven chatbots.
 - **[Lately](https://www.lately.ai/)** - AI tool that repurposes long-form content into social media posts optimized for different platforms.
+- **[SlideStorm](https://slidestorm.ai/)** - Generates TikTok slideshows to drive traffic to your website.
+- **[Hooked AI](https://hookedai.ai/)** - Creates and manages LinkedIn content to grow an inbound brand.
+- **[Toksta](https://toksta.com/)** - B2B influencer marketing platform with AI agents for creator discovery, matching, and reporting.
 
 ## Advertising
 
@@ -61,6 +67,7 @@ A curated list of AI tools designed to enhance marketing strategies, automate ta
 - **[Brandwatch](https://www.brandwatch.com/)** - AI-driven consumer insights platform for social media listening and market research.
 - **[Talkwalker](https://www.talkwalker.com/)** - Provides AI-powered marketing analytics, social media monitoring, and brand sentiment analysis.
 - **[Capalyze](https://capalyze.ai/)** - Capalyze is the only AI that lets you capture web data across platforms, run sentiment analysis, and automate it all — through natural language.
+- **[Gather](https://www.gobeheard.com/)** - Interviews buyers and turns their feedback into marketing campaigns (formerly Beheard Labs).
 
 ## GEO (Generative Engine Optimization)
  **[GetBool AI](https://www.getbool.ai/)** - AI tool that helps marketers improve their brand visibility wihtin LLMs, by using high-quality content, high quality mentions and links, reviews, etc...
@@ -70,6 +77,10 @@ A curated list of AI tools designed to enhance marketing strategies, automate ta
 - **[MarketMuse](https://www.marketmuse.com/)** - AI content optimization tool that helps marketers improve SEO performance by analyzing content gaps and providing keyword suggestions.
 - **[Surfer SEO](https://surferseo.com/)** - AI-powered SEO tool for optimizing content and improving search engine rankings through on-page audits and suggestions.
 - **[Clearscope](https://www.clearscope.io/)** - AI-powered SEO platform that provides keyword insights and content optimization recommendations.
+- **[Rankpilot](https://rankpilot.i10x.ai/)** - Automates keyword research, SEO and GEO article writing, publishing and search monitoring.
+- **[Soro](https://trysoro.com/)** - SEO tool that writes, optimizes and publishes content to rank on Google and ChatGPT.
+- **[RankingRider](https://rankingrider.com/)** - AI-powered bulk SEO optimization for Shopify product pages via CSV.
+- **[GEO/AEO Tracker](https://github.com/danishashko/geo-aeo-tracker)** - Open-source, self-hosted dashboard that tracks brand mentions in AI search answers.
 
 ## Customer Support
 
