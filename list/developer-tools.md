@@ -80,3 +80,4 @@
 - [TokenMix](https://tokenmix.ai/) - API gateway to many AI models.
 - [KinthAI](https://agents.kinthai.ai) - Multi-agent platform with persistent memory and group chat.
 - [lean-ctx](https://leanctx.com) - Reduces the context that AI coding agents consume.
+- [Frigade](https://frigade.com/) - AI assistant that guides users inside software products.
