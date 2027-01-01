@@ -29,6 +29,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[PolyGlyph](https://polyglyph.io/)** - Generates editable SVG vectors from text prompts.
 - **[CharGen](https://getchargen.com)** - AI character generator with portraits and character sheets.
 - **[HeadshotCraft](https://headshotcraft.com/)** - Creates professional AI headshots from one selfie.
+- **[FontVibe](https://fontvibe.ai)** - AI text effect generator that exports high-resolution PNGs.
 
 ## Image Editing
 
