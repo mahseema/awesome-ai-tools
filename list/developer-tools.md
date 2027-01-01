@@ -58,3 +58,4 @@
 - [IntoDNS.ai](https://intodns.ai) - DNS and email security scanner with AI-assisted fix explanations.
 - [TokenFence](https://tokenfence.dev) - SDK that sets per-workflow budget limits for AI agents.
 - [i18n Agent](https://i18nagent.ai) - AI translation of localization files through MCP, API or the web.
+- [yaw](https://yaw.sh) - Terminal with a built-in AI assistant, SSH and database clients.
