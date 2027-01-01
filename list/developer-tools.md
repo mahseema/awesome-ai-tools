@@ -27,3 +27,4 @@
 - [deAPI.ai](https://deapi.ai/) - One inference API for image, video, speech, transcription, and OCR models on decentralized GPUs.
 - [NeuroLink](https://github.com/juspay/neurolink) - Open-source TypeScript SDK with one interface to many AI providers, with MCP, RAG, and memory.
 - [EvoLink](https://evolink.ai/) - One API for leading LLM, image, and video models.
+- [OpenAgents](https://github.com/openagents-org/openagents) - Open-source collaboration platform and agent networks for people and AI agents.
