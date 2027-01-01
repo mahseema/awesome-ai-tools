@@ -14,3 +14,4 @@
 - [Mysti](https://github.com/DeepMyst/Mysti) - Multi-agent AI coding assistant for VS Code where Claude Code, Codex, and other agents debate solutions.
 \n- [Autohand Code CLI](https://github.com/autohandai/code-cli) - Terminal-native AI coding agent that plans, edits, tests and automates work across a codebase.\n
 \n- [Dorothy](https://github.com/Charlie85270/Dorothy) - Open-source desktop app to run multiple AI coding agents with automations and a Kanban board.\n
+\n- [Octomind](https://github.com/muvon/octomind) - Open-source AI coding agent designed to use fewer tokens.\n
