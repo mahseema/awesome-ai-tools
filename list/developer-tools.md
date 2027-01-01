@@ -25,3 +25,4 @@
 - [Glio](https://glio.io/) - One pay-per-use API for 50+ AI video, image, and audio models.
 - [tokf](https://github.com/mpecan/tokf) - CLI that compresses command output before it reaches an LLM context window to cut token use.
 - [deAPI.ai](https://deapi.ai/) - One inference API for image, video, speech, transcription, and OCR models on decentralized GPUs.
+- [NeuroLink](https://github.com/juspay/neurolink) - Open-source TypeScript SDK with one interface to many AI providers, with MCP, RAG, and memory.
