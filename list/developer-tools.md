@@ -38,3 +38,4 @@
 \n- [models](https://github.com/arimxyer/models) - TUI and CLI for browsing AI models, benchmarks, coding agents and provider status.\n
 \n- [FirstData](https://github.com/MLT-OSS/FirstData) - Open-source index of authoritative data sources that AI agents can query through MCP.\n
 \n- [Hive](https://github.com/aden-hive/hive) - Open-source framework for goal-driven, self-improving AI agents with MCP integration.\n
+\n- [Caliber](https://github.com/caliber-ai-org/ai-setup) - Open-source CLI that writes and maintains context files for AI coding agents.\n
