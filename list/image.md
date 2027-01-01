@@ -65,4 +65,3 @@ Contributions are welcome! Please follow the [guidelines](CONTRIBUTING.md) for a
 ## License
 
 [MIT](../LICENSE)
-\n- **[NanoBanana Trending Prompts](https://github.com/jau123/nanobanana-trending-prompts)** - Curated collection of 1,000+ AI image prompts ranked by engagement.
