@@ -69,3 +69,4 @@
 - [RegexAI](https://regexai-six.vercel.app) - Generates regular expressions from plain English descriptions.
 - [LIIVO](https://www.liivo.ai) - Lets AI assistants build and host web apps.
 - [TrustModel.ai](https://trustmodel.ai) - Evaluates and scores AI models and agents for safety and compliance.
+- [SoxAI](https://www.soxai.io) - API gateway to many AI models through one OpenAI-compatible key.
