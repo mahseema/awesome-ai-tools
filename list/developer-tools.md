@@ -32,3 +32,4 @@
 - [Agent Reach](https://github.com/Panniantong/Agent-Reach) - Open-source CLI that lets AI agents read and search Twitter, Reddit, YouTube, GitHub, and more.
 - [TestDino](https://testdino.com/) - Playwright-native test reporting and analytics platform with AI-powered failure triage.
 - [APIClaw](https://apiclaw.nordsym.com/) - API search and calling layer for AI agents, usable over MCP, CLI, or HTTP.
+- [Mantra](https://mantra.gonewx.com) - Local-first app to replay and review your AI coding sessions, mapping each conversation to its code changes.
