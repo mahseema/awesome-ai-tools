@@ -44,3 +44,4 @@
 - [Safari MCP](https://github.com/achiya-automation/safari-mcp) - MCP server that lets AI agents control the real, signed-in Safari browser on macOS.
 - [Respan](https://www.respan.ai/) - AI gateway and platform for building and monitoring LLM applications.
 - [DevDocsAI](https://devdocsai-sigma.vercel.app/) - Turns an OpenAPI spec into API documentation with AI-generated code examples.
+- [AITranslateKit](https://aitranslatekit.vercel.app/) - AI translation of JSON and YAML i18n files for developers.
