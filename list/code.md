@@ -12,3 +12,4 @@
 - [Yume](https://github.com/aofp/yume) - Native desktop UI for Claude Code with background agents and multi-provider support.
 - [Frontman](https://github.com/frontman-ai/frontman) - Open-source AI coding agent in your browser: click an element, describe the change, get real code edits.
 - [Mysti](https://github.com/DeepMyst/Mysti) - Multi-agent AI coding assistant for VS Code where Claude Code, Codex, and other agents debate solutions.
+- [Mova UI](https://mova-ui.com/) - Open-source React motion component library with an offline CLI, free browser generators, and a coding-agent skill for Claude Code, Cursor, and Codex. [Source](https://github.com/Undertone0809/mova-ui)
