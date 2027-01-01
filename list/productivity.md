@@ -47,3 +47,4 @@
 - [Natalia](https://getnatalia.com/) - AI voice assistant that answers business calls.
 - [Instafill.ai](https://instafill.ai) - Fills PDF forms with AI.
 - [Skilly](https://tryskilly.app) - Voice AI tutor for Mac that watches the screen and guides you through apps.
+- [MyndField](https://myndfield.ai/) - Simulates many possible outcomes of a decision with AI agents.
