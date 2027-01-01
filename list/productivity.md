@@ -30,3 +30,4 @@
 - [Promptzy](https://promptzy.app) - Mac app that syncs AI prompts and skills across tools.
 - [DialCatch](https://dialcatch.com/) - AI call answering for solo tradespeople.
 - [ActionBot](https://actionbot.live) - AI assistant for small businesses on WhatsApp and Telegram.
+- [Comment.io](https://comment.io) - Shared Markdown documents where people and AI agents work together.
