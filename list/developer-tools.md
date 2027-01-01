@@ -53,3 +53,4 @@
 - [SpeedUp AI](https://speed-up.ai/) - AI hardware prototyping that turns ideas into schematics, PCB layouts and enclosures.
 - [Think Better](https://thinkbetter.dev) - Open-source CLI that adds structured decision-making frameworks to AI prompts.
 - [Signbee](https://signb.ee) - Document signing API built for AI agents.
+- [iGPT](https://www.agent200.com/igpt/) - Turns email threads and attachments into cited context for AI agents.
