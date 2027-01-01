@@ -6,3 +6,4 @@
 - [Vedika API](https://vedika.io) - AI-powered astrology API for birth charts and natural-language answers across Vedic, Western and KP systems.
 - [MealIdeas](https://mealideas.ai/) - AI-powered meal decisions that learn your taste.
 - [VisaCanvas](https://visacanvas.com/) - AI-powered immigration eligibility assessment for EB-1A and NIW green card categories.
+- [DNA Claude Analysis](https://github.com/shmlkv/dna-claude-analysis) - Open-source toolkit for exploring your own genome with Claude through scripts and natural dialogue.
