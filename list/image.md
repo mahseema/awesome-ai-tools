@@ -28,6 +28,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[AnimeGen](https://animegen.ai)** - Turns photos into anime-style art.
 - **[PolyGlyph](https://polyglyph.io/)** - Generates editable SVG vectors from text prompts.
 - **[CharGen](https://getchargen.com)** - AI character generator with portraits and character sheets.
+- **[HeadshotCraft](https://headshotcraft.com/)** - Creates professional AI headshots from one selfie.
 
 ## Image Editing
 
