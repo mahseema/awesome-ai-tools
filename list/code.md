@@ -16,3 +16,4 @@
 - [Dorothy](https://github.com/Charlie85270/Dorothy) - Open-source desktop app to run multiple AI coding agents with automations and a Kanban board.
 - [Octomind](https://github.com/muvon/octomind) - Open-source AI coding agent designed to use fewer tokens.
 - [ORCH](https://github.com/oxgeneral/ORCH) - CLI that coordinates Claude Code, Codex and Cursor as one agent team.
+- [Claude Agent Teams UI](https://github.com/777genius/claude_agent_teams_ui) - Open-source desktop app for managing teams of coding agents with a kanban board and task tracking.
