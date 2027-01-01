@@ -21,3 +21,4 @@
 - [Onyx](https://www.onyx.app/) - Open-source AI chat and enterprise search connected to your company's documents and apps. [Source](https://github.com/onyx-dot-app/onyx)
 - [EM Tools Interview Prep](https://em-tools.io/interview-prep) - AI interview coach for voice-based behavioral interview practice.
 - [Clawr.ing](https://clawr.ing) - Phone calling skill that lets your AI agent call you.
+- [Packgine](https://packgine.ai/) - AI tool that turns packaging data into EPR compliance reports for the US, EU and UK.
