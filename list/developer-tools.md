@@ -35,3 +35,4 @@
 - [Mantra](https://mantra.gonewx.com) - Local-first app to replay and review your AI coding sessions, mapping each conversation to its code changes.
 - [contextcalc](https://github.com/agentinit/contextcalc) - Open-source CLI that shows a file tree with token counts to help manage LLM context.
 - [vecs](https://github.com/riccardogiuriola/vecs) - Semantic cache server for LLM requests, written in C.
+\n- [models](https://github.com/arimxyer/models) - TUI and CLI for browsing AI models, benchmarks, coding agents and provider status.\n
