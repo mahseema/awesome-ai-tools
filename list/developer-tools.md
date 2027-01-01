@@ -63,3 +63,4 @@
 - [Hindsight](https://hindsight.ai/oss/) - Open-source long-term memory system for AI agents.
 - [ToolRouter](https://toolrouter.com) - Gives AI assistants access to hundreds of tools through one MCP connection.
 - [DeepRead](https://www.deepread.tech) - OCR and document extraction API that returns Markdown or structured JSON.
+- [Hashgraph Online](https://hol.org) - Open infrastructure for AI agent security, discovery and verification.
