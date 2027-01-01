@@ -24,6 +24,7 @@ A curated list of AI tools designed to enhance marketing strategies, automate ta
 - **[AI Story Book](https://aistorybook.app)** – Illustrated AI storybooks with tools for sharing on socials. Great for marketing through storytelling.
 - **[AISuperHub](https://aisuperhub.io)** - Free AI tools for infographics, thumbnails, ads, and image or video prompts.
 - **[News Factory](https://news-factory.app/)** - AI agents that track news in your niche and publish articles for search and AI answers.
+- **[Creatop](https://creatop.ai)** - AI tool for analyzing TikTok videos and writing scripts.
 
 ## Personalization
 
