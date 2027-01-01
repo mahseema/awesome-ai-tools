@@ -56,3 +56,4 @@
 - [iGPT](https://www.agent200.com/igpt/) - Turns email threads and attachments into cited context for AI agents.
 - [Arch Tools](https://archtools.dev) - API tools for AI agents behind one key, including scraping, generation and OCR.
 - [IntoDNS.ai](https://intodns.ai) - DNS and email security scanner with AI-assisted fix explanations.
+- [TokenFence](https://tokenfence.dev) - SDK that sets per-workflow budget limits for AI agents.
