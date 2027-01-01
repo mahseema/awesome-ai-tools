@@ -32,3 +32,4 @@
 - [ActionBot](https://actionbot.live) - AI assistant for small businesses on WhatsApp and Telegram.
 - [Comment.io](https://comment.io) - Shared Markdown documents where people and AI agents work together.
 - [Typer](https://typer.space) - Local AI chat app for Mac with no account required.
+- [Ajusta](https://ajusta.ai) - Tailors resumes to job descriptions without adding invented experience.
