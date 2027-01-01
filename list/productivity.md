@@ -25,3 +25,4 @@
 - [Skales](https://skales.app) - Desktop AI agent that runs on your computer and works with cloud or local models.
 - [Eskra](https://eskra.ai/) - AI customer service helpdesk that drafts replies for email and chat.
 - [Enconvo](https://enconvo.com) - AI assistant and agent that works inside desktop apps, with cloud or local models.
+- [TailorMyJob](https://tailormyjob.com) - AI job search tools that score resumes against job descriptions and fill applications.
