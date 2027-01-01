@@ -24,6 +24,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[Axonix AI Image Generator](https://axonixtools.com/tools/ai-image-generator/)** - Free browser-based tool that generates and edits images from text prompts.
 - **[MyPicNow](https://www.mypicnow.com)** - AI headshot generator for LinkedIn, dating and professional profile photos.
 - **[PixelPanda](https://pixelpanda.ai/)** - Turns a product link or photo into AI studio product shots.
+- **[MyNextInk](https://www.mynextink.com/)** - AI tattoo generator with design ideas and virtual try-on.
 
 ## Image Editing
 
