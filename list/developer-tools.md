@@ -60,3 +60,4 @@
 - [i18n Agent](https://i18nagent.ai) - AI translation of localization files through MCP, API or the web.
 - [yaw](https://yaw.sh) - Terminal with a built-in AI assistant, SSH and database clients.
 - [Prefactor](https://prefactor.tech/) - Evaluates AI agents in production and flags mistakes against business rules.
+- [Hindsight](https://hindsight.ai/oss/) - Open-source long-term memory system for AI agents.
