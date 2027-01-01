@@ -33,3 +33,4 @@
 - [Comment.io](https://comment.io) - Shared Markdown documents where people and AI agents work together.
 - [Typer](https://typer.space) - Local AI chat app for Mac with no account required.
 - [Ajusta](https://ajusta.ai) - Tailors resumes to job descriptions without adding invented experience.
+- [sharable.link](https://sharable.link) - Publishes HTML pages made with AI assistants to shareable links.
