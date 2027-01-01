@@ -62,3 +62,4 @@
 - [Prefactor](https://prefactor.tech/) - Evaluates AI agents in production and flags mistakes against business rules.
 - [Hindsight](https://hindsight.ai/oss/) - Open-source long-term memory system for AI agents.
 - [ToolRouter](https://toolrouter.com) - Gives AI assistants access to hundreds of tools through one MCP connection.
+- [DeepRead](https://www.deepread.tech) - OCR and document extraction API that returns Markdown or structured JSON.
