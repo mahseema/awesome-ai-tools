@@ -7,3 +7,4 @@
 - [AI Dance](https://ai-dance.co) - Turns a single photo into a short AI dance video from templates.
 - [Ozor](https://ozor.ai/) - AI agent that turns decks, documents and links into animated videos through conversation.
 - [TubePrompter](https://tubeprompter.com/) - Turns YouTube videos and Shorts into editable, scene-by-scene AI video prompts.
+- [VidFoil AI](https://vidfoil.app/) - Extracts hardcoded subtitles with AI vision and converts local videos or YouTube and Bilibili links into accurate SRT transcripts and structured Markdown notes.
