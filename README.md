@@ -401,6 +401,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [VideoTranslator.org](https://videotranslator.org/) - AI video translator, bilingual SRT/ASS subtitle generator, and 31-language AI dubbing for videos up to 2 hours. Free 2-minute preview and pay-as-you-go credit packs from $2.
 
 
 ### Animation
