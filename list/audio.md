@@ -8,3 +8,4 @@
 - [webtoolz AI Music Studio](https://webtoolz.dev/music/studio) - Free AI music generator that creates songs with lyrics and vocals from a text prompt.
 - [OpenTypeless](https://github.com/tover0314-w/opentypeless) - Open-source desktop voice input that turns speech into polished text in any app.
 - [Dograh](https://github.com/dograh-hq/dograh) - Open-source, self-hostable platform for building voice AI agents with a visual workflow builder.
+- [GenSong](https://gensong.ai/) - AI music generator that turns a prompt or lyrics into a complete song.
