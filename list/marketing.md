@@ -93,6 +93,7 @@ A curated list of AI tools designed to enhance marketing strategies, automate ta
 - **[AEO Scanner](https://aeo.codecity.com.tw/)** - Scores how AI-friendly a website is and generates fixes.
 - **[toprank](https://github.com/nowork-studio/toprank)** - Open-source Claude Code plugin with SEO and Google Ads skills.
 - **[SEOintent](https://seointent.com)** - AI SEO platform that clusters keywords, writes articles and tracks AI citations.
+- **[Visora](https://mahmodulhb786.github.io/visora/)** - Free AI visibility checker. Score your page for AI search and check AI crawlers in robots.txt. No sign up, runs in browser.
 
 ## Customer Support
 
