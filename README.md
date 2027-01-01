@@ -189,6 +189,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [ReBillion.ai](https://tc.rebillion.ai/) - AI-powered transaction coordination and workflow automation for real estate professionals
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
+- [AgentPulse Studio](https://lang-d.github.io/agentpulse-suite/) - 100% local offline suite and MCP server converting Markdown, CSV/JSONL, LaTeX, OpenAPI, SQL, and TypeScript into editable .pptx, safe .xlsx (preserving leading zeros), and Word .docx with OMML math. Free daily tier + optional one-time license.
 
 
 ### Meeting assistants
