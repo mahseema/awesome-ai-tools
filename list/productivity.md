@@ -23,3 +23,4 @@
 - [Clawr.ing](https://clawr.ing) - Phone calling skill that lets your AI agent call you.
 - [Packgine](https://packgine.ai/) - AI tool that turns packaging data into EPR compliance reports for the US, EU and UK.
 - [Skales](https://skales.app) - Desktop AI agent that runs on your computer and works with cloud or local models.
+- [Eskra](https://eskra.ai/) - AI customer service helpdesk that drafts replies for email and chat.
