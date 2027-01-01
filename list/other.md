@@ -13,3 +13,4 @@
 - [Stamp'd](https://heythereadventureseeker.com) - Group travel planning app with an AI concierge and shared itineraries.
 - [MMI Practice](https://www.mmipractice.org/) - AI-scored practice for Multiple Mini Interviews.
 - [Fluenly](https://fluenly.ai) - Language speaking practice with AI characters in goal-based scenarios.
+- [Deep Soul Lab](https://www.deepsoullab.com) - Minimalist AI companion for burnout, anxious thoughts and sleep.
