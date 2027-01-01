@@ -12,7 +12,7 @@
 - [Yume](https://github.com/aofp/yume) - Native desktop UI for Claude Code with background agents and multi-provider support.
 - [Frontman](https://github.com/frontman-ai/frontman) - Open-source AI coding agent in your browser: click an element, describe the change, get real code edits.
 - [Mysti](https://github.com/DeepMyst/Mysti) - Multi-agent AI coding assistant for VS Code where Claude Code, Codex, and other agents debate solutions.
-\n- [Autohand Code CLI](https://github.com/autohandai/code-cli) - Terminal-native AI coding agent that plans, edits, tests and automates work across a codebase.\n
-\n- [Dorothy](https://github.com/Charlie85270/Dorothy) - Open-source desktop app to run multiple AI coding agents with automations and a Kanban board.\n
-\n- [Octomind](https://github.com/muvon/octomind) - Open-source AI coding agent designed to use fewer tokens.\n
-\n- [ORCH](https://github.com/oxgeneral/ORCH) - CLI that coordinates Claude Code, Codex and Cursor as one agent team.\n
+- [Autohand Code CLI](https://github.com/autohandai/code-cli) - Terminal-native AI coding agent that plans, edits, tests and automates work across a codebase.
+- [Dorothy](https://github.com/Charlie85270/Dorothy) - Open-source desktop app to run multiple AI coding agents with automations and a Kanban board.
+- [Octomind](https://github.com/muvon/octomind) - Open-source AI coding agent designed to use fewer tokens.
+- [ORCH](https://github.com/oxgeneral/ORCH) - CLI that coordinates Claude Code, Codex and Cursor as one agent team.
