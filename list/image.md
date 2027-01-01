@@ -30,6 +30,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[CharGen](https://getchargen.com)** - AI character generator with portraits and character sheets.
 - **[HeadshotCraft](https://headshotcraft.com/)** - Creates professional AI headshots from one selfie.
 - **[FontVibe](https://fontvibe.ai)** - AI text effect generator that exports high-resolution PNGs.
+- **[QuickArchViz](https://quickarchviz.com/)** - Turns 3D model screenshots into photorealistic architectural visuals.
 
 ## Image Editing
 
