@@ -31,6 +31,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[HeadshotCraft](https://headshotcraft.com/)** - Creates professional AI headshots from one selfie.
 - **[FontVibe](https://fontvibe.ai)** - AI text effect generator that exports high-resolution PNGs.
 - **[QuickArchViz](https://quickarchviz.com/)** - Turns 3D model screenshots into photorealistic architectural visuals.
+- **[ThreeDee](https://www.threedee.design/products/ai-3d-generator/)** - AI generator for 3D models.
 
 ## Image Editing
 
