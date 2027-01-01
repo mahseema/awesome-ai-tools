@@ -35,3 +35,4 @@
 - [Ajusta](https://ajusta.ai) - Tailors resumes to job descriptions without adding invented experience.
 - [sharable.link](https://sharable.link) - Publishes HTML pages made with AI assistants to shareable links.
 - [PromptVault](https://chromewebstore.google.com/detail/promptvault-ai-prompt-m/kpmbjcjomgnooagjloikpcgaejncadng) - Chrome extension that saves prompts and inserts them into AI chat tools.
+- [SwarmVault](https://github.com/swarmclawai/swarmvault) - Local-first tool that turns files, URLs and code into a searchable Markdown wiki.
