@@ -544,6 +544,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+- [AI Threads](https://aithreads.org/) - Tracker for US state and federal AI laws, agency rulemaking, and compliance deadlines, with a free AI Law Checker, AI Laws for AI Agents guide, RSS/ICS feeds, CC BY 4.0 open data, and free REST API/remote MCP server (`https://aithreads.org/mcp`).
 
 
 ## Learning resources
