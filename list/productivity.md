@@ -20,3 +20,4 @@
 - [Off Grid](https://github.com/off-grid-ai/OGAM) - Offline AI suite for phone and Mac: chat, vision, voice, and image generation, all on-device.
 - [Onyx](https://www.onyx.app/) - Open-source AI chat and enterprise search connected to your company's documents and apps. [Source](https://github.com/onyx-dot-app/onyx)
 - [EM Tools Interview Prep](https://em-tools.io/interview-prep) - AI interview coach for voice-based behavioral interview practice.
+- [Clawr.ing](https://clawr.ing) - Phone calling skill that lets your AI agent call you.
