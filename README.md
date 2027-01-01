@@ -354,6 +354,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [AI Photo Forge](https://aiphotoforge.com/) - A Telegram bot to generate AI pictures of you.
 - [AI Boost](https://boost.pictures/) - All-in-one service for creating and editing images with AI: upscale images, swap faces, generate new visuals and avatars, try on outfits, reshape body contours, change backgrounds, retouch faces, and even test out tattoos.
 - [PlantTattoosAI](https://www.planttattoosai.com/) - Plant and flower tattoos designs generator trained on real botanicals.
+- [remove.ac](https://remove.ac/) - Independent dual-engine AI background remover featuring a free on-device WebGPU/WASM batch studio (zero source uploads, layered PSD & marketplace presets) plus a stateless 50 MP Cloud GPU API, MIT SDK/CLI/MCP server, and n8n node.
 
 
 
