@@ -39,3 +39,4 @@
 - [Convo](https://www.itsconvo.com/) - AI assistant that suggests what to say during calls and handles follow-ups.
 - [SureThing](https://surething.io) - AI work assistant that manages email, calendar and routine workflows.
 - [Burn 451](https://burn451.cloud) - AI reading triage that asks you to decide what to keep within 24 hours.
+- [ShopSavvy Desktop](https://shopsavvy.com/desktop) - Chat-based AI shopping agent that finds deals and tracks prices.
