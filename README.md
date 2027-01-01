@@ -544,6 +544,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+- [KnownPet](https://knownpet.com/) - AI pet care advisor with photo-based food label scanning and free no-signup dog and cat nutrition, allergen, and safety tools.
 
 
 ## Learning resources
