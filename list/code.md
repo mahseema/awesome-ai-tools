@@ -24,3 +24,4 @@
 - [Rosebud AI](https://rosebud.ai) - Builds playable 2D and 3D games from plain-language descriptions.
 - [Antigravity Link](https://github.com/cafeTechne/antigravity-link-extension) - VS Code extension for controlling Antigravity AI chat sessions from your phone.
 - [Git AutoReview](https://gitautoreview.com) - AI pull request review with human approval before comments are posted.
+- [Onepilot](https://onepilotapp.com) - iOS SSH terminal for running coding agents on remote servers.
