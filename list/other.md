@@ -16,3 +16,4 @@
 - [Deep Soul Lab](https://www.deepsoullab.com) - Minimalist AI companion for burnout, anxious thoughts and sleep.
 - [MealThinker](https://mealthinker.com) - AI meal planner that uses your preferences and pantry.
 - [PolyMind](https://polyminds.netlify.app/) - Alerts for unusual Polymarket and Kalshi activity with AI explanations.
+- [AppointFlow](https://www.appointflow.ai) - AI receptionist that answers calls and books appointments for local businesses.
