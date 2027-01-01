@@ -62,6 +62,7 @@ A curated list of AI tools designed to enhance marketing strategies, automate ta
 - **[Albert AI](https://albert.ai/)** - Fully autonomous AI-driven platform for managing cross-channel digital advertising campaigns.
 - **[AdEspresso](https://adespresso.com/)** - AI-based optimization tool for managing and scaling Facebook and Google ad campaigns.
 - **[AdGen](https://tryadgen.com/)** - AI ad generator for agencies that produces concepts, images and multilingual copy.
+- **[AdDogs](https://www.addogs.ai)** - Generates ad creatives based on winning ad designs.
 
 ## Analytics
 
