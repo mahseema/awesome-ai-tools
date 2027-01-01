@@ -19,3 +19,4 @@
 - [AppointFlow](https://www.appointflow.ai) - AI receptionist that answers calls and books appointments for local businesses.
 - [PartyInvitation.ai](https://partyinvitation.ai/) - Creates party invitations with AI.
 - [RentAHuman](https://rentahuman.ai) - Marketplace where AI agents hire people for physical tasks.
+- [GiftBack](https://joingiftback.com) - Free AI-assisted gift finder and zero-auth remote MCP server (14 tools) for Secret Santa draws, virtual White Elephant games, wishlists, and 0%-fee baby, wedding, and doula registries.
