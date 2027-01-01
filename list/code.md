@@ -15,3 +15,4 @@
 \n- [Autohand Code CLI](https://github.com/autohandai/code-cli) - Terminal-native AI coding agent that plans, edits, tests and automates work across a codebase.\n
 \n- [Dorothy](https://github.com/Charlie85270/Dorothy) - Open-source desktop app to run multiple AI coding agents with automations and a Kanban board.\n
 \n- [Octomind](https://github.com/muvon/octomind) - Open-source AI coding agent designed to use fewer tokens.\n
+\n- [ORCH](https://github.com/oxgeneral/ORCH) - CLI that coordinates Claude Code, Codex and Cursor as one agent team.\n
