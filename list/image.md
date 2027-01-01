@@ -57,6 +57,7 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[VanceAI](https://vanceai.com/)** - AI-based tool for enhancing image quality, improving details, and reducing noise in images.
 - **[Moire Removal](https://moireremoval.com/)** - AI tool that removes moire patterns from screen photos, scans and fabric images.
 - **[ArtImageHub](https://artimagehub.com/old-photo-restoration)** - AI restoration of old or damaged photos.
+- **[MyHeritage Photo Enhancer](https://www.myheritage.com/photo-enhancer)** - Sharpens faces in old family photos with deep learning.
 
 ## Image Compression
 
