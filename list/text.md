@@ -6,3 +6,4 @@
 - [MyDetector](https://mydetector.ai/) - AI content detector with sentence-level scores for text from ChatGPT, Gemini, Claude and others.
 - [GrammarChecker](https://aigrammarchecker.io/) - AI grammar checker that instantly fixes writing errors.
 - [SENTENCIFY](https://www.sentencify.ai/en/) - AI writing and paraphrasing tool.
+- [HumanizerAI](https://humanizerai.com) - Rewrites AI-generated text to read more naturally and checks AI scores.
