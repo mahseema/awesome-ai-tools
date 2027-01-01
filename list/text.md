@@ -9,3 +9,4 @@
 - [HumanizerAI](https://humanizerai.com) - Rewrites AI-generated text to read more naturally and checks AI scores.
 - [KiteWriter](https://kitewriter.com/en) - Book writing tool with a manuscript editor and AI feedback on drafts.
 - [OneAIWorld](https://oneaiworld.com) - Runs one prompt across several AI models and scores the answers.
+- [unslop](https://github.com/MohamedAbdallah-14/unslop) - Rewrites AI-generated text to remove common machine-writing patterns.
