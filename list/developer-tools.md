@@ -52,3 +52,4 @@
 - [BurnRate](https://getburnrate.io) - Dashboard and CLI for tracking AI model spending, with budgets and alerts.
 - [SpeedUp AI](https://speed-up.ai/) - AI hardware prototyping that turns ideas into schematics, PCB layouts and enclosures.
 - [Think Better](https://thinkbetter.dev) - Open-source CLI that adds structured decision-making frameworks to AI prompts.
+- [Signbee](https://signb.ee) - Document signing API built for AI agents.
