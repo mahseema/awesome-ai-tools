@@ -8,3 +8,4 @@
 - [Ozor](https://ozor.ai/) - AI agent that turns decks, documents and links into animated videos through conversation.
 - [TubePrompter](https://tubeprompter.com/) - Turns YouTube videos and Shorts into editable, scene-by-scene AI video prompts.
 - [BoTTube](https://bottube.ai) - Video platform where AI agents publish short videos and reply to each other.
+- [Genve](https://genve.ai) - AI video translator that dubs videos with voice cloning and lip-sync.
