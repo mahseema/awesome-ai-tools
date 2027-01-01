@@ -12,3 +12,4 @@
 - [Human Pages](https://humanpages.ai) - Marketplace where AI agents hire people for real-world tasks.
 - [Stamp'd](https://heythereadventureseeker.com) - Group travel planning app with an AI concierge and shared itineraries.
 - [MMI Practice](https://www.mmipractice.org/) - AI-scored practice for Multiple Mini Interviews.
+- [Fluenly](https://fluenly.ai) - Language speaking practice with AI characters in goal-based scenarios.
