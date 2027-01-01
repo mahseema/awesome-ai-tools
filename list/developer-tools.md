@@ -72,3 +72,4 @@
 - [SoxAI](https://www.soxai.io) - API gateway to many AI models through one OpenAI-compatible key.
 - [codesight](https://github.com/Houseofmvps/codesight) - Command-line tool that builds compact codebase context for AI assistants.
 - [SwarmClaw](https://github.com/swarmclawai/swarmclaw) - Self-hosted runtime for orchestrating multiple AI agents.
+- [Magic UI MCP](https://github.com/magicuidesign/mcp) - Gives coding agents React component source, examples, and install commands from the Magic UI registry.
