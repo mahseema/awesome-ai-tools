@@ -15,3 +15,4 @@
 - [AirMusic](https://airmusic.ai) - Creates songs with vocals from text prompts or lyrics.
 - [Kviskr](https://kviskr.no) - Mac app for local Norwegian speech-to-text.
 - [AceTagGen](https://acetaggen.com) - Builds structured style prompts for Suno AI music.
+- [AI Dictation](https://aidictation.com/) - Speech-to-text dictation for Mac with AI cleanup.
