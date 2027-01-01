@@ -73,3 +73,4 @@
 - [codesight](https://github.com/Houseofmvps/codesight) - Command-line tool that builds compact codebase context for AI assistants.
 - [SwarmClaw](https://github.com/swarmclawai/swarmclaw) - Self-hosted runtime for orchestrating multiple AI agents.
 - [Not Human Search](https://nothumansearch.ai/) - Search engine for AI agents that ranks sites and APIs by agent readiness.
+- [AgentsMesh](https://agentsmesh.ai) - Self-hostable platform for running teams of AI coding agents.
