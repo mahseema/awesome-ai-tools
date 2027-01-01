@@ -44,3 +44,4 @@
 - [Resumemind](https://resumemind.com) - AI resume builder and analyzer for software engineers.
 - [Elvean](https://elvean.app) - Native macOS AI workspace with agent tools and MCP support.
 - [Recapro](https://recapro.ai/) - Transcribes meetings and writes structured reports.
+- [Natalia](https://getnatalia.com/) - AI voice assistant that answers business calls.
