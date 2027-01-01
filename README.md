@@ -246,6 +246,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [OpenAI Downtime Monitor](https://status.portkey.ai/) - Free tool that tracks API uptime and latencies for various OpenAI models and other LLM providers.
 - [ChatWithCloud](https://chatwithcloud.ai/) - CLI allowing you to interact with AWS Cloud using human language inside your Terminal.
 - [SinglebaseCloud](https://singlebase.cloud) - AI-powered backend platform with Vector DB, DocumentDB, Auth, and more to speed up app development.
+- [Ours MCP](https://github.com/oursmemeg-dev/ours-mcp) - Non-custodial MCP server (48 remote / 56 local tools) for BNB Smart Chain mainnet (chainId 56, DefiLlama-indexed) perpetuals & meme markets plus free 10M USDC testnet sandbox (chainId 97), with agent skills at [oursmeme-agent-skills](https://github.com/oursmemeg-dev/oursmeme-agent-skills). [#opensource](https://github.com/oursmemeg-dev/ours-mcp)
 - [Maxim AI](https://www.getmaxim.ai/) - A generative AI evaluation and observability platform, empowering modern AI teams to ship products with quality, reliability, and speed.
 - [Wordware](https://www.wordware.ai) - A web-hosted IDE where non-technical domain experts work with AI Engineers to build task-specific AI agents. It approaches prompting as a new programming language rather than low/no-code blocks.
 - [CodeRabbit](https://coderabbit.ai/) - An AI-powered code review tool that helps developers improve code quality and productivity.
