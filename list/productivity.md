@@ -26,3 +26,4 @@
 - [Eskra](https://eskra.ai/) - AI customer service helpdesk that drafts replies for email and chat.
 - [Enconvo](https://enconvo.com) - AI assistant and agent that works inside desktop apps, with cloud or local models.
 - [TailorMyJob](https://tailormyjob.com) - AI job search tools that score resumes against job descriptions and fill applications.
+- [Creator Skills](https://creatorskills.co/) - Free AI tools and downloadable skills for content creators.
