@@ -301,6 +301,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Manifest](https://github.com/mnfst/manifest) - An alternative to Supabase for AI Code editors and Vibe Coding tools
 - [DataPup](https://github.com/DataPupOrg/DataPup) - Database client with AI-powered query assistance to generate context based queries.
 - [Gito](https://github.com/Nayjest/Gito) - AI code reviewer for GitHub Actions or local use, compatible with any LLM and integrated with Jira/Linear.
+- [CostLab](https://laosun0720.github.io/Claude-Code-Codex-Cursor-Cost-Calculator/) - Free, open-source local-first web workbench and Python CLI comparing Claude Code, Codex, and Cursor costs across 18 current models (official API with prompt-cache hits vs. relay multipliers vs. live subscription break-even) and auditing billing logs for inflated multipliers.
 
 
 ## Image
