@@ -588,6 +588,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Awesome Workflow Automation](https://github.com/dariubs/awesome-workflow-automation) - Curated List of Workflow Automation Apps And Tools
 - [Awesome Marketing](https://github.com/marketingtoolslist/awesome-marketing)
 - [Top AI Directories](https://github.com/best-of-ai/ai-directories) - An awesome list of best top AI directories to submit your ai tools
+- [Awesome AI Tools for Small Business](https://github.com/Duffey234/awesome-ai-tools-for-small-business) - Curated AI tools for small businesses, organized by the work they support.
 
 
 created by [Mahsima Dastan](https://github.com/mahseema)
