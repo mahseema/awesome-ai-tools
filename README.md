@@ -463,6 +463,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - **[PersonaForce](https://personaforce.ai/)** - Create and chat with AI buyer personas for smarter marketing
 - **[Publish7](https://publish7.com/)** -AI Agents to revolutionize digital marketing for Retail and E-commerce success.
 - **[Keyla.AI](https://keyla.ai/)** - Create video ads in minutes
+- **[Yingchao AI (映潮AI)](https://aizaizheli.com)** - Web-based AI marketing copy, scenic travel notes, and lyrics/music studio for 15 domestic & global platforms (guest trial available).
 
 
 ### Phone Calls
