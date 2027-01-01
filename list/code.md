@@ -20,3 +20,4 @@
 - [clideck](https://github.com/rustykuntz/clideck) - Local browser workspace for running and managing CLI coding agents such as Claude Code and Codex.
 - [Nimbalyst](https://nimbalyst.com) - Open-source desktop workspace for running Claude Code, Codex and other coding agents in parallel.
 - [Fazm](https://fazm.ai) - Mac app for running coding agents with persistent sessions and push-to-talk.
+- [Hermes IDE](https://www.hermes-ide.com) - Desktop console that runs coding agents side by side, each on its own branch.
