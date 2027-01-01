@@ -29,3 +29,4 @@
 - [EvoLink](https://evolink.ai/) - One API for leading LLM, image, and video models.
 - [OpenAgents](https://github.com/openagents-org/openagents) - Open-source collaboration platform and agent networks for people and AI agents.
 - [Atlas UI 3](https://github.com/sandialabs/atlas-ui-3) - Open-source LLM agent and chat interface with MCP tools and RAG, from Sandia National Laboratories.
+- [Agent Reach](https://github.com/Panniantong/Agent-Reach) - Open-source CLI that lets AI agents read and search Twitter, Reddit, YouTube, GitHub, and more.
