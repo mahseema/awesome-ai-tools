@@ -9,3 +9,4 @@
 - [TubePrompter](https://tubeprompter.com/) - Turns YouTube videos and Shorts into editable, scene-by-scene AI video prompts.
 - [BoTTube](https://bottube.ai) - Video platform where AI agents publish short videos and reply to each other.
 - [Genve](https://genve.ai) - AI video translator that dubs videos with voice cloning and lip-sync.
+- [PVID](http://pvid.app/) - AI video generator that turns photos into videos.
