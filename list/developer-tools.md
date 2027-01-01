@@ -42,3 +42,4 @@
 - [webclaw](https://github.com/0xMassi/webclaw) - Open-source CLI and MCP server that turns web pages into clean content for LLMs and agents.
 - [Agency Orchestrator](https://github.com/jnMetaCode/agency-orchestrator) - YAML-based multi-agent workflow orchestrator with built-in AI roles and parallel execution.
 - [Safari MCP](https://github.com/achiya-automation/safari-mcp) - MCP server that lets AI agents control the real, signed-in Safari browser on macOS.
+- [Respan](https://www.respan.ai/) - AI gateway and platform for building and monitoring LLM applications.
