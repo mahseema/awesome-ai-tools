@@ -17,3 +17,4 @@
 - [AceTagGen](https://acetaggen.com) - Builds structured style prompts for Suno AI music.
 - [AI Dictation](https://aidictation.com/) - Speech-to-text dictation for Mac with AI cleanup.
 - [TranscribeText](https://transcribetext.com) - Transcribes audio and video to text with AI.
+- [NeverUpload](https://neverupload.ai) - Transcribes audio and video to text on your own device, with no upload.
