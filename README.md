@@ -405,6 +405,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 ### Animation
 
+- [JuXiaoMan](https://juxiaoman.com/en.html) - Free streaming site for AI animated dramas and live-action short dramas (166 series, 2,093 episodes), mobile-first and watchable without registration.
+
 ## Audio
 
 ### AI Voice Cloning
