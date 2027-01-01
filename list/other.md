@@ -9,3 +9,4 @@
 - [DNA Claude Analysis](https://github.com/shmlkv/dna-claude-analysis) - Open-source toolkit for exploring your own genome with Claude through scripts and natural dialogue.
 - [goMacro.ai](https://gomacro.ai) - AI-powered economic calendar with scenario analysis for US data releases.
 - [ClawBox](https://clawbox.com/) - Home AI box that runs a private, always-on personal assistant.
+- [Human Pages](https://humanpages.ai) - Marketplace where AI agents hire people for real-world tasks.
