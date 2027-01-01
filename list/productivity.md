@@ -17,3 +17,4 @@
 - [Duos AI](https://duos-ai.com/) - AI mock interview app with realistic voice interviews and feedback.
 - [OneFlex](https://oneflex.ai/) - All-in-one AI assistant for chat, search, reading, writing, and knowledge management.
 - [MyNextBrowser](https://www.mynextbrowser.com/) - Turns Chromium-based browsers into agentic AI browsers.
+- [Off Grid](https://github.com/off-grid-ai/OGAM) - Offline AI suite for phone and Mac: chat, vision, voice, and image generation, all on-device.
