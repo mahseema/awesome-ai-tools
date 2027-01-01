@@ -75,3 +75,4 @@
 - [Not Human Search](https://nothumansearch.ai/) - Search engine for AI agents that ranks sites and APIs by agent readiness.
 - [AgentsMesh](https://agentsmesh.ai) - Self-hostable platform for running teams of AI coding agents.
 - [Qovery](https://www.qovery.com/) - DevOps automation platform with AI agents.
+- [SimpleReview](https://chromewebstore.google.com/detail/baiophhkajldflnpaaijgdigbkomkimm) - Chrome extension that turns clicks on website issues into code fixes by a coding agent.
