@@ -51,6 +51,7 @@ A curated list of AI tools designed to enhance marketing strategies, automate ta
 - **[Lately](https://www.lately.ai/)** - AI tool that repurposes long-form content into social media posts optimized for different platforms.
 - **[SlideStorm](https://slidestorm.ai/)** - Generates TikTok slideshows to drive traffic to your website.
 - **[Hooked AI](https://hookedai.ai/)** - Creates and manages LinkedIn content to grow an inbound brand.
+- **[Toksta](https://toksta.com/)** - B2B influencer marketing platform with AI agents for creator discovery, matching, and reporting.
 
 ## Advertising
 
