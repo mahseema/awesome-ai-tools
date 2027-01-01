@@ -46,3 +46,4 @@
 - [Recapro](https://recapro.ai/) - Transcribes meetings and writes structured reports.
 - [Natalia](https://getnatalia.com/) - AI voice assistant that answers business calls.
 - [Instafill.ai](https://instafill.ai) - Fills PDF forms with AI.
+- [Skilly](https://tryskilly.app) - Voice AI tutor for Mac that watches the screen and guides you through apps.
