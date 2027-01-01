@@ -48,3 +48,4 @@
 - [Agent Gateway](https://api-catalog-three.vercel.app) - API catalog for AI agents, covering web scraping, screenshots, DNS lookup and more.
 - [RatedWithAI](https://ratedwithai.com) - Website accessibility scanner with AI-driven insights for WCAG compliance.
 - [PromptPerfect](https://promptu-7l9h.vercel.app/) - AI prompt optimizer that explains its changes.
+- [file2markdown.ai](https://file2markdown.ai) - Converts PDFs, Office files and images into clean Markdown for AI pipelines.
