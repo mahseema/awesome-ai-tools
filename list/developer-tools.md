@@ -77,3 +77,4 @@
 - [Qovery](https://www.qovery.com/) - DevOps automation platform with AI agents.
 - [SimpleReview](https://chromewebstore.google.com/detail/baiophhkajldflnpaaijgdigbkomkimm) - Chrome extension that turns clicks on website issues into code fixes by a coding agent.
 - [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI assistance.
+- [TokenMix](https://tokenmix.ai/) - API gateway to many AI models.
