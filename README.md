@@ -189,6 +189,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [ReBillion.ai](https://tc.rebillion.ai/) - AI-powered transaction coordination and workflow automation for real estate professionals
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
+- [Skales](https://skales.app) - Local-first AI desktop agent. Hand it a goal and it works autonomously in the background. No cloud, no Docker, no terminal. 15+ providers or fully offline via Ollama. Win/macOS/Linux/Android.
 
 
 ### Meeting assistants
