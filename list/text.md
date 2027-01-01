@@ -8,3 +8,4 @@
 - [SENTENCIFY](https://www.sentencify.ai/en/) - AI writing and paraphrasing tool.
 - [HumanizerAI](https://humanizerai.com) - Rewrites AI-generated text to read more naturally and checks AI scores.
 - [KiteWriter](https://kitewriter.com/en) - Book writing tool with a manuscript editor and AI feedback on drafts.
+- [OneAIWorld](https://oneaiworld.com) - Runs one prompt across several AI models and scores the answers.
