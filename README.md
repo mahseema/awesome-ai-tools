@@ -190,6 +190,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
 
+- [Voik](https://voik.app) - Voice agent for the Mac. Say what you need, and it opens apps, clicks and types, with your own AI key, a local model or a plan.
 
 ### Meeting assistants
 
