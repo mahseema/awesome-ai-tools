@@ -4,3 +4,4 @@
 - [RichlyAI](https://richlyai.com) - AI chat and content creation platform with web and Android apps.
 - [Zolltarifnummer.com](https://www.zolltarifnummer.com/) - AI-assisted search and classification of German customs tariff numbers.
 - [Vedika API](https://vedika.io) - AI-powered astrology API for birth charts and natural-language answers across Vedic, Western and KP systems.
+- [MealIdeas](https://mealideas.ai/) - AI-powered meal decisions that learn your taste.
