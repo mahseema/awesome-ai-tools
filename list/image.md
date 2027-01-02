@@ -13,6 +13,8 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 ---
 
 ## Image Generation
+- [Rewarx Studio](https://www.rewarx.com/) - 4K AI product photography, background removal, virtual try-on, packaging mockups & 47 free browser-local e-commerce visual compliance tools.
+
 
 - **[DALL·E](https://openai.com/dall-e/)** - Generates realistic images from text descriptions using deep learning models.
 - **[Artbreeder](https://www.artbreeder.com/)** - AI tool for creating and blending artworks, portraits, and landscapes through generative adversarial networks.
