@@ -269,6 +269,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [MarketScope MCP](https://marketscope.windseed.app/) - Remote MCP server and REST API for querying live SaaS pricing, App Store, Google Play, Chrome Web Store, and digital product market data. [#opensource](https://github.com/WooodHead/marketscope-mcp)
 
 
 ## Code
