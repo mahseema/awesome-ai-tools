@@ -83,3 +83,4 @@
 - [Frigade](https://frigade.com/) - AI assistant that guides users inside software products.
 - [Nylas CLI](https://cli.nylas.com) - Command-line access to email and calendar for developers and AI agents.
 - [Agent Harness Kit](https://github.com/enmanuelmag/agent-harness-kit) - Open-source tool that keeps tasks and reviews for AI coding agents across sessions.
+- [Seal GxP MCP](https://seal.run/mcp) - Free zero-auth MCP server with 40 tools for FDA Form 483s, CRLs, 510(k)s, EU/UK GMP inspections, CDMO audit dossiers, and GxP software compliance.
