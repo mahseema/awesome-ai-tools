@@ -269,6 +269,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [AIprobe](https://aiprobe.top) - Daily AI subscription market price tracker (GPT Plus, GPT Team, Gemini Pro), monitored multi-relay API hub, and zero-dependency Python CLI for benchmarking OpenAI/Anthropic TTFT and streaming throughput. [#opensource](https://github.com/Jie893069424/aiprobe-price-tracker)
 
 
 ## Code
