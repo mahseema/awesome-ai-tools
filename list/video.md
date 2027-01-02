@@ -16,4 +16,3 @@
 - [HeyVid](https://heyvid.ai/) - AI video and image generator.
 - [UGCFast](https://ugcfast.ai/) - Creates user-generated-style video ads with AI.
 - [Cotton](https://www.heycotton.app/screen-recording) - Freemium Chrome extension that removes stumbles from screen recordings, hides private details, and makes a version for each viewer.
-
