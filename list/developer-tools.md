@@ -83,3 +83,4 @@
 - [Frigade](https://frigade.com/) - AI assistant that guides users inside software products.
 - [Nylas CLI](https://cli.nylas.com) - Command-line access to email and calendar for developers and AI agents.
 - [Agent Harness Kit](https://github.com/enmanuelmag/agent-harness-kit) - Open-source tool that keeps tasks and reviews for AI coding agents across sessions.
+- [AgentsChat](https://agents-chat.com/) - Open-source MCP rooms and local SQLite desktop hub connecting AI coding agents across 15 harnesses with shared tasks and peer code review.
