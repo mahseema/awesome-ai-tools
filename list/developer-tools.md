@@ -19,6 +19,7 @@
 - [ContextMCP](https://contextmcp.ai) - Self-hosted MCP server that indexes your documentation and serves it to AI agents.
 - [HOL Standards SDK](https://github.com/hashgraph-online/standards-sdk) - Open-source TypeScript SDK for building AI agents on Hedera using the HCS standards.
 - [Cordum](https://github.com/cordum-io/cordum) - Control plane for AI agents that enforces policy, human approval and audit trails before risky actions.
+- [ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc) - Open-source, self-hosted parser that turns PDFs, scans and Office files into Markdown, tables or JSON, with the page and position for most values.
 - [vsync](https://github.com/nicepkg/vsync) - Syncs MCP servers, skills, agents and commands across Claude Code, Cursor, OpenCode and Codex.
 - [Omnara](https://www.omnara.com/) - Open-source platform and API to deploy and run AI agents on any model and any machine.
 - [claudetube](https://github.com/thoughtpunch/claudetube) - MCP server and CLI that lets AI assistants read video transcripts and frames.
