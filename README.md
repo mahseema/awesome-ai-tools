@@ -482,6 +482,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [TorToiSe](https://github.com/neonbjb/tortoise-tts) - A multi-voice text-to-speech system trained with an emphasis on quality. #opensource
 - [Bark](https://github.com/suno-ai/bark) - A transformer-based text-to-audio model. #opensource
 - [CustomPod.io](https://custompod.io) - Generate daily news podcasts only on the topics you care about.
+- [aipod.page](https://aipod.page/en/topics/ai-2027-predictions) - Free, no-login bilingual (EN/ZH) podcast research desk covering 91+ curated tech and business shows (975+ episodes). Maps cross-show debates with verbatim quotes and exact mm:ss timestamps.
 - [EKHOS AI](https://ekhos.ai) - An AI speech-to-text software with powerful proofreading features. Transcribe most audio or video files with real-time recording and transcription.
   
 ### Music
