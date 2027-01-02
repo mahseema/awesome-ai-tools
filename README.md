@@ -236,6 +236,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Keploy](https://keploy.io/) - Open source Tool for converting user traffic to Test Cases and Data Stubs.
 - [LangChain](https://langchain.com/) - A framework for developing applications powered by language models.
 - [Portia AI](https://www.portialabs.ai/) - Open source framework for building agents that pre-express their planned actions, share their progress and can be interrupted by a human. [#opensource](https://github.com/portiaAI/portia-sdk-python)
+- [Artificial Persona](https://artificialpersona.org) - One shared memory, drive, `AGENTS.md` instructions, `SKILL.md` skills, and MCP connections across every AI app with isolated personas for work, personal, teams, and clients. Free tier + MIT local edition.
 - [gpt4all](https://github.com/nomic-ai/gpt4all) - A chatbot trained on a massive collection of clean assistant data including code, stories, and dialogue.
 - [LMQL](https://lmql.ai/) - LMQL is a query language for large language models.
 - [LlamaIndex](https://www.llamaindex.ai/) - A data framework for building LLM applications over external data.
