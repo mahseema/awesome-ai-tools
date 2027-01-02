@@ -448,6 +448,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 *You can also find  more comprehensive list on *[Marketing List](https://github.com/mahseema/awesome-ai-tools/blob/main/list/marketing.md)*
 
+- **[WigTryAI](https://wigtryai.com/for-ai-affiliates)** - In-browser AI wig and hairstyle virtual try-on (photo preview, no app install) with a Remote MCP server (wigtryai.com/api/mcp, OAuth 2.1 + PKCE) and no-code / anonymous REST onboarding for AI agents.
 - **[Jasper AI](https://www.jasper.ai/)** - AI-powered tool for generating marketing content like blogs, emails, and ad copy.
 - **[Mutiny](https://www.mutinyhq.com/)** - Personalization platform to improve website conversions using AI.
 - **[Clearbit](https://clearbit.com/)** - Lead enrichment and data intelligence platform.
