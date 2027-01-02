@@ -31,7 +31,7 @@
 - [Atlas UI 3](https://github.com/sandialabs/atlas-ui-3) - Open-source LLM agent and chat interface with MCP tools and RAG, from Sandia National Laboratories.
 - [Agent Reach](https://github.com/Panniantong/Agent-Reach) - Open-source CLI that lets AI agents read and search Twitter, Reddit, YouTube, GitHub, and more.
 - [TestDino](https://testdino.com/) - Playwright-native test reporting and analytics platform with AI-powered failure triage.
-- [APIClaw](https://apiclaw.nordsym.com/) - API search and calling layer for AI agents, usable over MCP, CLI, or HTTP.
+- [APIClaw](https://apiclaw.cloud) - APIs for agents. Search and call 27,000+ APIs directly from AI agents, with hundreds callable for free. Hosted MCP server with OAuth: https://apiclaw.cloud/mcp.
 - [Mantra](https://mantra.gonewx.com) - Local-first app to replay and review your AI coding sessions, mapping each conversation to its code changes.
 - [contextcalc](https://github.com/agentinit/contextcalc) - Open-source CLI that shows a file tree with token counts to help manage LLM context.
 - [vecs](https://github.com/riccardogiuriola/vecs) - Semantic cache server for LLM requests, written in C.
