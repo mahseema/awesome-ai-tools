@@ -401,6 +401,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [BunCho](https://bun-cho.work/en/) - Turns a story into lettered manga and storyboard videos, and makes short clips and images from text. Works in the browser, over an API, and from AI agents through MCP.
 
 
 ### Animation
