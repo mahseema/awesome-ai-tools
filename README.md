@@ -544,6 +544,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+- [MyLastWill](https://mylastwill.org) - Free 501(c)(3) nonprofit AI-guided U.S. will maker, 51-state probate & IRA tax-alpha toolkit, and open remote MCP server (zero sign-up, browser-local).
 
 
 ## Learning resources
