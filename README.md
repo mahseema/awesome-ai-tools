@@ -401,6 +401,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [SubExtractor](https://www.subextractor.com/) - Extract hardcoded burned-in and embedded subtitles from video to SRT/VTT with frame OCR, AI bilingual subtitle translation, and 17 free browser subtitle tools.
 
 
 ### Animation
