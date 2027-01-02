@@ -25,6 +25,14 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[MyPicNow](https://www.mypicnow.com)** - AI headshot generator for LinkedIn, dating and professional profile photos.
 - **[PixelPanda](https://pixelpanda.ai/)** - Turns a product link or photo into AI studio product shots.
 - **[MyNextInk](https://www.mynextink.com/)** - AI tattoo generator with design ideas and virtual try-on.
+- **[AnimeGen](https://animegen.ai)** - Turns photos into anime-style art.
+- **[PolyGlyph](https://polyglyph.io/)** - Generates editable SVG vectors from text prompts.
+- **[CharGen](https://getchargen.com)** - AI character generator with portraits and character sheets.
+- **[HeadshotCraft](https://headshotcraft.com/)** - Creates professional AI headshots from one selfie.
+- **[FontVibe](https://fontvibe.ai)** - AI text effect generator that exports high-resolution PNGs.
+- **[QuickArchViz](https://quickarchviz.com/)** - Turns 3D model screenshots into photorealistic architectural visuals.
+- **[ThreeDee](https://www.threedee.design/products/ai-3d-generator/)** - AI generator for 3D models.
+- **[ColoringMaker](https://coloringmaker.com/)** - Turns prompts and photos into coloring pages with AI.
 
 ## Image Editing
 
@@ -33,6 +41,10 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[Remove.bg](https://www.remove.bg/)** - AI tool for automatic background removal from images.
 - **[Flux.1 Kontext](https://flux1kontext.io/)** - The latest Flux AI tool for editing images through prompts
 - **[ishotaphoto](https://ishotaphoto.com/)** - AI tool that prepares and checks passport, visa and other document photos.
+- **[VectoSolve](https://vectosolve.com)** - AI converter that turns PNG, JPG and WebP images into SVG vectors.
+- **[AI Sign Designer](https://www.signcustomiser.com/ai-sign-designer/)** - Turns a logo, photo or sketch into a production-ready sign design.
+- **[SVG.new](https://svg.new)** - Converts PNG, JPG and WebP images into editable SVG vectors.
+- **[RemoveGlassesGlare](https://removeglassesglare.com)** - Removes glare and reflections from glasses in photos.
 
 ## Image Recognition
 
@@ -48,6 +60,9 @@ A curated list of AI tools for image processing, generation, editing, and enhanc
 - **[Topaz Labs Gigapixel AI](https://www.topazlabs.com/gigapixel-ai)** - AI-powered image upscaling tool that increases image resolution without losing details.
 - **[VanceAI](https://vanceai.com/)** - AI-based tool for enhancing image quality, improving details, and reducing noise in images.
 - **[Moire Removal](https://moireremoval.com/)** - AI tool that removes moire patterns from screen photos, scans and fabric images.
+- **[ArtImageHub](https://artimagehub.com/old-photo-restoration)** - AI restoration of old or damaged photos.
+- **[MyHeritage Photo Enhancer](https://www.myheritage.com/photo-enhancer)** - Sharpens faces in old family photos with deep learning.
+- **[Remini](https://remini.ai/)** - Mobile AI photo enhancer for blurry or low-resolution images.
 
 ## Image Compression
 

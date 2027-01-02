@@ -18,3 +18,10 @@
 - [ORCH](https://github.com/oxgeneral/ORCH) - CLI that coordinates Claude Code, Codex and Cursor as one agent team.
 - [Claude Agent Teams UI](https://github.com/777genius/claude_agent_teams_ui) - Open-source desktop app for managing teams of coding agents with a kanban board and task tracking.
 - [clideck](https://github.com/rustykuntz/clideck) - Local browser workspace for running and managing CLI coding agents such as Claude Code and Codex.
+- [Nimbalyst](https://nimbalyst.com) - Open-source desktop workspace for running Claude Code, Codex and other coding agents in parallel.
+- [Fazm](https://fazm.ai) - Mac app for running coding agents with persistent sessions and push-to-talk.
+- [Hermes IDE](https://www.hermes-ide.com) - Desktop console that runs coding agents side by side, each on its own branch.
+- [Rosebud AI](https://rosebud.ai) - Builds playable 2D and 3D games from plain-language descriptions.
+- [Antigravity Link](https://github.com/cafeTechne/antigravity-link-extension) - VS Code extension for controlling Antigravity AI chat sessions from your phone.
+- [Git AutoReview](https://gitautoreview.com) - AI pull request review with human approval before comments are posted.
+- [Onepilot](https://onepilotapp.com) - iOS SSH terminal for running coding agents on remote servers.

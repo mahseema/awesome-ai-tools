@@ -23,3 +23,28 @@
 - [Clawr.ing](https://clawr.ing) - Phone calling skill that lets your AI agent call you.
 - [Packgine](https://packgine.ai/) - AI tool that turns packaging data into EPR compliance reports for the US, EU and UK.
 - [Skales](https://skales.app) - Desktop AI agent that runs on your computer and works with cloud or local models.
+- [Eskra](https://eskra.ai/) - AI customer service helpdesk that drafts replies for email and chat.
+- [Enconvo](https://enconvo.com) - AI assistant and agent that works inside desktop apps, with cloud or local models.
+- [TailorMyJob](https://tailormyjob.com) - AI job search tools that score resumes against job descriptions and fill applications.
+- [Creator Skills](https://creatorskills.co/) - Free AI tools and downloadable skills for content creators.
+- [Promptzy](https://promptzy.app) - Mac app that syncs AI prompts and skills across tools.
+- [DialCatch](https://dialcatch.com/) - AI call answering for solo tradespeople.
+- [ActionBot](https://actionbot.live) - AI assistant for small businesses on WhatsApp and Telegram.
+- [Comment.io](https://comment.io) - Shared Markdown documents where people and AI agents work together.
+- [Typer](https://typer.space) - Local AI chat app for Mac with no account required.
+- [Ajusta](https://ajusta.ai) - Tailors resumes to job descriptions without adding invented experience.
+- [sharable.link](https://sharable.link) - Publishes HTML pages made with AI assistants to shareable links.
+- [PromptVault](https://chromewebstore.google.com/detail/promptvault-ai-prompt-m/kpmbjcjomgnooagjloikpcgaejncadng) - Chrome extension that saves prompts and inserts them into AI chat tools.
+- [SwarmVault](https://github.com/swarmclawai/swarmvault) - Local-first tool that turns files, URLs and code into a searchable Markdown wiki.
+- [Convo](https://www.itsconvo.com/) - AI assistant that suggests what to say during calls and handles follow-ups.
+- [SureThing](https://surething.io) - AI work assistant that manages email, calendar and routine workflows.
+- [Burn 451](https://burn451.cloud) - AI reading triage that asks you to decide what to keep within 24 hours.
+- [ShopSavvy Desktop](https://shopsavvy.com/desktop) - Chat-based AI shopping agent that finds deals and tracks prices.
+- [Minibase](https://www.minibase.md/) - Browser extension that clips web pages to Markdown and shares them with AI assistants.
+- [Resumemind](https://resumemind.com) - AI resume builder and analyzer for software engineers.
+- [Elvean](https://elvean.app) - Native macOS AI workspace with agent tools and MCP support.
+- [Recapro](https://recapro.ai/) - Transcribes meetings and writes structured reports.
+- [Natalia](https://getnatalia.com/) - AI voice assistant that answers business calls.
+- [Instafill.ai](https://instafill.ai) - Fills PDF forms with AI.
+- [Skilly](https://tryskilly.app) - Voice AI tutor for Mac that watches the screen and guides you through apps.
+- [MyndField](https://myndfield.ai/) - Simulates many possible outcomes of a decision with AI agents.

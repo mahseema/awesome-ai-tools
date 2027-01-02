@@ -42,3 +42,44 @@
 - [webclaw](https://github.com/0xMassi/webclaw) - Open-source CLI and MCP server that turns web pages into clean content for LLMs and agents.
 - [Agency Orchestrator](https://github.com/jnMetaCode/agency-orchestrator) - YAML-based multi-agent workflow orchestrator with built-in AI roles and parallel execution.
 - [Safari MCP](https://github.com/achiya-automation/safari-mcp) - MCP server that lets AI agents control the real, signed-in Safari browser on macOS.
+- [Respan](https://www.respan.ai/) - AI gateway and platform for building and monitoring LLM applications.
+- [DevDocsAI](https://devdocsai-sigma.vercel.app/) - Turns an OpenAPI spec into API documentation with AI-generated code examples.
+- [AITranslateKit](https://aitranslatekit.vercel.app/) - AI translation of JSON and YAML i18n files for developers.
+- [Agent Gateway](https://api-catalog-three.vercel.app) - API catalog for AI agents, covering web scraping, screenshots, DNS lookup and more.
+- [RatedWithAI](https://ratedwithai.com) - Website accessibility scanner with AI-driven insights for WCAG compliance.
+- [PromptPerfect](https://promptu-7l9h.vercel.app/) - AI prompt optimizer that explains its changes.
+- [file2markdown.ai](https://file2markdown.ai) - Converts PDFs, Office files and images into clean Markdown for AI pipelines.
+- [BurnRate](https://getburnrate.io) - Dashboard and CLI for tracking AI model spending, with budgets and alerts.
+- [SpeedUp AI](https://speed-up.ai/) - AI hardware prototyping that turns ideas into schematics, PCB layouts and enclosures.
+- [Think Better](https://thinkbetter.dev) - Open-source CLI that adds structured decision-making frameworks to AI prompts.
+- [Signbee](https://signb.ee) - Document signing API built for AI agents.
+- [iGPT](https://www.agent200.com/igpt/) - Turns email threads and attachments into cited context for AI agents.
+- [Arch Tools](https://archtools.dev) - API tools for AI agents behind one key, including scraping, generation and OCR.
+- [IntoDNS.ai](https://intodns.ai) - DNS and email security scanner with AI-assisted fix explanations.
+- [TokenFence](https://tokenfence.dev) - SDK that sets per-workflow budget limits for AI agents.
+- [i18n Agent](https://i18nagent.ai) - AI translation of localization files through MCP, API or the web.
+- [yaw](https://yaw.sh) - Terminal with a built-in AI assistant, SSH and database clients.
+- [Prefactor](https://prefactor.tech/) - Evaluates AI agents in production and flags mistakes against business rules.
+- [Hindsight](https://hindsight.ai/oss/) - Open-source long-term memory system for AI agents.
+- [ToolRouter](https://toolrouter.com) - Gives AI assistants access to hundreds of tools through one MCP connection.
+- [DeepRead](https://www.deepread.tech) - OCR and document extraction API that returns Markdown or structured JSON.
+- [Hashgraph Online](https://hol.org) - Open infrastructure for AI agent security, discovery and verification.
+- [JSONFix](https://jsonfix-lake.vercel.app) - Formats and validates JSON, with AI repair of broken input.
+- [CronAI](https://cronai-nu.vercel.app) - Converts plain English schedules into cron expressions.
+- [RegexAI](https://regexai-six.vercel.app) - Generates regular expressions from plain English descriptions.
+- [LIIVO](https://www.liivo.ai) - Lets AI assistants build and host web apps.
+- [TrustModel.ai](https://trustmodel.ai) - Evaluates and scores AI models and agents for safety and compliance.
+- [SoxAI](https://www.soxai.io) - API gateway to many AI models through one OpenAI-compatible key.
+- [codesight](https://github.com/Houseofmvps/codesight) - Command-line tool that builds compact codebase context for AI assistants.
+- [SwarmClaw](https://github.com/swarmclawai/swarmclaw) - Self-hosted runtime for orchestrating multiple AI agents.
+- [Not Human Search](https://nothumansearch.ai/) - Search engine for AI agents that ranks sites and APIs by agent readiness.
+- [AgentsMesh](https://agentsmesh.ai) - Self-hostable platform for running teams of AI coding agents.
+- [Qovery](https://www.qovery.com/) - DevOps automation platform with AI agents.
+- [SimpleReview](https://chromewebstore.google.com/detail/baiophhkajldflnpaaijgdigbkomkimm) - Chrome extension that turns clicks on website issues into code fixes by a coding agent.
+- [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI assistance.
+- [TokenMix](https://tokenmix.ai/) - API gateway to many AI models.
+- [KinthAI](https://agents.kinthai.ai) - Multi-agent platform with persistent memory and group chat.
+- [lean-ctx](https://leanctx.com) - Reduces the context that AI coding agents consume.
+- [Frigade](https://frigade.com/) - AI assistant that guides users inside software products.
+- [Nylas CLI](https://cli.nylas.com) - Command-line access to email and calendar for developers and AI agents.
+- [Agent Harness Kit](https://github.com/enmanuelmag/agent-harness-kit) - Open-source tool that keeps tasks and reviews for AI coding agents across sessions.
