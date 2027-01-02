@@ -544,6 +544,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+- [Tianji Ziwei](https://tianji-ziwei-a26.pages.dev/en/) - Deterministic Chinese astrology (Zi Wei Dou Shu), I Ching, and Yangzhai 64-hexagram AI assistant with zero-install remote MCP server and multilingual 2027 timing tools. [#opensource](https://github.com/xuejinwei97/tianji-ziwei-skill)
 
 
 ## Learning resources
