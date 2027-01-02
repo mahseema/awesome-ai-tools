@@ -270,6 +270,8 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
 
+- [AugMem](https://augmentationai.com) - Open-source deterministic persistent AI memory engine and MCP server with per-page AEAD encryption and zero-LLM scripted tools. [#opensource](https://github.com/augmentation-ai/augmem)
+
 
 ## Code
 
