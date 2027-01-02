@@ -269,6 +269,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [ai0006](https://ai0006.com/) - Open directory of 516 tracked LLMs, live leaderboards, 145 MCP config presets, 124 coding rules, and 19 free browser developer calculators. [#opensource](https://github.com/xxjrq/ai0006-open-ai-index)
 
 
 ## Code
