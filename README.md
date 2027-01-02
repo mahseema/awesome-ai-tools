@@ -544,6 +544,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Daruy](https://daruy.space/) - Personalized Gift Idea Generator
 - [Promptly](https://searchpromptly.com/) - Discover, create and share powerful prompts
 - [Melies](https://melies.co) - AI Filmmaking software
+- [LabTest Reader](https://labtestreader.com/) - Privacy-first plain-English reader for blood tests, CT, MRI, mammogram, and biopsy reports with on-device browser PII redaction, NIH/ACR citations, and 15 free zero-PHI clinical calculators.
 
 
 ## Learning resources
