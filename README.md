@@ -588,6 +588,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Awesome Workflow Automation](https://github.com/dariubs/awesome-workflow-automation) - Curated List of Workflow Automation Apps And Tools
 - [Awesome Marketing](https://github.com/marketingtoolslist/awesome-marketing)
 - [Top AI Directories](https://github.com/best-of-ai/ai-directories) - An awesome list of best top AI directories to submit your ai tools
+- [SCOUT by RENLAB](https://scout.renlab.ai/?lang=en&utm_source=github&utm_medium=referral&utm_campaign=gops_mcp_mahseema) - Pre-test SaaS pricing, landing pages, and messaging with skeptical North American AI buyer panels (instant zero-login URL roasts, A/B showdowns, and 15–300 buyer studies + MCP server).
 
 
 created by [Mahsima Dastan](https://github.com/mahseema)
