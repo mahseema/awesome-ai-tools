@@ -463,6 +463,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - **[PersonaForce](https://personaforce.ai/)** - Create and chat with AI buyer personas for smarter marketing
 - **[Publish7](https://publish7.com/)** -AI Agents to revolutionize digital marketing for Retail and E-commerce success.
 - **[Keyla.AI](https://keyla.ai/)** - Create video ads in minutes
+- **[Synter](https://synterai.com/mcp)** - Open-source (MIT) Universal Ads MCP server connecting Claude Code, Cursor, ChatGPT, and other AI agents to 30+ advertising platforms for cross-channel reporting, tracking audits, and approval-gated campaign operations.
 
 
 ### Phone Calls
