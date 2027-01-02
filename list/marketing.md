@@ -56,6 +56,7 @@ A curated list of AI tools designed to enhance marketing strategies, automate ta
 - **[Hooked AI](https://hookedai.ai/)** - Creates and manages LinkedIn content to grow an inbound brand.
 - **[Toksta](https://toksta.com/)** - B2B influencer marketing platform with AI agents for creator discovery, matching, and reporting.
 - **[SocialBu](https://socialbu.com/)** - Social media management with AI captions, post ideas and scheduling.
+- **[BulkPublish](https://app.bulkpublish.com/docs)** - AI-agent social media platform for creating, adapting, scheduling, publishing, and analyzing content across connected channels through API and MCP access.
 
 ## Advertising
 
