@@ -83,3 +83,4 @@
 - [Frigade](https://frigade.com/) - AI assistant that guides users inside software products.
 - [Nylas CLI](https://cli.nylas.com) - Command-line access to email and calendar for developers and AI agents.
 - [Agent Harness Kit](https://github.com/enmanuelmag/agent-harness-kit) - Open-source tool that keeps tasks and reviews for AI coding agents across sessions.
+- [GameMCP](https://gamemcp.dev) - Hosted MCP server that lets coding agents generate 2D sprites, 3D models and audio for games.
