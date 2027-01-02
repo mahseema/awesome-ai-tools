@@ -269,6 +269,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [Crisplo ADA PDF MCP](https://github.com/ww1049282751/ada-pdf-mcp) - Open-source zero-dependency local MCP server for deterministic ISO 14289-1 (PDF/UA) accessibility auditing, ADA Title II triage, and single-column WCAG 2.1 AA HTML5/WordPress Gutenberg reflow. [#opensource](https://github.com/ww1049282751/ada-pdf-mcp)
 
 
 ## Code
