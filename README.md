@@ -269,6 +269,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [kvfuse](https://github.com/Krimchanin/kvfuse) - Zero-dependency Go reverse proxy that stabilizes LLM KV-cache prefixes, trips runaway agent loops, replays costs across 6 models, and ships a 50-language offline dashboard.
 
 
 ## Code
