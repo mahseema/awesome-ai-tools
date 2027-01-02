@@ -25,3 +25,4 @@
 - [Antigravity Link](https://github.com/cafeTechne/antigravity-link-extension) - VS Code extension for controlling Antigravity AI chat sessions from your phone.
 - [Git AutoReview](https://gitautoreview.com) - AI pull request review with human approval before comments are posted.
 - [Onepilot](https://onepilotapp.com) - iOS SSH terminal for running coding agents on remote servers.
+- [Saanora Code](https://saanora.com/product/code) - Coding agent for Windows and the browser that edits your project, runs your tests and shows the diff.
