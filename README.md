@@ -591,3 +591,5 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 
 
 created by [Mahsima Dastan](https://github.com/mahseema)
+- 
+- [daobt](https://daobt.com) - Directory of AI coding and developer tools with features, pricing, pros and cons
