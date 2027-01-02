@@ -269,6 +269,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [Qianliu MCP](https://qianliu.com/) - Free read-only MCP server and monitored archive of tens of thousands of software tools with verified official URLs, real-time uptime and China accessibility checks, and cross-verified alternatives. [#opensource](https://github.com/qianliu-com/qianliu-mcp)
 
 
 ## Code
