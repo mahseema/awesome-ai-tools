@@ -189,6 +189,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [ReBillion.ai](https://tc.rebillion.ai/) - AI-powered transaction coordination and workflow automation for real estate professionals
 - [Perch Reader](https://perch.app/) - Free blog and newsletter aggregator with AI summaries and text-to-speech
 - [X-doc AI](https://x-doc.ai/) - The most accurate AI translator
+- [LemonBoss Org Blueprint Generator](https://boss.lemonai.ai/tools/org-blueprint-generator/?utm_source=github&utm_medium=community&utm_campaign=202701_awesome_ai_tools&utm_content=mahseema_productivity_tool&utm_term=en) - Free client-side browser tool to design local-first multi-agent company org charts and export SOUL.md, TARGET.md, blueprint.json, and SVG starter files with zero uploads.
 
 
 ### Meeting assistants
