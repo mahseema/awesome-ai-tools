@@ -401,6 +401,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Based AI](https://www.basedlabs.ai/) - AI Intuitive Interface for Video creating
 - [klingai](https://app.klingai.com/global/) - AI creative studio boasts AI image and video generation capabilities.
 - [Sisif](https://sisif.ai/) - AI Video Generator: Turn Text into Stunning Videos in Seconds
+- [YWave Global Studio](https://studio.imzyw.com/canvas) - Browser Infinite Canvas & 16-tool hosted MCP server (`https://studio.imzyw.com/api/mcp`) aggregating 40+ flat-rate AI video/image/audio models (Seedance 2.6, MAGI 2.5, Kling 4.5, HappyWan 45s) with one-click CapCut/FCPXML/EDL timeline export.
 
 
 ### Animation
