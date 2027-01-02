@@ -269,6 +269,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 - [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 - [Rysa AI](https://www.rysa.ai) - AI GTM Automation Agent
 - [Agenta](https://agenta.ai/) - Open-source LLMOps platform for prompt management, LLM evaluation, and observability. Build, evaluate, and monitor production-grade LLM applications. [#opensource](https://github.com/agenta-ai/agenta)
+- [iShine B2B MCP](https://mcp.iplmanufacturer.com/mcp) - Remote MCP server for B2B sourcing of home-use IPL hair-removal and LED light-therapy devices: 10 keyless read-only catalogue tools, 2 keyless tools that forward buyer contact details to the vendor with explicit buyer consent, and 2 tools that need a vendor-issued key.
 
 
 ## Code
